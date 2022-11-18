@@ -1,4 +1,4 @@
-[Contributing](./Home)
+[Graph Developer Proxy](./Home)
 * [What is the Microsoft Graph Developer Proxy](./What-is-the-Microsoft-Graph-Developer-Proxy)
 * [Getting Started](./Getting-Started)
 
