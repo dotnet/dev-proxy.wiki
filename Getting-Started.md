@@ -1,6 +1,6 @@
 ### Install Graph Developer Proxy
 
-To install the proxy is easy
+To install the proxy:
 
 - Download the latest version of the ZIP file for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page
 - Extract the archive to a folder of your choice
