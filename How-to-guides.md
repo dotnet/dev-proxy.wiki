@@ -1,5 +1,14 @@
 * [Get help and support](#)
 
-### Heading
+### Mock responses
 
-* [Guide](#)
+* [Respond to requests](#)
+* [Order responses](#)
+
+### Simulate errors
+
+* [Return errors](#)
+
+### Simulate behaviours
+
+* [Enable throttling](#)
