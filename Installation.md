@@ -2,17 +2,19 @@ This is the part of the tutorial with the greatest potential for stumbling-block
 
 If you do run into any difficulties, please don’t hesitate to contact us by raising a [new issue](https://github.com/microsoftgraph/msgraph-developer-proxy/issues/new) and we will be glad to help you out.
 
-### Install Microsoft Graph Developer Proxy
+### Download latest Microsoft Graph Developer Proxy release
 
-Download the latest version of the proxy for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page on this repository and extract all the files from the ZIP file into a folder of your choice.
+The proxy is provided as an executable which you can download for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page. 
 
-> For the rest of the tutorial we are going to assume that you have installed the proxy to your `home` directory in a folder called `msgraph-developer-proxy`
+Download the file most relevant to you and extract all the files contained in the ZIP file into a directory of your choice.
+
+> For the rest of the tutorial we are going to assume that you have installed the proxy to your `home` directory in a folder called `msgraph-developer-proxy`. This is not mandatory for the proxy to work, you can store the proxy files in any location. This is simply for the sake of simplicity whilst you follow the tutorial.
 
 ### Add to PATH (optional)
 
-This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system. 
+This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system.
 
-By doing so you'll be able to start the proxy from any directory and will be able to use project-specific mock responses. 
+By doing so, you'll be able to start the proxy from any directory and will be able to use project-specific mock responses. 
 
 Approaches are different for each supported operating system.
 
