@@ -3,7 +3,7 @@
 ### Mock responses
 
 * [Respond to requests]()
-* [Respond to requests for binary data]()
+* [Respond to requests with binary data](./Respond-to-requests-with-binary-data)
 
 ### Simulate errors
 
