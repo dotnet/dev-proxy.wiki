@@ -48,18 +48,18 @@ Approaches are different for each supported operating system.
   3. Reload your profile in a terminal session > `. .zshrc`
 </details>
 
-### Additional check list for macOS
+### Additional configuration for macOS
 
-If you are using macOS, there are some additional steps that are required, you need to make the Microsoft Graph Proxy binary executable, provide confirmation that you trust the application, provide confirmation that you trust the certificate used to decrypt HTTPS traffic from your application and configure your network adaptor to use the the Microsoft Graph Developer Proxy.
+If you are using macOS, there are some additional steps that are required.
 
-To make the Microsoft Graph Proxy binary executable:
+Make the Microsoft Graph Proxy binary an executable:
 
 1. Open a terminal prompt
 2. Execute `chmod +x ~/msgraph-developer-proxy/msgraph-developer-proxy`
 
 macOS includes a technology called Gatekeeper, that's designed to ensure that only trusted software runs on your Mac, as the current release of Microsoft Graph Developer Proxy is not signed, you need to provide confirmation that you trust the application.
 
-To trust the application:
+Trust the application:
 
 1. Open a terminal prompt
 2. Execute `msgraph-developer-proxy`. A warning prompt will be displayed with the message, `"msgraph-developer-proxy" cannot be opened because the developer cannot be verified`. Select `Cancel` to close the prompt.
@@ -69,7 +69,7 @@ To trust the application:
 6. A warning prompt will be displayed with the message, `Do you want the application "msgraph-developer-proxy" to accept incoming network connections?`. Select `Allow` to confirm.
 7. The Microsoft Graph Developer proxy will start and messaged sent to the terminal window. Press `Enter` to safely end the proxy.
 
-To trust the certificate used to decrypt HTTPS traffic:
+Trust the certificate used to decrypt HTTPS traffic:
 
 1. Open `Keychain Access`
 2. Enter `Titanium Root Certificate Authority` in the search box
@@ -78,7 +78,7 @@ To trust the certificate used to decrypt HTTPS traffic:
 5. Change the `When using this certificate:` dropdown to `Always Trust`
 6. Close the certificate window and confirm changes
 
-To configure your network adaptor to use the the Microsoft Graph Developer Proxy:
+Configure your network adaptor to use the the Microsoft Graph Developer Proxy:
 
 1. Open `Network` settings
 2. Select the adaptor to configure and select the `Advanced...` button
