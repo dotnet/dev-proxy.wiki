@@ -6,7 +6,7 @@
 
 [How-to guides](./How-to-guides)
 
-* [Get help and support]()
+* [Get help and support](./Get-help-and-support)
 * [Respond to requests](./Respond-to-requests)
 * [Respond to requests with binary data](./Respond-to-requests-with-binary-data)
 * [Return random errors](./Return-random-errors)
