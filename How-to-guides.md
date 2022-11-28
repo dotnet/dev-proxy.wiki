@@ -1,4 +1,4 @@
-* [Get help and support]()
+* [Get help and support](./Get-help-and-support)
 
 ### Mock responses
 
@@ -12,4 +12,4 @@
 
 ### Simulate behaviours
 
-* [Enable throttling](.\Enable-throttling)
+* [Enable throttling](./Enable-throttling)
