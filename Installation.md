@@ -87,3 +87,11 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 
 > When you're finished using the proxy, uncheck the `Secure Web Proxy (HTTPS)` in the `Proxies` tab. Next time you want to use the proxy, you only need to enable this setting again.
 </details>
+
+### ⏭ On to the next step
+
+Now you’re ready to go on to the [next step](./Using-the-Microsoft-Graph-Proxy-for-the-first-time).
+
+
+
+
