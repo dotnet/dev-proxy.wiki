@@ -14,3 +14,5 @@
 [Technical reference](./Technical-reference)
 
 [Background information](./Background-information)
+
+* [What is throttling?](./What-is-throttling)
