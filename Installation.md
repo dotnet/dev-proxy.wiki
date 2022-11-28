@@ -29,7 +29,7 @@ Approaches are different for each supported operating system.
   6. Click the lower of the two `Edit` buttons in the dialog box.
   7. In the `Edit System Variable` dialog box, scroll to the end of the string in the `Variable value` box and add a semicolon (`;`).
   8. Add the new path after the semicolon.
-  9. Click `OK` in three successive dialog boxes, and then close the System dialog box.
+  9. Click `OK` in three successive dialog boxes, and then close the `System dialog` box.
 </details>
 
 <details>
