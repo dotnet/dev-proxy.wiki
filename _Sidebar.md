@@ -3,6 +3,7 @@
 [Get started](./Get-started)
 
 * [Installation](./Installation)
+* [Using the Microsoft Graph Developer Proxy for the first time](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time)
 
 [How-to guides](./How-to-guides)
 
