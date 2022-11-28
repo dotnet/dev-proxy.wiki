@@ -38,3 +38,5 @@ Following is a sample `responses.json` file:
   ]
 }
 ```
+
+The file defines an `responses` property with an array of responses.
