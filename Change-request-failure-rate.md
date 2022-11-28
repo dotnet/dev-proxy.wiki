@@ -1,4 +1,4 @@
-By default, Graph Developer Proxy will randomly respond with error codes.
+By default, Graph Developer Proxy will randomly respond with [error codes](./Supported-HTTP-error-status-codes).
 
 In its default configuration, there's a 50% chance that the proxy will intercept a request to Microsoft Graph. 
 
