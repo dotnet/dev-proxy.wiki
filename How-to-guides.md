@@ -18,3 +18,4 @@
 ### Common problems
 
 * [Why is my internet connection not working after using the proxy?](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
+* [Why do I keep getting 429 responses?](./Why-do-I-keep-getting-429-responses%3F)
