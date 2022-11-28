@@ -23,7 +23,7 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
     * [Respond to requests with binary data](./Respond-to-requests-with-binary-data)
     * [Respond to requests using URL wildcards](./Respond-to-requests-using-URL-wildcards)
   * [Simulate errors](./How-to-guides#simulate-errors)
-    * [Return random errors](./Return-random-errors)
+    * [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
     * [Change request failure rate](./Change-request-failure-rate)
   * [Simulate behaviours](./How-to-guides#simulate-behaviours)
     * [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
