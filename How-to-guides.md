@@ -13,7 +13,7 @@
 
 ### Simulate behaviours
 
-* [Test-if-your-application-handles-throttling-properly](./Test-if-your-application-handles-throttling-properly)
+* [Test if your application handles throttling properly](./Test-if-your-application-handles-throttling-properly)
 
 ### Common problems
 
