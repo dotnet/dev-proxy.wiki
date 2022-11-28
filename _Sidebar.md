@@ -14,11 +14,6 @@
 * [Change request failure rate](./Change-request-failure-rate)
 * [Enable throttling](.\Enable-throttling)
 
-* [Audit an existing app and see if it uses a Microsoft Graph SDK](./Audit-an-existing-app-and-see-if-it-uses-a-Microsoft-Graph-SDK)
-* [Mock Microsoft Graph API calls](./Mock-Microsoft-Graph-API-calls)
-* [See how my app responds to throttling](./See-how-my-app-responds-to-throttling)
-* [Test my app with random errors](./Test-my-app-with-random-errors)
-
 [Technical reference](./Technical-reference)
 
 * [Proxy settings](./Proxy-settings)
@@ -28,3 +23,4 @@
 [Background information](./Background-information)
 
 * [What is throttling?](./What-is-throttling%3F)
+* [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
