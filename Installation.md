@@ -6,6 +6,8 @@ If you do run into any difficulties, please don’t hesitate to contact us by ra
 
 Download the latest version of the proxy for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page on this repository and extract all the files from the ZIP file into a folder of your choice.
 
+> For the rest of the tutorial we are going to assume that you have installed the proxy to your `home` directory in a folder called `msgraph-developer-proxy`
+
 ### Add to PATH (optional)
 
 This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system. 
