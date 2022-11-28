@@ -2,7 +2,7 @@ This is the part of the tutorial with the greatest potential for stumbling-block
 
 If you do run into any difficulties, please don’t hesitate to contact us by raising a [new issue](https://github.com/microsoftgraph/msgraph-developer-proxy/issues/new) and we will be glad to help you out.
 
-### Download latest Microsoft Graph Developer Proxy release
+### ⬇️ Download latest Microsoft Graph Developer Proxy release
 
 The proxy is provided as an executable which you can download for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page. 
 
@@ -10,7 +10,7 @@ Download the file most relevant to you and extract all the files contained in th
 
 > For the rest of the tutorial we are going to assume that you have installed the proxy to your `home` directory in a folder called `msgraph-developer-proxy`. This is not mandatory for the proxy to work, you can store the proxy files in any location. This is simply for the sake of simplicity whilst you follow the tutorial.
 
-### Add to PATH (optional)
+### 🌍 Add to PATH (optional)
 
 This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system.
 
@@ -44,14 +44,16 @@ Approaches are different for each supported operating system.
 
 If you plan to use the proxy on macOS, there are some additional configuration steps that are required.
 
-Make the Microsoft Graph Proxy binary an executable:
+<details>
+  <summary>⚡️ Make the Microsoft Graph Proxy binary an executable</summary>
 
 1. Open a terminal prompt
 2. Execute `chmod +x ~/msgraph-developer-proxy/msgraph-developer-proxy`
+</details>
 
+<details>
+  <summary>🔐 Trust the application</summary>
 macOS includes a technology called Gatekeeper, that's designed to ensure that only trusted software runs on your Mac, as the current release of Microsoft Graph Developer Proxy is not signed, you need to provide confirmation that you trust the application.
-
-Trust the application:
 
 1. Open a terminal prompt
 2. Execute `msgraph-developer-proxy`. A warning prompt will be displayed with the message, `"msgraph-developer-proxy" cannot be opened because the developer cannot be verified`. Select `Cancel` to close the prompt.
@@ -60,8 +62,10 @@ Trust the application:
 5. Execute `msgraph-developer-proxy`. A warning prompt will be displayed with the message, `macOS cannot verify the developer of "msgraph-developer-proxy". Are you sure you want to open it?`. Select `Open` to confirm.
 6. A warning prompt will be displayed with the message, `Do you want the application "msgraph-developer-proxy" to accept incoming network connections?`. Select `Allow` to confirm.
 7. The Microsoft Graph Developer proxy will start and messaged sent to the terminal window. Press `Enter` to safely end the proxy.
+</details>
 
-Trust the certificate used to decrypt HTTPS traffic:
+<details>
+  <summary>🔐 Trust the certificate used to decrypt HTTPS traffic</summary>
 
 1. Open `Keychain Access`
 2. Enter `Titanium Root Certificate Authority` in the search box
@@ -69,8 +73,10 @@ Trust the certificate used to decrypt HTTPS traffic:
 4. Expand the `Trust` section
 5. Change the `When using this certificate:` dropdown to `Always Trust`
 6. Close the certificate window and confirm changes
+</details>
 
-Configure your network adaptor to use the the Microsoft Graph Developer Proxy:
+<details>
+  <summary>📡 Configure your network adaptor to use the the Microsoft Graph Developer Proxy</summary>
 
 1. Open `Network` settings
 2. Select the adaptor to configure and select the `Advanced...` button
@@ -80,3 +86,4 @@ Configure your network adaptor to use the the Microsoft Graph Developer Proxy:
 6. Select `OK` and then `Apply` to confirm the changes
 
 > When you're finished using the proxy, uncheck the `Secure Web Proxy (HTTPS)` in the `Proxies` tab. Next time you want to use the proxy, you only need to enable this setting again.
+</details>
