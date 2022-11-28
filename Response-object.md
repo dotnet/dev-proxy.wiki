@@ -46,3 +46,16 @@ Respond with error
   "responseCode": 404
 }
 ```
+
+Respond with binary data
+
+```json
+{
+  "url": "/v1.0/users/*/photo/$value",
+  "method":  "GET",
+  "responseBody": "@picture.jpg",
+  "responseHeaders": {
+    "content-type": "image/jpeg"
+  }
+}
+```
