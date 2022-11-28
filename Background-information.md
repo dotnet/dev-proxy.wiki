@@ -1,2 +1,2 @@
 * [What is throttling?](./What-is-throttling%3F)
-* [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%EF)
+* [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
