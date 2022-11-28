@@ -1,4 +1,4 @@
-[Microsoft Graph Developer Proxy](./Microsoft-Graph-Developer-Proxy)
+[Microsoft Graph Developer Proxy](./Home)
 
 [Get started](./Get-started)
 
