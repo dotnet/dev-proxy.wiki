@@ -36,21 +36,13 @@ Approaches are different for each supported operating system.
   <summary>💻 macOS</summary>
 
   1. Open your shell profile* in a text editor > `~/.zshrc`
-  2. Update or add `PATH` environment variable to the file > `export PATH=".:$PATH:/opt/xyz/bin"`
-  3. Reload your profile > or `source ~/.zshrc`
-</details>
-
-<details>
-  <summary>🐧 Ubuntu (Linux)</summary>
-
-  1. Open your terminal profile in a text editor > `~/.bashrc` or `~.zshrc` depending on your shell
-  2. Update or add `PATH` environment variable to the file > `export PATH=/opt/xyz/bin:$PATH"`
-  3. Reload your profile in a terminal session > `. .zshrc`
+  2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`
+  3. Reload your profile > `source ~/.zshrc`
 </details>
 
 ### Additional configuration for macOS
 
-If you are using macOS, there are some additional steps that are required.
+If you plan to use the proxy on macOS, there are some additional configuration steps that are required.
 
 Make the Microsoft Graph Proxy binary an executable:
 
