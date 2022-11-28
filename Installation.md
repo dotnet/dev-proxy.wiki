@@ -10,7 +10,7 @@ Download the file most relevant to you and extract all the files contained in th
 
 > For the rest of the tutorial we are going to assume that you have installed the proxy to your `home` directory in a folder called `msgraph-developer-proxy`. This is not mandatory for the proxy to work, you can store the proxy files in any location. This is simply for the sake of simplicity whilst you follow the tutorial.
 
-### 🌍 Add to PATH (optional)
+### 🌍 Add to PATH
 
 This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system.
 
