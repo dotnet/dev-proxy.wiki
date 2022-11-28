@@ -7,7 +7,8 @@
 
 ### Simulate errors
 
-* [Return errors](#)
+* [Return random errors](#)
+* [Configure failure rates](#)
 
 ### Simulate behaviours
 
