@@ -12,4 +12,4 @@
 
 ### Simulate behaviours
 
-* [Enable throttling]()
+* [Enable throttling](.\Enable-throttling)
