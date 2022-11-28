@@ -1,3 +1,5 @@
+Graph Developer Proxy comes with several settings that you can use to control how the proxy should run. You can configure these settings by defining them in the `appsettings.json` file in the proxy's installation folder or using options in the command line.
+
 Setting|Description|Command-line option|Allowed values|Default value
 --|--|--|--|--
 `port`|Port on which the proxy should listen to traffic|`-p, --port`|integer|`8000`
