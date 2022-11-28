@@ -8,9 +8,9 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
 
 [How-to](./How-to-guides). **Step-by-step guides**. Covers key tasks and operations, and solutions to common problems.
 
-[Reference](#Technical-reference). **Technical reference**. Covers tools, components, commands and resources.
+[Reference](./Technical-reference). **Technical reference**. Covers tools, components, commands and resources.
 
-[Background](#Background-information). **Explanation**. Clarification and discussion of key topics.
+[Background](./Background-information). **Explanation**. Clarification and discussion of key topics.
 
 ### Index
 
