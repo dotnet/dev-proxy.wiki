@@ -26,7 +26,7 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
     * [Return random errors](./Return-random-errors)
     * [Change request failure rate](./Change-request-failure-rate)
   * [Simulate behaviours](./How-to-guides#simulate-behaviours)
-    * [Test if your application handles throttling properly](./Test-if-your-application-handles-throttling-properly)
+    * [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
   * [Common problems](./How-to-guides#common-problems)
     * [Why is my internet connection not working after using the proxy?](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
     * [Why do I keep getting 429 responses?](./Why-do-I-keep-getting-429-responses%3F)
