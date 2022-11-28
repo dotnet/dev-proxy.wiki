@@ -13,6 +13,10 @@
 
 [Technical reference](./Technical-reference)
 
+* [Proxy settings](./Proxy-settings)
+* [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
+* [Response object](./Response-object)
+
 [Background information](./Background-information)
 
 * [What is throttling?](./What-is-throttling%3F)
