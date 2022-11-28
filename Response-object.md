@@ -7,3 +7,42 @@ Property|Description|Required|Default value|Sample value
 `responseBody`|Body to send as the response to the request|no|_empty_|See above
 `responseCode`|Response status code|no|`200`|`404`
 `responseHeaders`|Collection of headers to include in the response|no|_empty_|See above
+
+### Examples
+
+Respond with body
+
+```json
+{
+  "url": "/v1.0/me",
+  "method":  "GET",
+  "responseBody": {
+    "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
+    "businessPhones": [
+       "+1 412 555 0109"
+    ],
+    "displayName": "Megan Bowen",
+    "givenName": "Megan",
+    "jobTitle": "Auditor",
+      "mail": "MeganB@M365x214355.onmicrosoft.com",
+      "mobilePhone": null,
+      "officeLocation": "12/1110",
+      "preferredLanguage": "en-US",
+      "surname": "Bowen",
+      "userPrincipalName": "MeganB@M365x214355.onmicrosoft.com",
+      "id": "48d31887-5fad-4d73-a9f5-3c356e68a038"
+    },
+    "responseHeaders": {
+      "content-type": "application/json; odata.metadata=minimal"
+    }
+}
+```
+
+Respond with error
+```json
+{
+  "url": "/v1.0/me/photo",
+  "method":  "GET",
+  "responseCode": 404
+}
+```
