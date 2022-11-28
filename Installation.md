@@ -19,7 +19,7 @@ By doing so, you'll be able to start the proxy from any directory and will be ab
 Approaches are different for each supported operating system.
 
 <details>
-  <summary>Windows</summary>
+  <summary>🪟 Windows</summary>
 
   1. On the `Start` menu, right-click `Computer`.
   2. On the context menu, click `Properties`.
@@ -33,19 +33,19 @@ Approaches are different for each supported operating system.
 </details>
 
 <details>
-  <summary>macOS</summary>
+  <summary>💻 macOS</summary>
 
-  1. Open your terminal profile in a text editor > `~/.bash_profile` or `~.zshrc` depending on your shell
+  1. Open your shell profile* in a text editor > `~/.zshrc`
   2. Update or add `PATH` environment variable to the file > `export PATH=".:$PATH:/opt/xyz/bin"`
-  3. Reload your profile > `source ~/.bash_profile` or `source ~/.zshrc`
+  3. Reload your profile > or `source ~/.zshrc`
 </details>
 
 <details>
-  <summary>Linux (Ubuntu)</summary>
+  <summary>🐧 Ubuntu (Linux)</summary>
 
   1. Open your terminal profile in a text editor > `~/.bashrc` or `~.zshrc` depending on your shell
   2. Update or add `PATH` environment variable to the file > `export PATH=/opt/xyz/bin:$PATH"`
-  3. Reload your profile > `. .bashrc` or `. .zshrc`
+  3. Reload your profile in a terminal session > `. .zshrc`
 </details>
 
 
