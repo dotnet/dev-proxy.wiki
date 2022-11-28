@@ -1,9 +1,8 @@
 [Microsoft Graph Developer Proxy](./Microsoft-Graph-Developer-Proxy)
 
-Get started
+[Get started](./Get-started)
 
-* [What is the Microsoft Graph Developer Proxy](./What-is-the-Microsoft-Graph-Developer-Proxy)
-* [Getting Started](./Getting-Started)
+* [Installation](./Installation)
 
 How-to guides
 
