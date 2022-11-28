@@ -40,7 +40,7 @@ Approaches are different for each supported operating system.
   3. Reload your profile > `source ~/.zshrc`
 </details>
 
-### Additional configuration for macOS
+### 💻 Additional configuration for macOS
 
 If you plan to use the proxy on macOS, there are some additional configuration steps that are required.
 
