@@ -1,4 +1,4 @@
-* [Command-line options](./Command-line-options)
+* [Proxy settings](./Proxy-settings)
 
 * [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
 
