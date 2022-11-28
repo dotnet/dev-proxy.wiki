@@ -6,7 +6,7 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
 
 [Get started](./Get-started). **Tutorials**. A hands-on introduction to Microsoft Graph Developer Proxy for developers.
 
-[How-to](#). **Step-by-step guides**. Covers key tasks and operations, and solutions to common problems.
+[How-to](#How-to-guides). **Step-by-step guides**. Covers key tasks and operations, and solutions to common problems.
 
 [Background](#). **Explanation**. Clarification and discussion of key topics.
 
