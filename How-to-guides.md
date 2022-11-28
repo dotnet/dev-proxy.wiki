@@ -4,6 +4,7 @@
 
 * [Respond to requests](./Respond-to-requests)
 * [Respond to requests with binary data](./Respond-to-requests-with-binary-data)
+* [Respond to requests using URL wildcards](./Respond-to-requests-using-URL-wildcards)
 
 ### Simulate errors
 
