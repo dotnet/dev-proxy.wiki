@@ -1,4 +1,4 @@
-By default, Graph Developer Proxy will randomly respond with 429, 500, 502, 503, 504, or 507 errors.
+By default, Graph Developer Proxy will randomly respond with error codes.
 
 In its default configuration, there's a 50% chance that the proxy will intercept a request to Microsoft Graph. 
 
