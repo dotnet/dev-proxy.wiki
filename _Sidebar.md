@@ -4,7 +4,7 @@
 
 * [Installation](./Installation)
 
-How-to guides
+[How-to guides](./How-to-guides)
 
 * [Audit an existing app and see if it uses a Microsoft Graph SDK](./Audit-an-existing-app-and-see-if-it-uses-a-Microsoft-Graph-SDK)
 * [Mock Microsoft Graph API calls](./Mock-Microsoft-Graph-API-calls)
