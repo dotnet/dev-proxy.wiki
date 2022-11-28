@@ -2,9 +2,9 @@
 
 ### Mock responses
 
-* [Respond to requests](./Respond-to-requests)
-* [Respond to requests with binary data](./Respond-to-requests-with-binary-data)
-* [Respond to requests using URL wildcards](./Respond-to-requests-using-URL-wildcards)
+* [Mock responses](./Mock-responses)
+* [Mock responses that return binary data](./Mock-responses-that-return-binary-data)
+* [Mock multiple responses to the same endpoint](./Mock-multiple-responses-to-the-same-endpoint)
 
 ### Simulate errors
 
