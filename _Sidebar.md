@@ -6,6 +6,13 @@
 
 [How-to guides](./How-to-guides)
 
+* [Get help and support]()
+* [Respond to requests](./Respond-to-requests)
+* [Respond to requests with binary data](./Respond-to-requests-with-binary-data)
+* [Return random errors](./Return-random-errors)
+* [Change request failure rate](./Change-request-failure-rate)
+* [Enable throttling](.\Enable-throttling)
+
 * [Audit an existing app and see if it uses a Microsoft Graph SDK](./Audit-an-existing-app-and-see-if-it-uses-a-Microsoft-Graph-SDK)
 * [Mock Microsoft Graph API calls](./Mock-Microsoft-Graph-API-calls)
 * [See how my app responds to throttling](./See-how-my-app-responds-to-throttling)
