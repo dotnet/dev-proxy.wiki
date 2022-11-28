@@ -14,3 +14,7 @@
 ### Simulate behaviours
 
 * [Enable throttling](./Enable-throttling)
+
+### Common problems
+
+* [Why is my internet connection not working after using the proxy?](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
