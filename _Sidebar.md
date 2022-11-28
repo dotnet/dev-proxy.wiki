@@ -11,6 +11,6 @@
 * [See how my app responds to throttling](./See-how-my-app-responds-to-throttling)
 * [Test my app with random errors](./Test-my-app-with-random-errors)
 
-Technical reference
+[Technical reference](./Technical-reference)
 
-Background information
+[Background information](./Background-information)
