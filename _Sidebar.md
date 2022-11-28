@@ -12,7 +12,7 @@
 * [Respond to requests using URL wildcards](./Respond-to-requests-using-URL-wildcards)
 * [Return random errors](./Return-random-errors)
 * [Change request failure rate](./Change-request-failure-rate)
-* [Test if your application handles throttling properly](./Test-if-your-application-handles-throttling-properly)
+* [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
 
 [Technical reference](./Technical-reference)
 
