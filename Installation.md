@@ -38,9 +38,10 @@ Updating the path to the Microsoft Graph Developer proxy differs across operatin
   1. Open your shell profile [^1] in a text editor > `~/.zshrc`
   2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`
   3. Reload your profile > `source ~/.zshrc`
-
-  [^1]: My reference.
 </details>
+
+Open your shell profile [^1] in a text editor > `~/.zshrc`
+[^1]: My reference.
 
 ### 💻 Additional configuration for macOS
 
