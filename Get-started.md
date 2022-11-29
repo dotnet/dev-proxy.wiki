@@ -2,5 +2,5 @@ The tutorial will introduce you to the [Microsoft Graph Developer Proxy](https:/
 
 It assumes you are comfortable with the command line, understand the basics of HTTP, git and nodejs.
 
-* [Installation](./Installation)
-* [Using the Microsoft Graph Developer Proxy for the first time](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time)
+1. [Installation](./Installation)
+2. [Using the Microsoft Graph Developer Proxy for the first time](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time)
