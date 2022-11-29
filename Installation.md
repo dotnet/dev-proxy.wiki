@@ -9,7 +9,7 @@ The proxy is provided as an executable which you can download for your operating
 1. Download the file most relevant to you, extract the contents into your `home` directory and open the folder containing the extracted files.
 2. Rename the OS specific folder name e.g. `win-64`, to `msgraph-developer-proxy`.
 
-Storing the proxy files in the `home` directory is not mandatory for the proxy to work, you can store the proxy files in any location, this is simply for the sake of simplicity whilst you follow the tutorial.
+Storing the proxy files in the `home` directory and renaming the folder is not mandatory for the proxy to work, you can store the proxy files in any location, however we have done this for the sake of simplicity whilst you follow the tutorial. If you want to store the files in a different location, we recommend doing that _after_ you have completed the tutorial.
 
 ### 🌍 Make Microsoft Graph Developer Proxy globally available
 
