@@ -2,6 +2,8 @@
 
 In this tutorial you will learn how to use the Microsoft Graph Developer Proxy for the first time against a sample application.
 
+> Have you installed and configured the proxy on your local machine? If not, [do that now](./Installation).
+
 ### ⏸ Before you begin
 
 The sample you will use has been designed with keeping dependencies to an absolute minimum, however there are a few things that you will need.
