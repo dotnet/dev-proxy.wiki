@@ -35,7 +35,7 @@ Approaches are different for each supported operating system.
 <details>
   <summary>💻 macOS</summary>
 
-  1. Open your shell profile* in a text editor > `~/.zshrc`
+  1. Open your shell profile in a text editor > `~/.zshrc`
   2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`
   3. Reload your profile > `source ~/.zshrc`
 </details>
