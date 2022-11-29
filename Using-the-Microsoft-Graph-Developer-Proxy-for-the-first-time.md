@@ -110,4 +110,4 @@ To safely end the proxy process:
 
 ### ⏭ On to the next step
 
-Now that you know how to run the proxy and have seen how it works with a sample application, we recommend that your next step is to take a look at our [How-to guides](./How-to-guides.md) to learn more about using the proxy in different scenarios, such as mocking responses, simulating errors and behaviours.
+Now that you know how to run the proxy and have seen how it works with a sample application, we recommend that your next step is to take a look at our [How-to guides](./How-to-guides) to learn more about using the proxy in different scenarios, such as mocking responses, simulating errors and behaviours.
