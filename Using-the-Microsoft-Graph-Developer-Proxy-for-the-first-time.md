@@ -29,7 +29,7 @@ Open up a terminal session and change to the `samples` directory.
 To start the proxy, enter `msgraph-developer-proxy` and press `Enter`.
 
 > If you are using Windows, you will be prompted twice the first time you run the proxy.
-> 
+>
 > A Security Warning prompt stating that you are about to install a certificate, `Titanium Root Certificate Authority` which will be used by the proxy to decrypt HTTPS traffic from your application. Select `Yes` to confirm that you want to install the certificate.
 >
 > A Windows Security Alert prompt stating that Windows Defender Firewall has blocked the proxy. To allow traffic through the firewall, check the options appropriate to your preferences and then select the `Allow access` button to continue.
@@ -107,3 +107,7 @@ To safely end the proxy process:
 2. Press `Enter` to stop the process
 
 > If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor.
+
+### ⏭ On to the next step
+
+Now that you know how to run the proxy and have seen how it works with a sample application, we recommend that your next step is to take a look at our [How-to guides](./How-to-guides.md) to learn more about using the proxy in different scenarios, such as mocking responses, simulating errors and behaviours.
