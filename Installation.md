@@ -8,15 +8,15 @@ The proxy is provided as an executable which you can download for your operating
 
 Download the file most relevant to you and extract all the files contained in the ZIP file into a directory of your choice.
 
-> For the rest of the tutorial we are going to assume that you have installed the proxy to your `home` directory in a folder called `msgraph-developer-proxy`. This is not mandatory for the proxy to work, you can store the proxy files in any location. This is simply for the sake of simplicity whilst you follow the tutorial.
+For the rest of the tutorial we are going to assume that you have extracted the proxy files into a folder called `msgraph-developer-proxy` in your `home`. This is not mandatory location for the proxy to work, you can store the proxy files in any location, this is simply for the sake of simplicity whilst you follow the tutorial.
 
 ### 🌍 Make Microsoft Graph Developer Proxy globally available
 
-This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system.
+This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system. 
 
-By doing so, you'll be able to start the proxy from any directory and will be able to use project-specific mock responses.
+This will enable you to start the proxy from any directory and will be able to use project-specific mock responses.
 
-Updating the path to the Microsoft Graph Developer proxy differs across operating systems. Follow the steps in the section relevant to the operating system that you use.
+Updating the path differs across operating systems, follow the steps below that are relevant to the operating system that you use.
 
 <details>
   <summary>🪟 Windows</summary>
@@ -35,17 +35,16 @@ Updating the path to the Microsoft Graph Developer proxy differs across operatin
 <details>
   <summary>💻 macOS</summary>
 
-  1. Open your shell profile [^1] in a text editor > `~/.zshrc`
+  1. Open your shell profile* in a text editor > `~/.zshrc`
   2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`
   3. Reload your profile > `source ~/.zshrc`
-</details>
 
-Open your shell profile [^1] in a text editor > `~/.zshrc`
-[^1]: My reference.
+> *The example shows how to add the Microsoft Graph Developer Proxy to the PATH when using [zsh](https://www.zsh.org/) shell, depending the the shell you have the profile will differ.
+</details>
 
 ### 💻 Additional configuration for macOS
 
-If you plan to use the proxy on macOS, there are some additional configuration steps that are required.
+If you plan to use the proxy on macOS, there are some additional configuration steps that are required for you to carry out.
 
 <details>
   <summary>⚡️ Make the Microsoft Graph Proxy binary an executable</summary>
