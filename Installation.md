@@ -2,6 +2,13 @@ This is the part of the tutorial with the greatest potential for stumbling-block
 
 If you do run into any difficulties, please don’t hesitate to contact us by raising a [new issue](https://github.com/microsoftgraph/msgraph-developer-proxy/issues/new) and we will be glad to help you out.
 
+### ⏸ Before you begin
+
+You will need to have the following installed or configured, and know at least the basics of using them, before proceeding:
+
+* Git (see [GitHub’s set up Git guide](https://help.github.com/en/github/getting-started-with-github/set-up-git))
+* [nodejs LTS](https://nodejs.org/en/)
+
 ### ⬇️ Download latest Microsoft Graph Developer Proxy release
 
 The proxy is provided as an executable which you can download for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page.
