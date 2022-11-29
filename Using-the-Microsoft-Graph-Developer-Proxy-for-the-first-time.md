@@ -10,11 +10,15 @@ You will need a Microsoft 365 Tenant and be able to use an account that has perm
 
 We highly recommend that you use a Microsoft 365 Developer Tenant with content packs installed when using this sample. You can create a developer tenant by [signing up to the Microsoft 365 Developer Program](https://aka.ms/m365/).
 
-### Clone the sample app
+### ⚙️ Clone the sample app
 
-Clone this repository to your local machine and follow the instructions in [readme.md](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/samples/readme.md) to configure the sample app.
+Clone this repository to your local machine and follow the instructions in [samples/readme.md](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/samples/readme.md) to configure the sample app.
 
-### 🏁 Run the proxy for the first time
+```sh
+git clone https://github.com/microsoftgraph/msgraph-developer-proxy.git
+```
+
+### 🏁 Start the proxy for the first time
 
 Open up a terminal session and change to the `samples` directory.
 
@@ -22,11 +26,10 @@ Open up a terminal session and change to the `samples` directory.
 
 To start the proxy, enter `msgraph-developer-proxy` and press `Enter`.
 
-If you are using Windows, you will be prompted twice the first time you run the proxy.
-
-A Security Warning prompt stating that you are about to install a certificate, `Titanium Root Certificate Authority` which will be used by the proxy to decrypt HTTPS traffic from your application. Select `Yes` to confirm that you want to install the certificate.
-
-A Windows Security Alert prompt stating that Windows Defender Firewall has blocked the proxy. To allow traffic through the firewall, check the options appropriate to your preferences and then select the `Allow access` button to continue.
+> If you are using Windows, you will be prompted twice the first time you run the proxy.
+> 
+> A Security Warning prompt stating that you are about to install a certificate, `Titanium Root Certificate Authority` which will be used by the proxy to decrypt HTTPS traffic from your application. Select `Yes` to confirm that you want to install the certificate.
+> A Windows Security Alert prompt stating that Windows Defender Firewall has blocked the proxy. To allow traffic through the firewall, check the options appropriate to your preferences and then select the `Allow access` button to continue.
 
 When the proxy has started, the terminal will display the following output.
 
@@ -60,17 +63,17 @@ At this point, the Microsoft Graph Developer Proxy will start to introduce fault
 
 If you take a look at the terminal session where the proxy is running, you will find messages telling you which requests have been detected, and whether they have been passed through the proxy (successful), or responded to with an error code (failed).
 
-Take a moment to refresh the sample app and view the different errors that are generate, as well as how the sample app handles (or not, in this case) the failures introduced by the proxy.
+Take a moment to refresh the sample app and view the different errors that are generated, as well as how the sample app handles (or not, in this case) the failures introduced by the proxy.
 
 In addition to the request messages, the proxy is able to detect whether or not your application is using a Microsoft Graph SDK. If an SDK is not being used it provides some additional guidance to help you can migrate your application to use a Microsoft Graph SDK and take advantage of the benefits that they offer, which make it easier for you to handle API errors like throttling, send complex batch operations and handle binary responses.
 
 ### End the proxy process safely
 
-When you no longer require the proxy to be running you should end the proxy process safely. 
+When you no longer require the proxy to be running you should end the proxy process safely.
 
 To safely end the proxy process:
 
 1. Switch to the terminal window where the proxy process is running
 2. Press `Enter` to stop the process
 
-If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor.
+> If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor.
