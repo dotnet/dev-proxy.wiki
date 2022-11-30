@@ -4,6 +4,7 @@
 
 * [Installation](./Installation)
 * [Using the Microsoft Graph Developer Proxy for the first time](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time)
+* [Uninstall](./Uninstall)
 
 [How-to guides](./How-to-guides)
 
