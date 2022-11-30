@@ -97,9 +97,19 @@ Take a moment to refresh the sample app and view the different errors that are g
 
 <img width="1920" alt="Screenshot of the Microsoft Graph Developer Proxy sample app in Microsoft Edge in side by side view with Edge Developer Tools. On the left the application displays the user avatars and on the right the the Console tab in the Developer Tools displaying errors in the log" src="https://user-images.githubusercontent.com/11563347/204582466-b7fac795-63cb-4758-bb26-80b2f94f4d28.png">
 
+### 🙋 Show help and usage information
+
+You can change the behaviour of the Microsoft Graph Developer Proxy using several settings that can be provided when starting the proxy process.
+
+To view the available [proxy settings](./Proxy-settings) on the command line:
+
+```
+msgraph-developer-proxy --help
+```
+
 ### ⏹ Stop the proxy process safely
 
-When you no longer require the proxy to be running you should end the proxy process safely.
+When you no longer require the proxy to be running you should always end the proxy process safely.
 
 To safely end the proxy process:
 
@@ -107,6 +117,8 @@ To safely end the proxy process:
 2. Press `Enter` to stop the process
 
 > If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor.
+
+If you shutdown the terminal session, the proxy will not be unregistered correctly which may lead to experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
 
 ### ⏭ On to the next step
 
