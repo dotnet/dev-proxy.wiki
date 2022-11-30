@@ -7,9 +7,10 @@ If you want to remove Microsoft Graph Developer Proxy from your machine, follow 
    <summary>🪟 Windows 11</summary>
 
 1. Open `Start Menu`
-2. Enter `Manage computer certificates` in the search box, select the result in the list to open the `Certificates` dialog box.
-3. A User Access Control (UAC) prompt will appear, confirm that you want to make changes by selecting the `Yes` button.
-4. TODO
+2. Enter `Manage user certificates` in the search box, select the result in the list to open the `Certificates` dialog box.
+3. In the tree view, expand the `Personal` folder and select the `Certificates` child folder.
+4. Remove the certificate issued to `Titanium Root Certificate Authority` by selecting and pressing the Delete key on your keyboard, or right click and select `Delete` in the menu.
+5. Select `Yes` in the prompt to confirm the deletion.
 </details>
 
 <details>
