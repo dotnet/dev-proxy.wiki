@@ -118,7 +118,7 @@ To safely end the proxy process:
 
 > If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor.
 
-If you shutdown the terminal session, the proxy will not be unregistered correctly which may lead to experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
+If you shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
 
 ### ⏭ On to the next step
 
