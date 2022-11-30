@@ -4,3 +4,4 @@ It assumes you are comfortable with the command line, understand the basics of H
 
 1. [Installation](./Installation)
 2. [Using the Microsoft Graph Developer Proxy for the first time](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time)
+3. [Uninstall](./Uninstall)
