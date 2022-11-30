@@ -26,6 +26,7 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
     * [Start the proxy for the first time](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time#-start-the-proxy-for-the-first-time)
     * [Launch the sample app](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time#-launch-the-sample-app)
     * [Test the sample app](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time#-test-the-sample-app)
+    * [Show help and usage information](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time#-show-help-and-usage-information)
     * [Stop the proxy process safely](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time#-stop-the-proxy-process-safely)
 * [How-to guides](./How-to-guides)
   * [Get help and support](./Get-help-and-support)
