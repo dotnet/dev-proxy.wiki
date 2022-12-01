@@ -16,7 +16,6 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
 
 * [Get started](./Get-started)
   * [Installation](./Installation)
-    * [Before you begin](./Installation#-before-you-begin)
     * [Download latest Microsoft Graph Developer Proxy release](./Installation#%EF%B8%8F-download-latest-microsoft-graph-developer-proxy-release)
     * [Make Microsoft Graph Developer Proxy globally available](./Installation#-make-microsoft-graph-developer-proxy-globally-available)
     * [Additional configuration for macOS](./Installation#-additional-configuration-for-macos)
