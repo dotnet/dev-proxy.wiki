@@ -12,6 +12,11 @@ You will need a Microsoft 365 Tenant and be able to use an account that has perm
 
 We highly recommend that you use a Microsoft 365 Developer Tenant with content packs installed when using this sample. You can create a developer tenant by [signing up to the Microsoft 365 Developer Program](https://aka.ms/m365/).
 
+You will need to have the following installed or configured to run the sample app used in this tutorial:
+
+* Git (see [GitHub’s set up Git guide](https://help.github.com/en/github/getting-started-with-github/set-up-git))
+* [nodejs LTS](https://nodejs.org/en/)
+
 ### ⚙️ Clone the sample app
 
 Clone this repository to your local machine and follow the instructions in [samples/readme.md](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/samples/readme.md) to configure the sample app.
