@@ -8,7 +8,7 @@
 
 ### Simulate errors
 
-* [Test that my application handles HTTP errors properly](.Test-that-my-application-handles-HTTP-errors-properly)
+* [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
 * [Change request failure rate](./Change-request-failure-rate)
 
 ### Simulate behaviours
