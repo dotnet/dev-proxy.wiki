@@ -16,7 +16,7 @@ If you want to remove Microsoft Graph Developer Proxy from your machine, follow 
 <details>
    <summary>💻 macOS Monterey</summary>
 
-1.  Remove `~/.config/rootCert.pfx` file.
+1.  Remove `~/.config/msgraph-developer-proxy/rootCert.pfx` file.
 </details>
 
 Microsoft Graph Developer Proxy doesn't create any additional files or registry entries on your machine.
