@@ -1,4 +1,4 @@
-The tutorial will introduce you to the [Microsoft Graph Developer Proxy](https://github.com/microsoftgraph/msgraph-developer-proxy), and how to use its features as a developer to help you build more resilient applications.
+The tutorial will introduce you to the Microsoft Graph Developer Proxy and show you how to use its features. This will help you build more resilient applications.
 
 It assumes you are comfortable with the command line and understand the basics of HTTP.
 
