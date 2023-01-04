@@ -119,7 +119,7 @@ When you no longer require the proxy to be running you should always end the pro
 To safely end the proxy process:
 
 1. Switch to the terminal window where the proxy process is running
-2. Press <kbd>Enter</kbd> to stop the process
+2. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop the process
 
 > If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor after shutting down the proxy process.
 
@@ -127,4 +127,4 @@ If you just shutdown the terminal session, the proxy will not be unregistered co
 
 ### ⏭ On to the next step
 
-Now that you know how to run the proxy and have seen how it works with a sample application, we recommend that your next step is to take a look at our [How-to guides](./How-to-guides) to learn more about using the proxy in different scenarios, such as mocking responses, simulating errors and behaviours.
+Take a look at our [How-to guides](./How-to-guides) to learn more about using the proxy in different scenarios. Learn how to mock responses, simulate errors and behaviours.
