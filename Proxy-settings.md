@@ -1,8 +1,8 @@
 Graph Developer Proxy comes with several settings that you can use to control how the proxy should run. 
 
-You can configure these settings by defining them in the `appsettings.json` file in the proxy's installation folder or using options in the command line.
+You can configure these settings by defining them in the `appsettings.json` file located in the proxy installation folder. You can also state them as options in the command line when you run the proxy.
 
-The following table describes each setting and usage.
+The following table describes each setting and its usage.
 
 Setting|Description|Command-line option|Allowed values|Default value
 --|--|--|--|--
