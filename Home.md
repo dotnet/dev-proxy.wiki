@@ -44,9 +44,11 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
     * [Why do I keep getting 429 responses?](./Why-do-I-keep-getting-429-responses%3F)
     * [Why do all requests fail with gateway timeout?](./Why-do-all-requests-fail-with-gateway-timeout%3F)
 * [Technical reference](./Technical-reference)
+  * [App settings](./App-settings)
   * [Proxy settings](./Proxy-settings)
+  * [Response object](./Response-object)  
   * [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
-  * [Response object](./Response-object)
+  
 * [Background information](./Background-information)
   * [What is throttling?](./What-is-throttling%3F)
   * [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
