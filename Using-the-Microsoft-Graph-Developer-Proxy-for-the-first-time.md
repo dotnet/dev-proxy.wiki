@@ -31,7 +31,7 @@ Open up a terminal session and change to the `samples` directory.
 
 > If you are using macOS, have you completed the additional configuration steps for macOS? If not, [do that now](./Installation#-additional-configuration-for-macos) and ensure that you have enabled the `Secure Web Proxy (HTTPS)` protocol on your network adaptor.
 
-To start the proxy, enter `msgraph-developer-proxy` and press `Enter`.
+To start the proxy, enter `msgraph-developer-proxy` and press <kbd>Enter</kbd>.
 
 > If you are using Windows, you will be prompted twice the first time you run the proxy.
 >
@@ -55,7 +55,7 @@ Now that we have the proxy, let's start the sample app to test it.
 
 Open up a terminal session and change to the `samples` directory.
 
-Enter `npx lite-server` and press `Enter` to start the sample app web server.
+Enter `npx lite-server` and press <kbd>Enter</kbd> to start the sample app web server.
 
 A web browser will be automatically launched and the sample app will be displayed.
 
@@ -119,11 +119,11 @@ When you no longer require the proxy to be running you should always end the pro
 To safely end the proxy process:
 
 1. Switch to the terminal window where the proxy process is running
-2. Press `Enter` to stop the process
+2. Press <kbd>Enter</kbd> to stop the process
 
-> If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor.
+> If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor after shutting down the proxy process.
 
-If you shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
+If you just shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
 
 ### ⏭ On to the next step
 
