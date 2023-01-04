@@ -46,7 +46,7 @@ Configuring proxy for cloud global - graph.microsoft.com
 Listening on 'ExplicitProxyEndPoint' endpoint at Ip 0.0.0.0 and port: 8000
 Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTP Proxy
 Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTPS Proxy
-Press Enter to stop the Microsoft Graph Developer Proxy
+Press Ctrl + C to stop the Microsoft Graph Developer Proxy
 ```
 
 ### 🚀 Launch the sample app
