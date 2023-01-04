@@ -1,4 +1,4 @@
-Default `appsettings.json` configuration.
+`appsettings.json` default configuration.
 
 ```json
 {
