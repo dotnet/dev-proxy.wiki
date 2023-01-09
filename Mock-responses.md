@@ -8,7 +8,7 @@ Following is a sample `responses.json` file:
 {
   "responses": [
     {
-      "url": "/v1.0/me",
+      "url": "https://graph.microsoft.com/v1.0/me",
       "method":  "GET",
       "responseBody": {
         "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
@@ -31,7 +31,7 @@ Following is a sample `responses.json` file:
       }
     },
     {
-      "url": "/v1.0/me/photo",
+      "url": "https://graph.microsoft.com/v1.0/me/photo",
       "method":  "GET",
       "responseCode": 404
     }
@@ -49,12 +49,12 @@ For a configuration file like:
 {
   "responses": [
     {
-      "url": "/v1.0/me/photo",
+      "url": "https://graph.microsoft.com/v1.0/me/photo",
       "method":  "GET",
       "responseCode": 500
     },
     {
-      "url": "/v1.0/me/photo",
+      "url": "https://graph.microsoft.com/v1.0/me/photo",
       "method":  "GET",
       "responseCode": 404
     }
@@ -62,4 +62,4 @@ For a configuration file like:
 }
 ```
 
-All `GET` requests to `/v1.0/me/photo` would respond with `500 Internal Server Error`.
+All `GET` requests to `https://graph.microsoft.com/v1.0/me/photo` would respond with `500 Internal Server Error`.
