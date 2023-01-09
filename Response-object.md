@@ -2,7 +2,7 @@ Each response has the following properties:
 
 Property|Description|Required|Default value|Sample value
 --|--|:--:|--|--
-`url`|Server-relative URL to a Microsoft Graph API to respond to|yes||`/v1.0/me`
+`url`|Absolute URL to an API endpoint to respond to|yes||`/v1.0/me`
 `method`|Http verb used to match request in conjunction with `url`|yes||`GET`
 `responseBody`|Body to send as the response to the request|no|_empty_|See above
 `responseCode`|Response status code|no|`200`|`404`
@@ -14,7 +14,7 @@ Respond with body
 
 ```json
 {
-  "url": "/v1.0/me",
+  "url": "https://graph.microsoft.com/v1.0/me",
   "method":  "GET",
   "responseBody": {
     "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
@@ -41,7 +41,7 @@ Respond with body
 Respond with error
 ```json
 {
-  "url": "/v1.0/me/photo",
+  "url": "https://graph.microsoft.com/v1.0/me/photo",
   "method":  "GET",
   "responseCode": 404
 }
@@ -51,7 +51,7 @@ Respond with binary data
 
 ```json
 {
-  "url": "/v1.0/users/*/photo/$value",
+  "url": "https://graph.microsoft.com/v1.0/users/*/photo/$value",
   "method":  "GET",
   "responseBody": "@picture.jpg",
   "responseHeaders": {
