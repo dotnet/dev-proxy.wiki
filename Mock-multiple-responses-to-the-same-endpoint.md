@@ -4,7 +4,7 @@ When defining mock responses, you can define a specific URL to mock, but also a 
 {
   "responses": [
     {
-      "url": "/v1.0/users/*",
+      "url": "https://graph.microsoft.com/v1.0/users/*",
       "method":  "GET",
       "responseBody": {
         "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
@@ -27,7 +27,7 @@ When defining mock responses, you can define a specific URL to mock, but also a 
 }
 ```
 
-would respond to`GET` requests for `/v1.0/users/bob@contoso.com` and `/v1.0/users/steve@contoso.com` with the same mock response.
+would respond to`GET` requests for `https://graph.microsoft.com/v1.0/users/bob@contoso.com` and `https://graph.microsoft.com/v1.0/users/steve@contoso.com` with the same mock response.
 
 If a URL of a mock response contains an `*`, it's used as a regular expression, where each `*` is converted into a `.*`, basically matching any sequence of characters. This is important to keep in mind, because if a pattern is too broad and defined before more specific mocks, it could unintetionally return unexpected responses, for example:
 
@@ -35,7 +35,7 @@ If a URL of a mock response contains an `*`, it's used as a regular expression, 
 {
   "responses": [
     {
-      "url": "/v1.0/users/*",
+      "url": "https://graph.microsoft.com/v1.0/users/*",
       "method":  "GET",
       "responseBody": {
         "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
@@ -55,7 +55,7 @@ If a URL of a mock response contains an `*`, it's used as a regular expression, 
       }
     },
     {
-      "url": "/v1.0/users/48d31887-5fad-4d73-a9f5-3c356e68a038",
+      "url": "https://graph.microsoft.com/v1.0/users/48d31887-5fad-4d73-a9f5-3c356e68a038",
       "method":  "GET",
       "responseBody": {
         "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
@@ -78,13 +78,13 @@ If a URL of a mock response contains an `*`, it's used as a regular expression, 
 }
 ```
 
-for request `GET /v1.0/users/48d31887-5fad-4d73-a9f5-3c356e68a038`, the proxy would return `Adele Vance` instead of `Megan Bowen`, because the asterisk at the end matches any series of characters. The correct way to define these responses, would be to change their order in the array:
+for request `GET https://graph.microsoft.com/v1.0/users/48d31887-5fad-4d73-a9f5-3c356e68a038`, the proxy would return `Adele Vance` instead of `Megan Bowen`, because the asterisk at the end matches any series of characters. The correct way to define these responses, would be to change their order in the array:
 
 ```json
 {
   "responses": [
     {
-      "url": "/v1.0/users/48d31887-5fad-4d73-a9f5-3c356e68a038",
+      "url": "https://graph.microsoft.com/v1.0/users/48d31887-5fad-4d73-a9f5-3c356e68a038",
       "method":  "GET",
       "responseBody": {
         "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
@@ -104,7 +104,7 @@ for request `GET /v1.0/users/48d31887-5fad-4d73-a9f5-3c356e68a038`, the proxy wo
       }
     },
         {
-      "url": "/v1.0/users/*",
+      "url": "https://graph.microsoft.com/v1.0/users/*",
       "method":  "GET",
       "responseBody": {
         "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
