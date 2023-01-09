@@ -2,7 +2,7 @@ Each response has the following properties:
 
 Property|Description|Required|Default value|Sample value
 --|--|:--:|--|--
-`url`|Absolute URL to an API endpoint to respond to|yes||`/v1.0/me`
+`url`|Absolute URL to an API endpoint to respond to|yes||`https://graph.microsoft.com/v1.0/me`
 `method`|Http verb used to match request in conjunction with `url`|yes||`GET`
 `responseBody`|Body to send as the response to the request|no|_empty_|See above
 `responseCode`|Response status code|no|`200`|`404`
