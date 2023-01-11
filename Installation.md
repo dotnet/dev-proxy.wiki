@@ -6,11 +6,11 @@ If you do run into any difficulties, please don’t hesitate to contact us by ra
 
 The proxy is provided as an executable which you can download for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page.
 
-1. Download the package for your operating system
-2. Create a folder called `msgraph-developer-proxy` in your `home` directory
-3. Extract the contents of the package into the `msgraph-developer-proxy` folder
+1. Download the package for your operating system.
+2. Create a folder called `msgraph-developer-proxy` in your `home` directory.
+3. Extract the contents of the package into the `msgraph-developer-proxy` folder.
 
-> You can store the proxy files in any location, however we have done this for the sake of simplicity whilst you follow the tutorial. If you want to store the files in a different location, we recommend doing that _after_ you have completed the tutorial.
+> ℹ️ You can store the proxy files in any location, however we have done this for the sake of simplicity whilst you follow the tutorial. If you want to store the files in a different location, we recommend doing that _after_ you have completed the tutorial.
 
 ## Make Microsoft Graph Developer Proxy globally available
 
@@ -28,15 +28,15 @@ Updating the path differs across operating systems, follow the steps below that 
   3. In the `User variables for <username>` section, select the row with the variable name of `Path` and select the `Edit...` button.
   4. In the `Edit environment variable` dialog box, select the `New` button.
   5. Enter `%USERPROFILE%\msgraph-developer-proxy` into the new row and select `OK`.
-  6. Select `OK` to confirm changes
+  6. Select `OK` to confirm changes.
 </details>
 
 <details>
   <summary>macOS Monterey</summary>
 
-  1. Open your shell profile* in a text editor > `~/.zshrc`
-  2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`
-  3. Reload your profile > `source ~/.zshrc`
+  1. Open your shell profile* in a text editor > `~/.zshrc`.
+  2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`.
+  3. Reload your profile > `source ~/.zshrc`.
 
 > *The example shows how to add the Microsoft Graph Developer Proxy to PATH when using [zsh](https://www.zsh.org/) shell, depending on the shell you have, your profile file may differ.
 </details>
