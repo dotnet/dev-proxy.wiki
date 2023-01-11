@@ -2,7 +2,7 @@ This is a step-by-step introduction intended for beginners.
 
 In this tutorial you will learn how to use the Microsoft Graph Developer Proxy for the first time against a sample application.
 
-> Have you installed and configured the proxy on your local machine? If not, [do that now](./Installation).
+> ❓ Have you installed and configured the proxy on your local machine? If not, [do that now](./Installation).
 
 ## Before you begin
 
@@ -65,7 +65,7 @@ A web browser will be automatically launched and the sample app will be displaye
 
 In the running sample app, select the `Without SDK` button.
 
-> If you get an empty page after clicking the `Without SDK` button, check that you have [configured the Azure AD App Registration](https://github.com/microsoftgraph/msgraph-developer-proxy/tree/main/samples#configure-azure-ad-app-registration) and created the `.env` file containing the `Client ID` of your App Registration.
+> ℹ️ If you get an empty page after clicking the `Without SDK` button, check that you have [configured the Azure AD App Registration](https://github.com/microsoftgraph/msgraph-developer-proxy/tree/main/samples#configure-azure-ad-app-registration) and created the `.env` file containing the `Client ID` of your App Registration.
 
 Next, select the `Login` button and complete the authentication flow.
 
@@ -121,12 +121,12 @@ To safely end the proxy process:
 1. Switch to the terminal window where the proxy process is running
 2. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop the process
 
-> If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor after shutting down the proxy process.
+> ⚠️ If you shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
 
-🚨 If you just shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
+> ℹ️ If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor after shutting down the proxy process.
 
 ## On to the next step
 
-Take a look at our [How-to guides](./How-to-guides) to learn more about using the proxy in different scenarios. 
+Learn how to mock responses, simulate errors and behaviours. 
 
-Learn how to mock responses, simulate errors and behaviours.
+Take a look at our [How-to guides](./How-to-guides). 
