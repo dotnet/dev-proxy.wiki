@@ -29,11 +29,11 @@ git clone https://github.com/microsoftgraph/msgraph-developer-proxy.git
 
 Open up a terminal session and change to the `samples` directory.
 
-> If you are using macOS, have you completed the additional configuration steps for macOS? If not, [do that now](./Installation#-additional-configuration-for-macos) and ensure that you have enabled the `Secure Web Proxy (HTTPS)` protocol on your network adaptor.
+> ❓ If you are using macOS, have you completed the additional configuration steps for macOS? If not, [do that now](./Installation#-additional-configuration-for-macos) and ensure that you have enabled the `Secure Web Proxy (HTTPS)` protocol on your network adaptor.
 
 To start the proxy, enter `msgraph-developer-proxy` and press <kbd>Enter</kbd>.
 
-> If you are using Windows, you will be prompted twice the first time you run the proxy.
+> ℹ️ If you are using Windows, you will be prompted twice the first time you run the proxy.
 >
 > A Security Warning prompt stating that you are about to install a certificate, `Titanium Root Certificate Authority` which will be used by the proxy to decrypt HTTPS traffic from your application. Select `Yes` to confirm that you want to install the certificate.
 >
