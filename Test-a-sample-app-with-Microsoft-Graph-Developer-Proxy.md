@@ -1,10 +1,10 @@
-> This is a step-by-step introduction intended for beginners.
+This is a step-by-step introduction intended for beginners.
 
 In this tutorial you will learn how to use the Microsoft Graph Developer Proxy for the first time against a sample application.
 
 > Have you installed and configured the proxy on your local machine? If not, [do that now](./Installation).
 
-### ⏸ Before you begin
+## Before you begin
 
 The sample you will use has been designed with keeping dependencies to an absolute minimum, however there are a few things that you will need.
 
@@ -17,7 +17,7 @@ You will need to have the following installed or configured to run the sample ap
 * Git (see [GitHub’s set up Git guide](https://help.github.com/en/github/getting-started-with-github/set-up-git))
 * [nodejs LTS](https://nodejs.org/en/)
 
-### ⚙️ Clone the sample app
+## 1. Clone the sample app
 
 Clone this repository to your local machine and follow the instructions in [samples/readme.md](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/samples/readme.md) to configure the sample app.
 
@@ -25,7 +25,7 @@ Clone this repository to your local machine and follow the instructions in [samp
 git clone https://github.com/microsoftgraph/msgraph-developer-proxy.git
 ```
 
-### 🏁 Start the proxy for the first time
+## 2. Start the proxy for the first time
 
 Open up a terminal session and change to the `samples` directory.
 
@@ -49,9 +49,9 @@ Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTPS Proxy
 Press Ctrl + C to stop the Microsoft Graph Developer Proxy
 ```
 
-### 🚀 Launch the sample app
+## 3. Launch the sample app
 
-Now that we have the proxy, let's start the sample app to test it.
+With the proxy running, let's start the sample app so that we can test it.
 
 Open up a terminal session and change to the `samples` directory.
 
@@ -61,7 +61,7 @@ A web browser will be automatically launched and the sample app will be displaye
 
 <img width="1920" alt="Screenshot of Microsoft Graph Developer Proxy sample app running in Microsoft Edge browser on Windows 11. The app displays a large Microsoft Graph globe icon with two buttons below it, a primary button with the text 'With SDK' on it and a secondary button with the text 'Without SDK' on it" src="https://user-images.githubusercontent.com/11563347/204579849-6659d1a3-c2d9-45b2-8f64-530634ddeff5.png">
 
-### 🧪 Test the sample app
+## 4. Test the sample app
 
 In the running sample app, select the `Without SDK` button.
 
@@ -102,7 +102,7 @@ Take a moment to refresh the sample app and view the different errors that are g
 
 <img width="1920" alt="Screenshot of the Microsoft Graph Developer Proxy sample app in Microsoft Edge in side by side view with Edge Developer Tools. On the left the application displays the user avatars and on the right the the Console tab in the Developer Tools displaying errors in the log" src="https://user-images.githubusercontent.com/11563347/204582466-b7fac795-63cb-4758-bb26-80b2f94f4d28.png">
 
-### 🙋 Show help and usage information
+## 5. Show help and usage information
 
 You can change the behaviour of the Microsoft Graph Developer Proxy using several settings that can be provided when starting the proxy process.
 
@@ -112,7 +112,7 @@ To view the available [proxy settings](./Proxy-settings) on the command line:
 msgraph-developer-proxy --help
 ```
 
-### ⏹ Stop the proxy process safely
+## 6. Stop the proxy process safely
 
 When you no longer require the proxy to be running you should always end the proxy process safely.
 
@@ -123,8 +123,10 @@ To safely end the proxy process:
 
 > If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor after shutting down the proxy process.
 
-If you just shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
+🚨 If you just shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems) when using the proxy.
 
-### ⏭ On to the next step
+## On to the next step
 
-Take a look at our [How-to guides](./How-to-guides) to learn more about using the proxy in different scenarios. Learn how to mock responses, simulate errors and behaviours.
+Take a look at our [How-to guides](./How-to-guides) to learn more about using the proxy in different scenarios. 
+
+Learn how to mock responses, simulate errors and behaviours.
