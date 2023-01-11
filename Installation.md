@@ -2,7 +2,7 @@ This is the part of the tutorial with the greatest potential for stumbling-block
 
 If you do run into any difficulties, please don’t hesitate to contact us by raising a [new issue](https://github.com/microsoftgraph/msgraph-developer-proxy/issues/new) and we will be glad to help you out.
 
-### ⬇️ Download latest Microsoft Graph Developer Proxy release
+## Download latest Microsoft Graph Developer Proxy release
 
 The proxy is provided as an executable which you can download for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page.
 
@@ -12,7 +12,7 @@ The proxy is provided as an executable which you can download for your operating
 
 > You can store the proxy files in any location, however we have done this for the sake of simplicity whilst you follow the tutorial. If you want to store the files in a different location, we recommend doing that _after_ you have completed the tutorial.
 
-### 🌍 Make Microsoft Graph Developer Proxy globally available
+## Make Microsoft Graph Developer Proxy globally available
 
 This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system. 
 
@@ -21,7 +21,7 @@ This will enable you to start the proxy from any directory and will be able to u
 Updating the path differs across operating systems, follow the steps below that are relevant to the operating system that you use.
 
 <details>
-  <summary>🪟 Windows 11</summary>
+  <summary>Windows 11</summary>
 
   1. Open the `Start` menu.
   2. Enter `Edit environment variables for your account` into the search box, select the result in the list to open the `Environment Variables` dialog box.
@@ -32,7 +32,7 @@ Updating the path differs across operating systems, follow the steps below that 
 </details>
 
 <details>
-  <summary>💻 macOS Monterey</summary>
+  <summary>macOS Monterey</summary>
 
   1. Open your shell profile* in a text editor > `~/.zshrc`
   2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`
@@ -41,19 +41,19 @@ Updating the path differs across operating systems, follow the steps below that 
 > *The example shows how to add the Microsoft Graph Developer Proxy to PATH when using [zsh](https://www.zsh.org/) shell, depending on the shell you have, your profile file may differ.
 </details>
 
-### 💻 Additional configuration for macOS
+## Additional configuration for macOS
 
 If you plan to use the proxy on macOS, there are some additional configuration steps that are required for you to carry out.
 
 <details>
-  <summary>⚡️ Make the Microsoft Graph Proxy binary an executable</summary>
+  <summary>Make the Microsoft Graph Proxy binary an executable</summary>
 
 1. Open a terminal prompt
 2. Execute `chmod +x ~/msgraph-developer-proxy/msgraph-developer-proxy`
 </details>
 
 <details>
-  <summary>🔐 Trust the application</summary>
+  <summary>Trust the application</summary>
 macOS includes a technology called Gatekeeper, that's designed to ensure that only trusted software runs on your Mac, as the current release of Microsoft Graph Developer Proxy is not signed, you need to provide confirmation that you trust the application.
 
 1. Open a terminal prompt
@@ -66,7 +66,7 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 </details>
 
 <details>
-  <summary>🔐 Trust the certificate used to decrypt HTTPS traffic</summary>
+  <summary>Trust the certificate used to decrypt HTTPS traffic</summary>
 
 1. Open `Keychain Access`
 2. Enter `Titanium Root Certificate Authority` in the search box
@@ -77,7 +77,7 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 </details>
 
 <details>
-  <summary>📡 Configure your network adaptor to use the the Microsoft Graph Developer Proxy</summary>
+  <summary>Configure your network adaptor to use the the Microsoft Graph Developer Proxy</summary>
 
 1. Open `Network` settings
 2. Select the adaptor to configure and select the `Advanced...` button
@@ -89,6 +89,6 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 > When you're finished using the proxy, uncheck the `Secure Web Proxy (HTTPS)` in the `Proxies` tab. Next time you want to use the proxy, you only need to enable this setting again.
 </details>
 
-### ⏭ On to the next step
+## On to the next step
 
 Now you’re ready to go on to the [next step](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time).
