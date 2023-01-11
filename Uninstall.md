@@ -4,7 +4,7 @@ If you want to remove Microsoft Graph Developer Proxy from your machine, follow 
 2. Remove the certificate, following the steps relevant to the OS you use.
 
 <details>
-   <summary>🪟 Windows 11</summary>
+   <summary>Windows 11</summary>
 
 1. Open `Start Menu`
 2. Enter `Manage user certificates` in the search box, select the result in the list to open the `Certificates` dialog box.
@@ -14,7 +14,7 @@ If you want to remove Microsoft Graph Developer Proxy from your machine, follow 
 </details>
 
 <details>
-   <summary>💻 macOS Monterey</summary>
+   <summary>macOS Monterey</summary>
 
 1.  Remove `~/.config/msgraph-developer-proxy/rootCert.pfx` file.
 </details>
