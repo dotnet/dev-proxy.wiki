@@ -91,4 +91,4 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 
 ## On to the next step
 
-Now you’re ready to go on to the [next step](./Using-the-Microsoft-Graph-Developer-Proxy-for-the-first-time).
+Now you’re ready to go on to the [next step](./Test-a-sample-app-with-Microsoft-Graph-Developer-Proxy).
