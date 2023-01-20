@@ -46,13 +46,6 @@ Updating the path differs across operating systems, follow the steps below that 
 If you plan to use the proxy on macOS, there are some additional configuration steps that are required for you to carry out.
 
 <details>
-  <summary>Make the Microsoft Graph Proxy binary an executable</summary>
-
-1. Open a terminal prompt
-2. Execute `chmod +x ~/msgraph-developer-proxy/msgraph-developer-proxy`
-</details>
-
-<details>
   <summary>Trust the application</summary>
 macOS includes a technology called Gatekeeper, that's designed to ensure that only trusted software runs on your Mac, as the current release of Microsoft Graph Developer Proxy is not signed, you need to provide confirmation that you trust the application.
 
