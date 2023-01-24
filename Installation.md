@@ -55,7 +55,7 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 4. Open a terminal prompt
 5. Execute `msgraph-developer-proxy`. A warning prompt will be displayed with the message, `macOS cannot verify the developer of "msgraph-developer-proxy". Are you sure you want to open it?`. Select `Open` to confirm.
 6. A warning prompt will be displayed with the message, `Do you want the application "msgraph-developer-proxy" to accept incoming network connections?`. Select `Allow` to confirm.
-7. The Microsoft Graph Developer proxy will start and messaged sent to the terminal window. Press `Enter` to safely end the proxy.
+7. The Microsoft Graph Developer proxy will start and messaged sent to the terminal window. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to safely end the proxy.
 </details>
 
 <details>
