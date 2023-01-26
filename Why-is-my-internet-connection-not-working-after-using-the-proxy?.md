@@ -1,3 +1,3 @@
-If you terminate the Microsoft Graph Developer Proxy process, the proxy won't be able to unregister itself and you won't have network connection on your machine. 
+If you terminate the Microsoft Graph Developer Proxy process, the proxy won't be able to unregister itself and you won't have network connection on your machine.
 
-To restore network connection, start the proxy and close it by pressing `Enter`, which will gracefully close the proxy unregistering it on your machine and restoring the regular network connection.
+To restore network connection, start the proxy and close it by pressing <kbd>Ctrl</kbd> + <kbd>C</kbd>, which will gracefully close the proxy unregistering it on your machine and restoring the regular network connection.
