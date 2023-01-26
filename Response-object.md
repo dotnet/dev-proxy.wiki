@@ -59,3 +59,5 @@ Respond with binary data
   }
 }
 ```
+
+A sample responses file is bundled with the download ZIP called `response.sample.json`.

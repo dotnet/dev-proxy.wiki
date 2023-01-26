@@ -5,6 +5,7 @@
 * [Mock responses](./Mock-responses)
 * [Mock responses that return binary data](./Mock-responses-that-return-binary-data)
 * [Mock multiple responses to the same endpoint](./Mock-multiple-responses-to-the-same-endpoint)
+* [Change mocks file](./Change-mocks-file.md)
 
 ### Simulate errors
 
@@ -14,6 +15,11 @@
 ### Simulate behaviours
 
 * [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
+
+### Proxy settings
+
+* [Change console output to use icons](./Change-console-output-to-use-icons.md)
+* [Change logging level](./Change-logging-level.md)
 
 ### Common problems
 
