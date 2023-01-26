@@ -1,4 +1,4 @@
-To define mock responses, create a file named `responses.json` in the current working directory. 
+To define mock responses, create a file named `responses.json` in the current working directory.
 
 This allows you to define a specific set of responses for each project that you work with.
 
@@ -63,3 +63,5 @@ For a configuration file like:
 ```
 
 All `GET` requests to `https://graph.microsoft.com/v1.0/me/photo` would respond with `500 Internal Server Error`.
+
+A sample file, [responses.sample.json](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/msgraph-developer-proxy/responses.sample.json) is provided in the download ZIP.
