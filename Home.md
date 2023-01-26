@@ -46,9 +46,8 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
 * [Technical reference](./Technical-reference)
   * [App settings](./App-settings)
   * [Proxy settings](./Proxy-settings)
-  * [Response object](./Response-object)  
+  * [Response object](./Response-object)
   * [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
-  
 * [Background information](./Background-information)
   * [What is throttling?](./What-is-throttling%3F)
   * [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
