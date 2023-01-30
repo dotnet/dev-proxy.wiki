@@ -59,3 +59,4 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
 * [Background information](./Background-information)
   * [What is throttling?](./What-is-throttling%3F)
   * [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
+  * [Plugin Architecture](./Plugin-Architecture.md)
