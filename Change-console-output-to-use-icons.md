@@ -1,8 +1,8 @@
-By default, the proxy console output uses [text labels](./Console-output-text-labels.md).
+By default, the proxy console output uses [text labels](./Console-output-text-labels).
 
-If you prefer icons instead of labels, you can change the output to use either [ASCII](./Console-output-ASCII-icons.md), or NerdFont icons by using the `--labelMode` option.
+If you prefer icons instead of labels, you can change the output to use either [ASCII](./Console-output-ASCII-icons), or NerdFont icons by using the `--labelMode` option.
 
-To make the change, update the `labelMode` property value in the [appsettings.json](./App-settings.md) file stored in your installation directory.
+To make the change, update the `labelMode` property value in the [appsettings.json](./App-settings) file stored in your installation directory.
 
 ## ASCII icons
 

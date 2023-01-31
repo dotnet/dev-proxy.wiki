@@ -2,14 +2,14 @@ In v0.4, we refactored the Microsoft Graph Developer Proxy to use a Plugin based
 
 A plugin is a piece of code (DLL) that determines proxy behaviour. The proxy executes the plugin code at runtime. Developers can write custom plugins to provide behaviours of their own custom APIs.
 
-The [appsettings.json](./App-settings.md) file contains the plugin configuration.
+The [appsettings.json](./App-settings) file contains the plugin configuration.
 
 There are currently, two types of plugins, configuration, and API.
 
 By default, there are two configuration plugins provided:
 
 - **MockResponsePlugin**, provides the ability to respond to requests with mocked response.
-- **RandomErrorPlugin**, provides the ability to fail requests. It returns a random error response from a list of [supported HTTP codes](./Supported-HTTP-error-status-codes.md).
+- **RandomErrorPlugin**, provides the ability to fail requests. It returns a random error response from a list of [supported HTTP codes](./Supported-HTTP-error-status-codes).
 
 Example configuration of the `MockResponsePlugin`:
 

@@ -13,4 +13,4 @@ The table below describes each label.
 |`[  FAIL   ]`| Request has failed |
 |`[   TIP   ]`| Proxy has provided developer guidance |
 
-To use icons instead of labels, follow the [Change console output to use icons](./Change-console-output-to-use-icons.md) guide.
+To use icons instead of labels, follow the [Change console output to use icons](./Change-console-output-to-use-icons) guide.

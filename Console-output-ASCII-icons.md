@@ -12,4 +12,4 @@ The table below describes each icon.
 |`! →`| Request has failed |
 |`(i)`| Proxy has provided developer guidance |
 
-To use icons instead of labels, follow the [Change console output to use icons](./Change-console-output-to-use-icons.md) guide.
+To use icons instead of labels, follow the [Change console output to use icons](./Change-console-output-to-use-icons) guide.

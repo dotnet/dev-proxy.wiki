@@ -5,7 +5,7 @@
 * [Mock responses](./Mock-responses)
 * [Mock responses that return binary data](./Mock-responses-that-return-binary-data)
 * [Mock multiple responses to the same endpoint](./Mock-multiple-responses-to-the-same-endpoint)
-* [Change mocks file](./Change-mocks-file.md)
+* [Change mocks file](./Change-mocks-file)
 
 ### Simulate errors
 
@@ -18,8 +18,8 @@
 
 ### Proxy settings
 
-* [Change console output to use icons](./Change-console-output-to-use-icons.md)
-* [Change logging level](./Change-logging-level.md)
+* [Change console output to use icons](./Change-console-output-to-use-icons)
+* [Change logging level](./Change-logging-level)
 
 ### Common problems
 
