@@ -70,7 +70,24 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 </details>
 
 <details>
-  <summary>Configure your network adaptor to use the the Microsoft Graph Developer Proxy</summary>
+  <summary>Configure your network adaptor to use the Microsoft Graph Developer Proxy</summary>
+
+You can configure your network adaptor in two ways. 
+
+- Set the proxy using the `networksetup` command-line utility, or 
+- Set the proxy manually in `Network` settings
+
+### Set the proxy using the `networksetup` command-line utility
+
+1. Open a terminal prompt
+2. Use `networksetup -listallnetworkservices`, to list the devices on your machine.
+3. Use `networksetup -setsecurewebproxy <networkservice> <domain> <port>` (ex: `networksetup -setsecurewebproxy Wi-Fi 0.0.0.0 8000`) to set and enable the proxy on the specified device.
+
+> To disable the proxy after use, use `networksetup -setsecurewebproxystate <networkservice> off` (ex: `networksetup -setsecurewebproxystate Wi-Fi off`).
+
+> To enable the proxy for next use, use `networksetup -setsecurewebproxystate <networkservice> on` (ex: `networksetup -setsecurewebproxystate Wi-Fi on`)
+
+### Set manually in Network settings
 
 1. Open `Network` settings
 2. Select the adaptor to configure and select the `Advanced...` button
@@ -80,6 +97,7 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 6. Select `OK` and then `Apply` to confirm the changes
 
 > When you're finished using the proxy, uncheck the `Secure Web Proxy (HTTPS)` in the `Proxies` tab. Next time you want to use the proxy, you only need to enable this setting again.
+
 </details>
 
 ## On to the next step
