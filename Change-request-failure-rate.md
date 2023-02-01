@@ -3,5 +3,5 @@ By default, Graph Developer Proxy will randomly respond with [supported error co
 You can increase or decrease the likelihood to a higher value or lower value by changing the `failure-rate` setting value.
 
 ```cmd
-msgraph-developer-proxy --failure-rate 80
+mgdp --failure-rate 80
 ```

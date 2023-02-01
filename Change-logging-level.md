@@ -9,5 +9,5 @@ To change the default logging level, update the `logLevel` setting in [appsettin
 To change the logging level at run time, use the `--logLevel` command line option.
 
 ```json
-msgraph-developer-proxy --logLevel debug
+mgdp --logLevel debug
 ```
