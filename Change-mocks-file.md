@@ -3,5 +3,5 @@ By default, the proxy will look for a file called `responses.json` in the direct
 To tell proxy to use a file with a different name, use:
 
 ```sh
-msgraph-developer-proxy --mocks-file mock.json
+mgdp --mocks-file mock.json
 ```
