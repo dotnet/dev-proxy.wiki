@@ -16,14 +16,14 @@
 
 * [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
 
-### Proxy settings
-
-* [Change console output to use icons](./Change-console-output-to-use-icons)
-* [Change logging level](./Change-logging-level)
-
 ### Improve your app
 
 * [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
+
+### Change settings
+
+* [Change console output to use icons](./Change-console-output-to-use-icons)
+* [Change logging level](./Change-logging-level)
 
 ### Common problems
 
