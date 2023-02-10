@@ -21,6 +21,10 @@
 * [Change console output to use icons](./Change-console-output-to-use-icons)
 * [Change logging level](./Change-logging-level)
 
+### Improve codebase
+
+* [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
+
 ### Common problems
 
 * [Why is my internet connection not working after using the proxy?](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
