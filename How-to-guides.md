@@ -16,7 +16,7 @@
 
 * [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
 
-### Improve your app
+### Improve my app
 
 * [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
 
