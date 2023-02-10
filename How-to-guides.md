@@ -21,7 +21,7 @@
 * [Change console output to use icons](./Change-console-output-to-use-icons)
 * [Change logging level](./Change-logging-level)
 
-### Improve codebase
+### Improve your app
 
 * [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
 
