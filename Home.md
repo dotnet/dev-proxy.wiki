@@ -40,7 +40,7 @@ Microsoft Graph Developer Proxy aims to provide a better way to test application
     * [Change request failure rate](./Change-request-failure-rate)
   * [Simulate behaviours](./How-to-guides#simulate-behaviours)
     * [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
-  * [Improve app](./How-to-guides#improve-app)
+  * [Improve my app](./How-to-guides#improve-my-app)
     * [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
       * [Migrate from fetch to the Graph JavaScript SDK](https://github.com/microsoftgraph/msgraph-developer-proxy/wiki/Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK#migrate-from-fetch-to-the-graph-javascript-sdk)
       * [Handle API errors](https://github.com/microsoftgraph/msgraph-developer-proxy/wiki/Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK#handle-api-errors)
