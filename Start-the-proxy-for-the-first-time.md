@@ -114,11 +114,11 @@ The proxy shows the below output.
              └ GET https://graph.microsoft.com/v1.0/me
 ```
 
-We can see that the proxy has logged that an incoming request to the Microsoft Graph has been intercepted. A chaos response has been issued with the HTTP code `429 TooManyRequests` to fail the request. A warning has been logged as the request did not use the $select parameter, with guidance on why it should be used. A tip has been logged as the request was not issued using Microsoft Graph SDK, with guidance on why it should be used.
+We can see that the proxy has logged that an incoming request to the Microsoft Graph has been intercepted. A chaos response has been issued from the proxy with the HTTP error status code `429 TooManyRequests`. A warning has been logged as the request did not use the OData `$select` parameter, with guidance on why it should be used. A tip has been logged as the request was not issued using Microsoft Graph SDK, with guidance on why it should be used.
 
 ## Intercept requests from any API
 
-The proxy can be used to issue error responses against any API. To configure it to do so, change the contents of the `appsettings.json` file. The `appsettings.json` file is located in the `msgraph-developer-proxy` folder. 
+The proxy can be used to issue error responses against any API. To configure it to do so, change the contents of the `appsettings.json` file. The `appsettings.json` file is located in the `msgraph-developer-proxy` folder.
 
 Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array). Add a new entry containing the URL of the API you want to use the proxy with. For example, if you wanted to intercept requests made to the Open AI API, you would add `"https://api.openai.com/v1/*".
 
@@ -126,3 +126,8 @@ Issue a request from the command line to test the proxy.
 
 ## Next steps
 
+You've been able to run and test the proxy from the command line.
+
+If you wish to test the proxy against a sample web application, continue to the [next part](./Test-a-sample-app-with-Microsoft-Graph-Developer-Proxy) of the tutorial.
+
+If you want to learn more about simulating errors and mocking responses, take a look at our [How-to guides](./How-to-guides).
