@@ -36,7 +36,7 @@ Updating the path differs across operating systems. Follow the steps below that 
 > *The example shows how to add the Microsoft Graph Developer Proxy to PATH when using [zsh](https://www.zsh.org/) shell, depending on the shell you have, your profile file may differ.
 </details>
 
-## Additional configuration for macOS
+## Extra configuration for macOS
 
 If you are using macOS, there are extra configuration steps required for you to carry out.
 
