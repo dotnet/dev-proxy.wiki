@@ -122,12 +122,8 @@ The proxy can be used to issue error responses against any API. To configure it 
 
 Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array). Add a new entry containing the URL of the API you want to use the proxy with. For example, if you wanted to intercept requests made to the Open AI API, you would add `"https://api.openai.com/v1/*"`.
 
-Issue a request from the command line to test the proxy.
+## On to the next step
 
-## Next steps
+Now you’re ready to go on to the [next step](https://github.com/microsoftgraph/msgraph-developer-proxy/wiki/Start-the-proxy-for-the-first-time/Test-a-sample-app-with-Microsoft-Graph-Developer-Proxy) to test a sample web application that uses Microsoft Graph API using the proxy.
 
-You've been able to run and test the proxy from the command line.
-
-If you wish to test the proxy against a sample web application, continue to the [next part](./Test-a-sample-app-with-Microsoft-Graph-Developer-Proxy) of the tutorial.
-
-If you want to learn more about simulating errors and mocking responses, take a look at our [How-to guides](./How-to-guides).
+However, if you want to learn more about how to simulate errors and mock responses, take a look at our [How-to guides](./How-to-guides).
