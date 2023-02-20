@@ -41,7 +41,7 @@ Updating the path differs across operating systems. Follow the steps below that 
 If you are using macOS, there are extra configuration steps required for you to carry out.
 
 <details>
-  <summary>Trust the application</summary>
+  <summary>1. Trust the application</summary>
 macOS includes a technology called [Gatekeeper](https://support.apple.com/en-gb/guide/security/sec5599b66df/web). This ensures that only trusted software runs on your machine.
 
 As the current release of proxy is not signed, you will need to trust the application.
@@ -56,7 +56,7 @@ As the current release of proxy is not signed, you will need to trust the applic
 </details>
 
 <details>
-  <summary>Trust the certificate used to decrypt HTTPS traffic</summary>
+  <summary>2. Trust the certificate used to decrypt HTTPS traffic</summary>
 
 1. Open `Keychain Access`
 2. Enter `Titanium Root Certificate Authority` in the search box
@@ -67,7 +67,7 @@ As the current release of proxy is not signed, you will need to trust the applic
 </details>
 
 <details>
-  <summary>Configure your network adaptor to use the Microsoft Graph Developer Proxy</summary>
+  <summary>3. Configure your network adaptor to use the Microsoft Graph Developer Proxy</summary>
 
 You can configure your network adaptor in two ways.
 
