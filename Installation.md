@@ -2,23 +2,18 @@ This is the part of the tutorial with the greatest potential for stumbling-block
 
 If you do run into any difficulties, please don’t hesitate to contact us by raising a [new issue](https://github.com/microsoftgraph/msgraph-developer-proxy/issues/new) and we will be glad to help you out.
 
-## Download latest Microsoft Graph Developer Proxy release
+## Download latest release
 
-The proxy is provided as an executable which you can download for your operating system from the [Releases](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) page.
+1. [Download](https://github.com/microsoftgraph/msgraph-developer-proxy/releases) the ZIP file for your operating system.
+2. Extract the contents of the ZIP into a folder.
 
-1. Download the package for your operating system.
-2. Create a folder called `msgraph-developer-proxy` in your `home` directory.
-3. Extract the contents of the package into the `msgraph-developer-proxy` folder.
+> ℹ️ We recommend extracting the files to a folder called `msgraph-developer-proxy` in your `home` directory. The tutorial steps assume that you have saved the files to this location, but you can store them anywhere.
 
-> ℹ️ You can store the proxy files in any location, however we have done this for the sake of simplicity whilst you follow the tutorial. If you want to store the files in a different location, we recommend doing that _after_ you have completed the tutorial.
-
-## Make Microsoft Graph Developer Proxy globally available
-
-This is an optional step, but to fully benefit of all features of Microsoft Graph Developer Proxy, we recommend that you add its location to the environment path for your operating system. 
+## Make the proxy globally available
 
 This will enable you to start the proxy from any directory and will be able to use project-specific mock responses.
 
-Updating the path differs across operating systems, follow the steps below that are relevant to the operating system that you use.
+Updating the path differs across operating systems. Follow the steps below that are relevant to the operating system that you use.
 
 <details>
   <summary>Windows 11</summary>
@@ -43,11 +38,13 @@ Updating the path differs across operating systems, follow the steps below that 
 
 ## Additional configuration for macOS
 
-If you plan to use the proxy on macOS, there are some additional configuration steps that are required for you to carry out.
+If you are using macOS, there are extra configuration steps required for you to carry out.
 
 <details>
   <summary>Trust the application</summary>
-macOS includes a technology called Gatekeeper, that's designed to ensure that only trusted software runs on your Mac, as the current release of Microsoft Graph Developer Proxy is not signed, you need to provide confirmation that you trust the application.
+macOS includes a technology called [Gatekeeper](https://support.apple.com/en-gb/guide/security/sec5599b66df/web). This ensures that only trusted software runs on your machine.
+
+As the current release of proxy is not signed, you will need to trust the application.
 
 1. Open a terminal prompt
 2. Execute `msgraph-developer-proxy`. A warning prompt will be displayed with the message, `"msgraph-developer-proxy" cannot be opened because the developer cannot be verified`. Select `Cancel` to close the prompt.
@@ -72,10 +69,10 @@ macOS includes a technology called Gatekeeper, that's designed to ensure that on
 <details>
   <summary>Configure your network adaptor to use the Microsoft Graph Developer Proxy</summary>
 
-You can configure your network adaptor in two ways. 
+You can configure your network adaptor in two ways.
 
-- Set the proxy using the `networksetup` command-line utility, or 
-- Set the proxy manually in `Network` settings
+- Set the proxy manually in `Network` settings, or
+- Set the proxy using the `networksetup` command-line utility
 
 ### Set the proxy using the `networksetup` command-line utility
 
@@ -87,7 +84,7 @@ You can configure your network adaptor in two ways.
 
 > To enable the proxy for next use, use `networksetup -setsecurewebproxystate <networkservice> on` (ex: `networksetup -setsecurewebproxystate Wi-Fi on`)
 
-### Set manually in Network settings
+### Set the proxy manually in Network settings
 
 1. Open `Network` settings
 2. Select the adaptor to configure and select the `Advanced...` button
@@ -96,7 +93,7 @@ You can configure your network adaptor in two ways.
 5. Enter `0.0.0.0`:`8000` in the `Secure Web Proxy Server` field.
 6. Select `OK` and then `Apply` to confirm the changes
 
-> When you're finished using the proxy, uncheck the `Secure Web Proxy (HTTPS)` in the `Proxies` tab. Next time you want to use the proxy, you only need to enable this setting again.
+> ℹ️ When you're finished using the proxy, uncheck the `Secure Web Proxy (HTTPS)` in the `Proxies` tab. Next time you want to use the proxy, you only need to enable this setting again.
 
 </details>
 
