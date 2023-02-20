@@ -120,7 +120,7 @@ We can see that the proxy has logged that an incoming request to the Microsoft G
 
 The proxy can be used to issue error responses against any API. To configure it to do so, change the contents of the `appsettings.json` file. The `appsettings.json` file is located in the `msgraph-developer-proxy` folder.
 
-Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array). Add a new entry containing the URL of the API you want to use the proxy with. For example, if you wanted to intercept requests made to the Open AI API, you would add `"https://api.openai.com/v1/*".
+Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array). Add a new entry containing the URL of the API you want to use the proxy with. For example, if you wanted to intercept requests made to the Open AI API, you would add `"https://api.openai.com/v1/*"`.
 
 Issue a request from the command line to test the proxy.
 
