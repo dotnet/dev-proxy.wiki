@@ -1,3 +1,11 @@
+This is a step-by-step introduction intended for beginners.
+
+In this tutorial you will learn how to use the Microsoft Graph Developer Proxy for the first time.
+
+***
+
+## First run
+
 Depending on your operating system you will have different first run behaviours.
 
 Expand the relevant section and follow the steps to run the proxy for the first time.
@@ -19,7 +27,7 @@ Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTPS Proxy
 Press Ctrl + C to stop the Microsoft Graph Developer Proxy
 ```
 
-Every time you start the proxy it is registered as a system wide proxy and is de-registered when you stop the proxy using <kbd>Ctrl</kbd> + <kbd>C</kbd>.
+Every time you start the proxy it is registered as a system wide proxy and is de-registered when you stop the proxy using <kbd>Ctrl</kbd> + <kbd>C</kbd>. Closing the shell prompt with stopping the proxy correctly can cause issues. See Common problems https://github.com/microsoftgraph/msgraph-developer-proxy/wiki/How-to-guides#common-problems
 </details>
 
 <details>
@@ -45,19 +53,34 @@ Every time you use the proxy, you will need to ensure that you have enabled the 
 
 The proxy is running with the following defaults.
 
-- There will be a 50% chance of a request being failed with a random [supported HTTP error code](./Supported-HTTP-error-codes).
-- Any requests sent to Microsoft Graph and SharePoint Online APIs will be intercepted.
-- No requests will be mocked as `responses.json` cannot be found.
+- There will be a 50% chance of a request being failed with a random [supported HTTP error status codes](./Supported-HTTP-error-status-codes).
+- All requests sent to Microsoft Graph and SharePoint Online APIs will be intercepted.
+- No requests will be mocked.
 
-Stop the proxy by using <kbd>Ctrl</kbd> + <kbd>C</kbd>.
+## Stop the proxy process safely
 
-To test that the proxy is setup correctly, let's start the proxy again. This time let's configure it so that all requests fail with a 429 and disable mocks. We will issue a request to the Microsoft Graph as a test.
+When you no longer require the proxy to be running you should always end the proxy process safely.
+
+To safely end the proxy process:
+
+1. Switch to the terminal window where the proxy process is running
+2. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop the process
+
+> ⚠️ If you shutdown the terminal session, the proxy will not be unregistered correctly which may lead to you experiencing some [common problems](./How-to-guides#common-problems).
+
+> ℹ️ If you are using macOS, you should also uncheck the `Secure Web Proxy (HTTPS)` proxy configured on your network adaptor when you no longer need to use the proxy.
+
+## Test from command line
+
+To test that the proxy is setup correctly, let's stop and start the proxy again.
+
+This time let's provide some options to configure the proxy so that all requests fail with a 429 response and disable mocks.
 
 ```sh
 msgraph-developer-proxy --no-mocks --allowed-errors 429 --failure-rate 100
 ```
 
-Send an HTTP request from the command line.
+From the command line issue a request to the Microsoft Graph.
 
 <details>
   <summary>PowerShell</summary>
@@ -75,7 +98,9 @@ curl -ikx http://0.0.0.0:8000 https://graph.microsoft.com/v1.0/me
 ```
 </details>
 
-The request will be intercepted by the proxy. A 429 response is issued and the below output is generated.
+The request is intercepted by the proxy and a 429 response is issued.
+
+The proxy shows the below output.
 
 ```
 [ REQUEST ]    GET https://graph.microsoft.com/v1.0/me
@@ -89,6 +114,15 @@ The request will be intercepted by the proxy. A 429 response is issued and the b
              └ GET https://graph.microsoft.com/v1.0/me
 ```
 
-We can see that the proxy has logged that an incoming request to the Microsoft Graph has been intercepted. A chaos response has been issued with the HTTP code `429 TooManyRequests` to fail the request.
+We can see that the proxy has logged that an incoming request to the Microsoft Graph has been intercepted. A chaos response has been issued with the HTTP code `429 TooManyRequests` to fail the request. A warning has been logged as the request did not use the $select parameter, with guidance on why it should be used. A tip has been logged as the request was not issued using Microsoft Graph SDK, with guidance on why it should be used.
 
-The proxy can be used against any API, so if you want to s
+## Intercept requests from any API
+
+The proxy can be used to issue error responses against any API. To configure it to do so, change the contents of the `appsettings.json` file. The `appsettings.json` file is located in the `msgraph-developer-proxy` folder. 
+
+Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array). Add a new entry containing the URL of the API you want to use the proxy with. For example, if you wanted to intercept requests made to the Open AI API, you would add `"https://api.openai.com/v1/*".
+
+Issue a request from the command line to test the proxy.
+
+## Next steps
+
