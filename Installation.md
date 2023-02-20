@@ -11,7 +11,7 @@ If you do run into any difficulties, please don’t hesitate to contact us by ra
 
 ## Make the proxy globally available
 
-This will enable you to start the proxy from any directory and will be able to use project-specific mock responses.
+This enables starting the proxy from any directory and project specific mock responses.
 
 Updating the path differs across operating systems. Follow the steps below that are relevant to the operating system that you use.
 
