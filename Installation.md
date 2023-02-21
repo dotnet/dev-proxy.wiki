@@ -38,4 +38,4 @@ Updating the path differs across operating systems. Follow the steps below that 
 
 ## On to the next step
 
-Now you’re ready to go on to the [next step](./Using-the-proxy-for-the-first-time.md).
+Now you’re ready to go on to the [next step](./Using-the-proxy-for-the-first-time).
