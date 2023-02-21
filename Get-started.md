@@ -1,7 +1,7 @@
-The tutorial will introduce you to the Microsoft Graph Developer Proxy and show you how to use its features. This will help you build more resilient applications.
+The tutorial will introduce you to the Microsoft Graph Developer Proxy and show you how to use its features.
 
 It assumes you are comfortable with the command line and understand the basics of HTTP.
 
 1. [Installation](./Installation)
-2. [Test a sample app with Microsoft Graph Developer Proxy](./Test-a-sample-app-with-Microsoft-Graph-Developer-Proxy)
-3. [Uninstall](./Uninstall)
+1. [Using the proxy for the first time](./Using-the-proxy-for-the-first-time.md)
+1. [Test a JavaScript client-side web application](./Test-a-JavaScript-client-side-web-application)
