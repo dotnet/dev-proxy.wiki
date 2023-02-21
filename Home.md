@@ -1,8 +1,6 @@
-Microsoft Graph Developer Proxy is a command line tool.
+Simulate real world behaviours of Microsoft Graph and other APIs.
 
-It simulates real world behaviours of Microsoft Graph and other APIs.
-
-It aims to provide a better way to test applications.
+Microsoft Graph Developer Proxy is a command line tool that aims to provide a better way to test applications.
 
 Use the proxy to:
 
@@ -10,9 +8,9 @@ Use the proxy to:
 - Mock responses.
 - Simulate throttling.
 
-Identify and fix issues in your code early in the development cycle. Before they reach production.
+Identify and fix issues in your code early, before they reach production.
 
-[Get started](./Get-started). **Tutorials**. A hands-on introduction to Microsoft Graph Developer Proxy for developers.
+[Get started](./Get-started). **Tutorials**. A hands-on introduction to Microsoft Graph Developer Proxy.
 
 [How-to](./How-to-guides). **Step-by-step guides**. Covers key tasks and operations, and solutions to common problems.
 
