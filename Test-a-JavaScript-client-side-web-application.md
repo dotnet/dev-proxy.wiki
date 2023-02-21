@@ -1,6 +1,6 @@
 This is a step-by-step tutorial intended for beginners.
 
-> ⚠️ It assumes that you have started the proxy on your machine before. If not, do that [now](./Start-the-proxy-for-the-first-time.md).
+> ⚠️ It assumes that you have started the proxy on your machine before. If not, do that [now](./Start-the-proxy-for-the-first-time).
 
 You will learn how to use the proxy against a sample JavaScript client-side web application that calls Microsoft Graph.
 
@@ -72,4 +72,4 @@ Now you’re ready to go on to the next step.
 
 Take a look at our [How-to guides](./How-to-guides) to learn more about how to configure the proxy
 
-Or, try our [sample JavaScript client-side web application](./Test-a-JavaScript-client-side-web-application.md) with the proxy.
+Or, try our [sample JavaScript client-side web application](./Test-a-JavaScript-client-side-web-application) with the proxy.

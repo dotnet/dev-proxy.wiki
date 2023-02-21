@@ -149,4 +149,4 @@ Now you’re ready to go on to the next step.
 
 Take a look at our [How-to guides](./How-to-guides) to learn more about how to configure the proxy.
 
-To understand how the proxy works against a JavaScript client-side web application that makes requests to Microsoft Graph, try our [sample](./Test-a-JavaScript-client-side-web-application.md) app tutorial.
+To understand how the proxy works against a JavaScript client-side web application that makes requests to Microsoft Graph, try our [sample](./Test-a-JavaScript-client-side-web-application) app tutorial.

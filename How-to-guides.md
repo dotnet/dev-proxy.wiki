@@ -27,7 +27,7 @@
 
 ### Common problems
 
-* [Uninstall](./Uninstall.md)
+* [Uninstall](./Uninstall)
 * [Why is my internet connection not working after using the proxy?](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
 * [Why do I keep getting 429 responses?](./Why-do-I-keep-getting-429-responses%3F)
 * [Why do all requests fail with gateway timeout?](./Why-do-all-requests-fail-with-gateway-timeout%3F)
