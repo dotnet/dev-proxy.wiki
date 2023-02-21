@@ -1,6 +1,6 @@
 This is a step-by-step tutorial intended for beginners.
 
-> ⚠️ It assumes that you completed the installation steps. If not, do that [now](./Installation.md).
+> ⚠️ It assumes that you completed the installation steps. If not, do that [now](./Installation).
 
 You will learn how to use the Microsoft Graph Developer Proxy for the first time.
 
