@@ -19,7 +19,7 @@ Expand the relevant section below and follow the steps.
 
 The terminal will display the following output:
 
-```cmd
+```text
   WARNING: File responses.json not found in the current directory. No mocks will be provided
 Listening on 0.0.0.0: 8000
 Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTP Proxy
@@ -41,7 +41,7 @@ Press Ctrl + C to stop the Microsoft Graph Developer Proxy
 
 The terminal will display the following output:
 
-```cmd
+```text
   WARNING: File responses.json not found in the current directory. No mocks will be provided
 Listening on 0.0.0.0:8000...
   WARNING: Configure your operating system to use this proxy's port and address
