@@ -37,7 +37,7 @@ Press Ctrl + C to stop the Microsoft Graph Developer Proxy
 1. **Trust the application**. macOS includes a security technology called [Gatekeeper](https://support.apple.com/en-gb/guide/security/sec5599b66df/web), which is designed to help ensure that only trusted software runs on a user’s Mac. As the current release is not signed by a verified developer, it will block the proxy from starting. Open the `msgraph-developer-proxy folder` in Finder. Press <kbd>ctrl</kbd> and click the `msgraph-developer-proxy` executable. Choose `Open` from the menu, and then click `Open` in the dialog that appears. Enter your admin name and password to open the app.
 2. **Accept incoming connections**. A warning will show. Select `Allow` to confirm.
 3. **Trust the certificate**. The proxy will install a certificate called `Titanium Root Certificate Authority`. Open `Keychain Access`. Enter `Titanium Root Certificate Authority` in the search box. Open the certificate shown by double clicking it. Expand the `Trust` section. Change the `When using this certificate:` dropdown to `Always Trust`. Close the certificate window and confirm changes. Enter your admin name and password to confirm your settings.
-4. **Configure your network adaptor**. Open `Network` settings. Select the adaptor to configure and select the `Advanced...` button. Go to the `Proxies` tab. Check `Secure Web Proxy (HTTPS)` in the list of configurable proxies. Enter `0.0.0.0`:`8000` in the `Secure Web Proxy Server` field. Select `OK` and then `Apply` to confirm the changes.
+4. **Configure your network device**. Open `Network` settings. Select the device to configure and select the `Advanced...` button. Go to the `Proxies` tab. Check `Secure Web Proxy (HTTPS)` in the list of configurable proxies. Enter `0.0.0.0`:`8000` in the `Secure Web Proxy Server` field. Select `OK` and then `Apply` to confirm the changes.
 
 The terminal will display the following output:
 
@@ -66,7 +66,7 @@ Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to safely stop the proxy.
 
 If you shutdown the terminal session, the proxy will not be unregistered correctly. This may lead to you experiencing some [common problems](./How-to-guides#common-problems).
 
-If you are using macOS, you should also disable the `Secure Web Proxy (HTTPS)` proxy on your network adaptor.
+If you are using macOS, you should also disable the `Secure Web Proxy (HTTPS)` proxy on your network device.
 
 ## 3. Test from command line
 

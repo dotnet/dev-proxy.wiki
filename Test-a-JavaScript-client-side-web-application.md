@@ -34,7 +34,7 @@ Follow the instructions in [samples/readme.md](https://github.com/microsoftgraph
 
 Open a terminal prompt, enter `msgraph-developer-proxy` and press <kbd>Enter</kbd>.
 
-> ℹ️ If you are using macOS, you will also need to enable the `Secure Web Proxy (HTTPS)` proxy on your network adaptor.
+> ℹ️ If you are using macOS, you will also need to enable the `Secure Web Proxy (HTTPS)` proxy on your network device.
 
 ## 3. Launch the sample app
 
@@ -64,7 +64,7 @@ View the proxy output and take a moment to refresh the sample app. See how the s
 
 Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop the process.
 
-> ℹ️ If you are using macOS, you will also need to disable the `Secure Web Proxy (HTTPS)` proxy on your network adaptor.
+> ℹ️ If you are using macOS, you will also need to disable the `Secure Web Proxy (HTTPS)` proxy on your network device.
 
 ## On to the next step
 
