@@ -19,21 +19,21 @@ Updating the path differs across operating systems. Follow the steps below that 
   <summary>Windows 11</summary>
 
   1. Open the `Start` menu.
-  2. Enter `Edit environment variables for your account` into the search box, select the result in the list to open the `Environment Variables` dialog box.
-  3. In the `User variables for <username>` section, select the row with the variable name of `Path` and select the `Edit...` button.
-  4. In the `Edit environment variable` dialog box, select the `New` button.
-  5. Enter `%USERPROFILE%\msgraph-developer-proxy` into the new row and select `OK`.
-  6. Select `OK` to confirm changes.
+  1. Enter `Edit environment variables for your account` into the search box, select the result in the list to open the `Environment Variables` dialog box.
+  1. In the `User variables for <username>` section, select the row with the variable name of `Path` and select the `Edit...` button.
+  1. In the `Edit environment variable` dialog box, select the `New` button.
+  1. Enter `%USERPROFILE%\msgraph-developer-proxy` into the new row and select `OK`.
+  1. Select `OK` to confirm changes.
 </details>
 
 <details>
   <summary>macOS Monterey</summary>
 
-  1. Open your shell profile* in a text editor > `~/.zshrc`.
-  2. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`.
-  3. Reload your profile > `source ~/.zshrc`.
+> The example shows how to add the proxy to PATH when using [zsh](https://www.zsh.org/) shell. Depending on the shell you have, your profile file may differ.
 
-> *The example shows how to add the Microsoft Graph Developer Proxy to PATH when using [zsh](https://www.zsh.org/) shell, depending on the shell you have, your profile file may differ.
+  1. Open your shell profile in a text editor > `~/.zshrc`.
+  1. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`.
+  1. Reload your profile > `source ~/.zshrc`.
 </details>
 
 ## On to the next step
