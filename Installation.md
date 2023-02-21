@@ -29,7 +29,7 @@ Updating the path differs across operating systems. Follow the steps below that 
 <details>
   <summary>macOS Monterey</summary>
 
-> The example shows how to add the proxy to PATH when using [zsh](https://www.zsh.org/) shell. Depending on the shell you have, your profile file may differ.
+The below steps show how to add the proxy to PATH when using [zsh](https://www.zsh.org/) shell. Depending on the shell you use, your profile file may differ.
 
   1. Open your shell profile in a text editor > `~/.zshrc`.
   1. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`.
