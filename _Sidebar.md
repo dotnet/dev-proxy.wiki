@@ -4,7 +4,7 @@
 
 - [Installation](./Installation)
 - [Using the proxy for the first time](./Using-the-proxy-for-the-first-time)
-- [Test a sample app with Microsoft Graph Developer Proxy](./Test-a-JavaScript-client-side-web-application)
+- [Test a JavaScript client-side web application](./Test-a-JavaScript-client-side-web-application)
 
 [How-to guides](./How-to-guides)
 
