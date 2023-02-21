@@ -125,11 +125,15 @@ The proxy has:
 
 ## 4. Intercept requests from any API
 
-The proxy can  issue error responses for any API. To add you own API, change the contents of the `appsettings.json` file. Open the `msgraph-developer-proxy` folder to find the `appsettings.json` file. Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array).
+The proxy can  issue error responses for any API. To add you own API, change the contents of the `appsettings.json` file. 
 
-Add a new entry containing the URL of the API you want to use the proxy with. For example, if you want to intercept requests made to the Open AI API, add `"https://api.openai.com/v1/*"`.
+1. Open the `msgraph-developer-proxy` folder to find the `appsettings.json` file. 
+1. Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array).
+1. Add a new entry containing the URL of the API you want to use the proxy with. For example, if you want to intercept requests made to the Open AI API, add `"https://api.openai.com/v1/*"`.
 
-Restart the proxy process, and issue a network request from the command line. The proxy will now intercept traffic sent to your API.
+Restart the proxy and issue a network request from the command line to the API.
+
+The proxy will now intercept requests sent to your API.
 
 ## 5. Show help and usage information
 
