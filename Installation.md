@@ -36,67 +36,6 @@ Updating the path differs across operating systems. Follow the steps below that 
 > *The example shows how to add the Microsoft Graph Developer Proxy to PATH when using [zsh](https://www.zsh.org/) shell, depending on the shell you have, your profile file may differ.
 </details>
 
-## Extra configuration for macOS
-
-If you are using macOS, there are extra configuration steps required for you to carry out.
-
-<details>
-  <summary>1. Trust the application</summary>
-macOS includes a technology called [Gatekeeper](https://support.apple.com/en-gb/guide/security/sec5599b66df/web). This ensures that only trusted software runs on your machine.
-
-As the current release of proxy is not signed, you will need to trust the application.
-
-1. Open a terminal prompt
-2. Execute `msgraph-developer-proxy`. A warning prompt will be displayed with the message, `"msgraph-developer-proxy" cannot be opened because the developer cannot be verified`. Select `Cancel` to close the prompt.
-3. Open the `General` tab in the `Security & Privacy` settings. Select `Allow anyway` to trust the app.
-4. Open a terminal prompt
-5. Execute `msgraph-developer-proxy`. A warning prompt will be displayed with the message, `macOS cannot verify the developer of "msgraph-developer-proxy". Are you sure you want to open it?`. Select `Open` to confirm.
-6. A warning prompt will be displayed with the message, `Do you want the application "msgraph-developer-proxy" to accept incoming network connections?`. Select `Allow` to confirm.
-7. The Microsoft Graph Developer proxy will start and messaged sent to the terminal window. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to safely end the proxy.
-</details>
-
-<details>
-  <summary>2. Trust the certificate used to decrypt HTTPS traffic</summary>
-
-1. Open `Keychain Access`
-2. Enter `Titanium Root Certificate Authority` in the search box
-3. Open the certificate by double clicking it
-4. Expand the `Trust` section
-5. Change the `When using this certificate:` dropdown to `Always Trust`
-6. Close the certificate window and confirm changes
-</details>
-
-<details>
-  <summary>3. Configure your network adaptor to use the Microsoft Graph Developer Proxy</summary>
-
-You can configure your network adaptor in two ways.
-
-- Set the proxy manually in `Network` settings, or
-- Set the proxy using the `networksetup` command-line utility
-
-### Set the proxy using the `networksetup` command-line utility
-
-1. Open a terminal prompt
-2. Use `networksetup -listallnetworkservices`, to list the devices on your machine.
-3. Use `networksetup -setsecurewebproxy <networkservice> <domain> <port>` (ex: `networksetup -setsecurewebproxy Wi-Fi 0.0.0.0 8000`) to set and enable the proxy on the specified device.
-
-> To disable the proxy after use, use `networksetup -setsecurewebproxystate <networkservice> off` (ex: `networksetup -setsecurewebproxystate Wi-Fi off`).
-
-> To enable the proxy for next use, use `networksetup -setsecurewebproxystate <networkservice> on` (ex: `networksetup -setsecurewebproxystate Wi-Fi on`)
-
-### Set the proxy manually in Network settings
-
-1. Open `Network` settings
-2. Select the adaptor to configure and select the `Advanced...` button
-3. Go to the `Proxies` tab
-4. Check `Secure Web Proxy (HTTPS)` in the list of configurable proxies
-5. Enter `0.0.0.0`:`8000` in the `Secure Web Proxy Server` field.
-6. Select `OK` and then `Apply` to confirm the changes
-
-> ℹ️ When you're finished using the proxy, uncheck the `Secure Web Proxy (HTTPS)` in the `Proxies` tab. Next time you want to use the proxy, you only need to enable this setting again.
-
-</details>
-
 ## On to the next step
 
-Now you’re ready to go on to the [next step](./Test-a-sample-app-with-Microsoft-Graph-Developer-Proxy).
+Now you’re ready to go on to the [next step](./Start-the-proxy-for-the-first-time.md).
