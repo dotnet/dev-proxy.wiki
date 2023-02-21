@@ -123,17 +123,42 @@ The proxy has:
 1. Generated a warning as the request did not include the OData `$select` parameter.
 1. Generated a tip as the request was not made using a Microsoft Graph SDK.
 
-## 4. Intercept requests from any API
+## 4. Intercept requests to any API
 
-The proxy can  issue error responses for any API. To add you own API, change the contents of the `appsettings.json` file. 
+The proxy can issue error responses for any API. To add your own API, change the contents of the `appsettings.json` file. 
 
 1. Open the `msgraph-developer-proxy` folder to find the `appsettings.json` file. 
-1. Open the file in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array).
-1. Add a new entry containing the URL of the API you want to use the proxy with. For example, if you want to intercept requests made to the Open AI API, add `"https://api.openai.com/v1/*"`.
+1. Open the `appsettings.json` in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array).
+1. Add a new entry containing the URL of the API you want to use the proxy with.
 
-Restart the proxy and issue a network request from the command line to the API.
+For example, if your API has the URL, `https://myapp/api`, your `appsettings.json` file will look something like:
 
-The proxy will now intercept requests sent to your API.
+```json
+{
+  "plugins": [ ... ],
+  "urlsToWatch": [
+    "https://myapp/api/*"
+    "https://graph.microsoft.com/v1.0/*",
+    "https://graph.microsoft.com/beta/*",
+    "https://graph.microsoft.us/v1.0/*",
+    "https://graph.microsoft.us/beta/*",
+    "https://dod-graph.microsoft.us/v1.0/*",
+    "https://dod-graph.microsoft.us/beta/*",
+    "https://microsoftgraph.chinacloudapi.cn/v1.0/*",
+    "https://microsoftgraph.chinacloudapi.cn/beta/*",
+    "https://*.sharepoint.*/*_api/*",
+    "https://*.sharepoint.*/*_vti_bin/*",
+    "https://*.sharepoint-df.*/*_api/*",
+    "https://*.sharepoint-df.*/*_vti_bin/*"
+  ],
+  "mocksPlugin": { ... },
+  "randomErrorsPlugin": { ... },
+  "labelMode": "text",
+  "logLevel": "info"
+}
+```
+
+Restart the proxy for the change to take effect. Issue a network request from the command line to the API. The proxy will now intercept requests sent to your API.
 
 ## 5. Show help and usage information
 
