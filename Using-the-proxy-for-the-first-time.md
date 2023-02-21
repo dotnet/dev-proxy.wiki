@@ -121,7 +121,7 @@ The proxy has:
 1. Intercepted a request made to Microsoft Graph.
 1. Issued a chaos response with HTTP error status code, `429 Too Many Requests`.
 1. Generated a warning as the request did not include the OData `$select` parameter.
-1. Generated a tip as the request was not made using a Microsoft Graph API.
+1. Generated a tip as the request was not made using a Microsoft Graph SDK.
 
 ## 4. Intercept requests from any API
 
