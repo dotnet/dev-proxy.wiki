@@ -158,7 +158,7 @@ For example, if your API has the URL, `https://myapp/api`, your `appsettings.jso
 }
 ```
 
-Restart the proxy for the change to take effect. Issue a network request from the command line to the API. The proxy will now intercept requests sent to your API.
+Stop and start the proxy for the change to take effect. Issue a network request from the command line to the API. The proxy will now intercept requests sent to your API.
 
 ## 5. Show help and usage information
 
