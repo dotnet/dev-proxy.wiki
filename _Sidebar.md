@@ -17,6 +17,7 @@
 - [Change request failure rate](./Change-request-failure-rate)
 - [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
 - [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
+- [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
 - [Change console output to use icons](./Change-console-output-to-use-icons)
 - [Change logging level](./Change-logging-level)
 - [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
