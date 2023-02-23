@@ -32,7 +32,7 @@ Follow the instructions in [samples/readme.md](https://github.com/microsoftgraph
 
 ## 2. Start the proxy
 
-Open a terminal prompt, enter `msgraph-developer-proxy` and press <kbd>Enter</kbd>.
+Open a terminal prompt, enter `mgdp` and press <kbd>Enter</kbd>.
 
 > ℹ️ If you are using macOS, you will also need to enable the `Secure Web Proxy (HTTPS)` proxy on your network device.
 
