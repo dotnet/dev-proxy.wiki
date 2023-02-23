@@ -9,9 +9,15 @@
 
 ### Simulate errors
 
+<<<<<<< HEAD
 - [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
 - [Change request failure rate](./Change-request-failure-rate)
 - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
+=======
+* [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
+* [Change request failure rate](./Change-request-failure-rate)
+* [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
+>>>>>>> f089a4b (Add 'Simulate errors from non Microsoft 365 APIs'  How-to guide)
 
 ### Simulate behaviors
 
