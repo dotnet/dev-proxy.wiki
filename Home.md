@@ -46,6 +46,7 @@ Identify and fix issues in your code early, before they reach production.
   - [Simulate errors](./How-to-guides#simulate-errors)
     - [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
     - [Change request failure rate](./Change-request-failure-rate)
+    - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
   - [Simulate behaviours](./How-to-guides#simulate-behaviors)
     - [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
   - [Improve my app](./How-to-guides#improve-my-app)
