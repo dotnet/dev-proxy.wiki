@@ -49,6 +49,8 @@ Identify and fix issues in your code early, before they reach production.
     - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
   - [Simulate behaviours](./How-to-guides#simulate-behaviors)
     - [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
+  - [Record]
+    - [Record and export proxy activity](./Record-and-export-proxy-activity)
   - [Improve my app](./How-to-guides#improve-my-app)
     - [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
       - [Migrate from fetch to the Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK#migrate-from-fetch-to-the-graph-javascript-sdk)
