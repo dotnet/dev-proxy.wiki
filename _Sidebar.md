@@ -38,4 +38,12 @@
 
 - [What is throttling](./What-is-throttling%3F)
 - [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
+<<<<<<< HEAD
 - [Plugin architecture](./Plugin-architecture)
+=======
+<<<<<<< HEAD
+- [Plugin Architecture](./Plugin-architecture)
+=======
+- [Plugin architecture](./Plugin-architecture)
+>>>>>>> 9695ded (Update plugin architecture page)
+>>>>>>> 289d4f9 (Update plugin architecture page)
