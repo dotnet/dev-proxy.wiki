@@ -10,6 +10,7 @@
 ### Simulate errors
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
 - [Change request failure rate](./Change-request-failure-rate)
 - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
@@ -18,6 +19,11 @@
 * [Change request failure rate](./Change-request-failure-rate)
 * [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
 >>>>>>> f089a4b (Add 'Simulate errors from non Microsoft 365 APIs'  How-to guide)
+=======
+- [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
+- [Change request failure rate](./Change-request-failure-rate)
+- [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
+>>>>>>> 5bab079 (Add 'Record and export proxy activity' How-to guide)
 
 ### Simulate behaviors
 
@@ -38,7 +44,7 @@
 
 ### Common problems
 
-* [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
-* [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses%3F)
-* [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout%3F)
-* [Uninstall](./Uninstall)
+- [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
+- [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses%3F)
+- [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout%3F)
+- [Uninstall](./Uninstall)
