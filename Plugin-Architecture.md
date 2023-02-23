@@ -6,10 +6,12 @@ The [appsettings.json](./App-settings) file contains the plugin configuration.
 
 There are currently, two types of plugins, configuration, and API.
 
-By default, there are two configuration plugins provided:
+By default, there are four configuration plugins provided:
 
-- **MockResponsePlugin**, provides the ability to respond to requests with mocked response.
+- **MockResponsePlugin**, provides the ability to respond to requests with a mocked response.
 - **RandomErrorPlugin**, provides the ability to fail requests. It returns a random error response from a list of [supported HTTP codes](./Supported-HTTP-error-status-codes).
+- **ODataPagingGuidancePlugin**, provides guidance when paging URLs are created manually instead of using the API response.
+- **ExecutionSummaryPlugin**, provides the ability to export proxy activity to a summary report.
 
 Example configuration of the `MockResponsePlugin`:
 
@@ -30,8 +32,9 @@ The `configSection` takes a reference to a configuration object. The `mocksPlugi
 }
 ```
 
-By default, there are three Microsoft Graph API plugins provided:
+By default, there are four Microsoft Graph API plugins provided:
 
+- **GraphRandomErrorPlugin**, provides random error responses for Microsoft Graph.
 - **GraphSelectGuidancePlugin**, provides guidance when the `$select` query-string parameter is not used on a GET request.
 - **GraphBetaSupportGuidancePlugin**, provides guidance when a Microsoft Graph v1.0 endpoint is not used.
 - **GraphSdkGuidancePlugin**, provides guidance when a Microsoft Graph SDK is not used.
@@ -52,4 +55,4 @@ Example configuration of the `GraphSelectGuidancePlugin`:
 }
 ```
 
-By default, plugins will watch requests made to URLs in the global `urlsToWatch` array. But, each plugin can override this list for their own needs.  The `GraphBetaSupportGuidancePlugin` will only watch on Microsoft Graph Beta endpoint URLs.
+By default, plugins will watch requests made to URLs in the global `urlsToWatch` array. But, each plugin can override this list for their own needs.  In the above exmaple, the `GraphBetaSupportGuidancePlugin` will only watch on Microsoft Graph Beta endpoint URLs.
