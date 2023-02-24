@@ -19,9 +19,9 @@
 - [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
 - [Change console output to use icons](./Change-console-output-to-use-icons)
 - [Change logging level](./Change-logging-level)
-- [Why is my internet connection not working after using the proxy?](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
-- [Why do I keep getting 429 responses?](./Why-do-I-keep-getting-429-responses%3F)
-- [Why do all requests fail with gateway timeout?](./Why-do-all-requests-fail-with-gateway-timeout%3F)
+- [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
+- [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses%3F)
+- [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout%3F)
 - [Uninstall](./Uninstall)
 
 [Technical reference](./Technical-reference)
@@ -33,6 +33,12 @@
 
 [Background information](./Background-information)
 
+<<<<<<< Updated upstream
 - [What is throttling?](./What-is-throttling%3F)
 - [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
 - [Plugin Architecture](./Plugin-Architecture)
+=======
+- [What is throttling](./What-is-throttling%3F)
+- [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
+- [Plugin Architecture](./Plugin-architecture)
+>>>>>>> Stashed changes

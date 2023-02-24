@@ -58,9 +58,9 @@ Identify and fix issues in your code early, before they reach production.
       - [NerdFont icons](./Change-console-output-to-use-icons#nerdfont-icons-icons)
     - [Change logging level](./Change-logging-level)
   - [Common problems](./How-to-guides#common-problems)
-    - [Why is my internet connection not working after using the proxy?](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
-    - [Why do I keep getting 429 responses?](./Why-do-I-keep-getting-429-responses%3F)
-    - [Why do all requests fail with gateway timeout?](./Why-do-all-requests-fail-with-gateway-timeout%3F)
+    - [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
+    - [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses%3F)
+    - [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout%3F)
 - [Technical reference](./Technical-reference)
   - [App settings](./App-settings)
   - [Proxy settings](./Proxy-settings)
@@ -69,6 +69,12 @@ Identify and fix issues in your code early, before they reach production.
   - [Response object](./Response-object)
   - [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
 - [Background information](./Background-information)
+<<<<<<< Updated upstream
   - [What is throttling?](./What-is-throttling%3F)
   - [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
   - [Plugin Architecture](./Plugin-Architecture)
+=======
+  - [What is throttling](./What-is-throttling%3F)
+  - [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
+  - [Plugin Architecture](./Plugin-architecture)
+>>>>>>> Stashed changes
