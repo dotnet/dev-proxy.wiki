@@ -69,12 +69,6 @@ Identify and fix issues in your code early, before they reach production.
   - [Response object](./Response-object)
   - [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
 - [Background information](./Background-information)
-<<<<<<< Updated upstream
-  - [What is throttling?](./What-is-throttling%3F)
-  - [Does Microsoft Graph Developer Proxy upload any data to Microsoft?](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
-  - [Plugin Architecture](./Plugin-Architecture)
-=======
   - [What is throttling](./What-is-throttling%3F)
   - [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
-  - [Plugin Architecture](./Plugin-architecture)
->>>>>>> Stashed changes
+  - [Plugin architecture](./Plugin-architecture)
