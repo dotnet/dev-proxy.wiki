@@ -18,3 +18,5 @@ In Graph Developer Proxy, you can define a binary response by setting the `respo
 ```
 
 When you call `GET https://graph.microsoft.com/v1.0/users/ben@contoso.com/photo/$value`, you'll get the image stored in the `picture.jpg` file in the current directory.
+
+> ℹ️ If you are using the command line to execute the HTTP request, ensure that you have correctly escaped the `dollar` sign. See [Why is proxy not mocking my binary response](./Why-is-proxy-not-mocking-my-binary-response).
