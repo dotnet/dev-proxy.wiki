@@ -4,8 +4,9 @@ Default configuration.
 {
   "plugins": [
     {
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "name": "GraphSelectGuidancePlugin",
+      "disabled": false,
+      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         "https://graph.microsoft.com/beta/*",
@@ -18,22 +19,20 @@ Default configuration.
       ]
     },
     {
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "name": "GraphBetaSupportGuidancePlugin",
+      "disabled": false,
+      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
-        "https://graph.microsoft.com/v1.0/*",
         "https://graph.microsoft.com/beta/*",
-        "https://graph.microsoft.us/v1.0/*",
         "https://graph.microsoft.us/beta/*",
-        "https://dod-graph.microsoft.us/v1.0/*",
         "https://dod-graph.microsoft.us/beta/*",
-        "https://microsoftgraph.chinacloudapi.cn/v1.0/*",
         "https://microsoftgraph.chinacloudapi.cn/beta/*"
       ]
     },
     {
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "name": "GraphSdkGuidancePlugin",
+      "disabled": false,
+      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         "https://graph.microsoft.com/beta/*",
@@ -46,16 +45,28 @@ Default configuration.
       ]
     },
     {
-      "configSection": "mocksPlugin",
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "name": "MockResponsePlugin",
-      "disabled": false
+      "disabled": false,
+      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "configSection": "mocksPlugin"
     },
     {
-      "configSection": "randomErrorsPlugin",
+      "name": "GraphRandomErrorPlugin",
+      "disabled": false,
       "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
-      "name": "RandomErrorPlugin",
-      "disabled": false
+      "configSection": "graphRandomErrorsPlugin"
+    },
+    {
+      "name": "ODataPagingGuidancePlugin",
+      "disabled": false,
+      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "configSection": "odataPagingPlugin"
+    },
+    {
+      "name": "ExecutionSummaryPlugin",
+      "disabled": false,
+      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "configSection": "executionSummaryPlugin"
     }
   ],
   "urlsToWatch": [
@@ -73,11 +84,14 @@ Default configuration.
     "https://*.sharepoint-df.*/*_vti_bin/*"
   ],
   "mocksPlugin": {
-    "mocksFile":  "responses.json"
+    "mocksFile": "responses.json"
   },
-  "randomErrorsPlugin": {
+  "graphRandomErrorsPlugin": {
     "rate": 50,
     "allowedErrors": [ 429, 500, 502, 503, 504, 507 ]
+  },
+  "executionSummaryPlugin": {
+    "groupBy": "url"
   },
   "labelMode": "text",
   "logLevel": "info"
