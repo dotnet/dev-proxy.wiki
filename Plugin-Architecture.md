@@ -55,4 +55,4 @@ Example configuration of the `GraphSelectGuidancePlugin`:
 }
 ```
 
-By default, plugins will watch requests made to URLs in the global `urlsToWatch` array. But, each plugin can override this list for their own needs.  In the above exmaple, the `GraphBetaSupportGuidancePlugin` will only watch on Microsoft Graph Beta endpoint URLs.
+By default, plugins will watch requests made to URLs in the global `urlsToWatch` array. But, each plugin can override this list for their own needs.  In the above example, the `GraphBetaSupportGuidancePlugin` will only watch on Microsoft Graph Beta endpoint URLs.
