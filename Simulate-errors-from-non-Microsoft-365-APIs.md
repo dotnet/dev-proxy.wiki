@@ -1,4 +1,4 @@
-By default, the proxy simulates errors responses based on Microsoft Graph. 
+By default, the proxy simulates error responses based on Microsoft Graph. 
 
 Whilst you can use the built in chaos handler with any API, the responses will be from Microsoft Graph.
 
