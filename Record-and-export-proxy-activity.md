@@ -7,14 +7,17 @@ There are two ways to start recording:
 
 When recording is enabled, `? Recording...` is show in the proxy output.
 
-To stop recording, press <kbd>S</kbd>, or press <kbd>Ctrl</kdb> + <kbd></kbd> to stop the proxy.
+There are two ways to stop recording:
+
+1. **Stop proxy**. Press <kbd>Ctrl</kdb> + <kbd>C</kbd>.
+1. **Stop adhoc**. Press <kbd>S</kbd>.
 
 A summary report is generated in markdown when the recording is stopped. By default this is returned to the terminal.
 
-To save the report to a file, start the proxy with the `--summary-file-path` option. The value can be a relative or absolute path.
+To save the summary report to a file, start the proxy with the `--summary-file-path` option. The value can be a relative or absolute path.
 
 ```
-mgdp --summary-file-path report.md
+mgdp --summary-file-path ./report.md
 ```
 
 By default, activity is grouped by URL. To group activity by message type, use the `--summary-group-by` option.
@@ -26,5 +29,5 @@ mgdp --summary-group-by messageType
 To record all activity immediately, save the report to a file and group by message type, use:
 
 ```
-mgdp --record --summary-file-path report.md --summary-group-by messageType
+mgdp --record --summary-file-path ./report.md --summary-group-by messageType
 ```
