@@ -70,6 +70,4 @@ Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop the process.
 
 Now you’re ready to go on to the next step.
 
-Take a look at our [How-to guides](./How-to-guides) to learn more about how to configure the proxy
-
-Or, try our [sample JavaScript client-side web application](./Test-a-JavaScript-client-side-web-application) with the proxy.
+Take a look at our [How-to guides](./How-to-guides) to learn more about how to configure the proxy.
