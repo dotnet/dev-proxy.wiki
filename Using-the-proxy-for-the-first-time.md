@@ -160,6 +160,8 @@ For example, if your API has the URL, `https://myapp/api`, your `appsettings.jso
 
 Stop and start the proxy for the change to take effect. Issue a network request from the command line to the API. The proxy will now intercept requests sent to your API.
 
+> ℹ️ By default, the proxy simulates error responses based on Microsoft Graph. To add your own responses, follow this [guide](./Simulate-errors-from-non-Microsoft-365-APIs).
+
 ## 5. Show help and usage information
 
 Display help to change [proxy settings](./Proxy-settings) using:
