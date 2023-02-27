@@ -10,7 +10,6 @@ By default, there are four configuration plugins provided:
 
 - **MockResponsePlugin**, provides the ability to respond to requests with a mocked response.
 - **RandomErrorPlugin**, provides the ability to fail requests. It returns a random error response from a list of [supported HTTP codes](./Supported-HTTP-error-status-codes).
-- **ODataPagingGuidancePlugin**, provides guidance when paging URLs are created manually instead of using the API response.
 - **ExecutionSummaryPlugin**, provides the ability to export proxy activity to a summary report.
 
 Example configuration of the `MockResponsePlugin`:
