@@ -17,7 +17,7 @@ A summary report is generated in markdown when the recording is stopped. By defa
 To save the summary report to a file, start the proxy with the `--summary-file-path` option. The value can be a relative or absolute path.
 
 ```
-mgdp --summary-file-path ./report.md
+mgdp --summary-file-path report.md
 ```
 
 By default, activity is grouped by URL. To group activity by message type, use the `--summary-group-by` option.
@@ -29,5 +29,5 @@ mgdp --summary-group-by messageType
 To record all activity immediately, save the report to a file and group by message type, use:
 
 ```
-mgdp --record --summary-file-path ./report.md --summary-group-by messageType
+mgdp --record --summary-file-path report.md --summary-group-by messageType
 ```
