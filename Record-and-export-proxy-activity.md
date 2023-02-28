@@ -31,3 +31,5 @@ To record all activity immediately, save the report to a file and group by messa
 ```
 mgdp --record --summary-file-path report.md --summary-group-by messageType
 ```
+
+> Note: All recording is local, no data is sent to Microsoft.
