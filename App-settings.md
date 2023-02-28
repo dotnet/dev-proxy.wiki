@@ -45,22 +45,10 @@ Default configuration.
       ]
     },
     {
+      "configSection": "mocksPlugin",
+      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "name": "MockResponsePlugin",
-      "disabled": false,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
-      "configSection": "mocksPlugin"
-    },
-    {
-      "name": "GraphRandomErrorPlugin",
-      "disabled": false,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
-      "configSection": "graphRandomErrorsPlugin"
-    },
-    {
-      "name": "ODataPagingGuidancePlugin",
-      "disabled": false,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
-      "configSection": "odataPagingPlugin"
+      "disabled": false
     },
     {
       "name": "ExecutionSummaryPlugin",
