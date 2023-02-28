@@ -9,21 +9,9 @@
 
 ### Simulate errors
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
 - [Change request failure rate](./Change-request-failure-rate)
 - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
-=======
-* [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
-* [Change request failure rate](./Change-request-failure-rate)
-* [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
->>>>>>> f089a4b (Add 'Simulate errors from non Microsoft 365 APIs'  How-to guide)
-=======
-- [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
-- [Change request failure rate](./Change-request-failure-rate)
-- [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
->>>>>>> 5bab079 (Add 'Record and export proxy activity' How-to guide)
 
 ### Simulate behaviors
 
@@ -31,7 +19,7 @@
 
 ## Record
 
-- [Record and export proxy activity](./Record-and-export-proxy-activity.md)
+- [Record and export proxy activity](./Record-and-export-proxy-activity)
 
 ### Improve my app
 
