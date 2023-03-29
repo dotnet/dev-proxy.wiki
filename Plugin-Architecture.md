@@ -19,7 +19,7 @@ Example configuration of the `MockResponsePlugin`:
     "name": "MockResponsePlugin",
     "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
     "configSection": "mocksPlugin",
-    "disabled": false
+    "enabled": true
 }
 ```
 
@@ -50,7 +50,7 @@ Example configuration of the `GraphSelectGuidancePlugin`:
         "https://dod-graph.microsoft.us/beta/*",
         "https://microsoftgraph.chinacloudapi.cn/beta/*"
     ],
-    "disabled": false
+    "enabled": true
 }
 ```
 

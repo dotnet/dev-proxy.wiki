@@ -13,7 +13,7 @@ Create a new object in the `plugins` array. This creates a new instance of the `
 ```json
 {
     "name": "GenericRandomErrorPlugin",
-    "disabled": false,
+    "enabled": true,
     "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
     "configSection": "openAIAPI",
     "urlsToWatch": [

@@ -5,7 +5,7 @@ Default configuration.
   "plugins": [
     {
       "name": "GraphSelectGuidancePlugin",
-      "disabled": false,
+      "enabled": true,
       "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
@@ -20,7 +20,7 @@ Default configuration.
     },
     {
       "name": "GraphBetaSupportGuidancePlugin",
-      "disabled": false,
+      "enabled": true,
       "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/beta/*",
@@ -31,7 +31,7 @@ Default configuration.
     },
     {
       "name": "GraphSdkGuidancePlugin",
-      "disabled": false,
+      "enabled": true,
       "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
@@ -48,11 +48,11 @@ Default configuration.
       "configSection": "mocksPlugin",
       "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "name": "MockResponsePlugin",
-      "disabled": false
+      "enabled": true
     },
     {
       "name": "ExecutionSummaryPlugin",
-      "disabled": false,
+      "enabled": true,
       "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
       "configSection": "executionSummaryPlugin"
     }
