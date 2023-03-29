@@ -1,5 +1,9 @@
 - [Get help and support](./Get-help-and-support)
 
+### Monitor requests
+
+- [Monitor requests from specific processes](./Monitor-requests-from-specific-processes)
+
 ### Mock responses
 
 - [Mock responses](./Mock-responses)
@@ -13,11 +17,13 @@
 - [Change request failure rate](./Change-request-failure-rate)
 - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
 
+
 ### Simulate behaviors
 
-- [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
+- [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-throttling-properly)
+- [Simulate Rate-Limit API responses](./Simulate-Rate-Limit-API-errors)
 
-## Record
+### Record
 
 - [Record and export proxy activity](./Record-and-export-proxy-activity)
 
