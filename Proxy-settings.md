@@ -7,7 +7,7 @@ The following table describes the settings.
 Setting|Description|Command-line option|Allowed values|Default value
 --|--|--|--|--
 `port`|The port for the proxy server to listen on|`-p, --port <port>`|integer|`8000`
-`logLevel` | Level of messages to log|`--logLevel <loglevel>`|string| `debug`, `info`, `warn`, `error`| `info`
+`log-level` | Level of messages to log|`--log-level <loglevel>`|string| `debug`, `info`, `warn`, `error`| `info`
 `failureRate`|Rate of requests to Microsoft Graph between `0` and `100` that the proxy should fail. Set to `0` to pass all requests to Microsoft Graph, and to `100` to fail all requests.|`-f, --failure-rate <failurerate>`|`0..100`|`50`
 `mocksFile`|Provide a file populated with mock responses|`--mocks-file <mocksfile>`| text |`responses.json`
 `noMocks`|Don't use mock responses|`-n, --no-mocks`|`true`, `false`|`false`

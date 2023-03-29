@@ -6,8 +6,8 @@ To change the default logging level, update the `logLevel` setting in [appsettin
 "logLevel": "debug",
 ```
 
-To change the logging level at run time, use the `--logLevel` command line option.
+To change the logging level at run time, use the `--log-level` command line option.
 
 ```json
-mgdp --logLevel debug
+mgdp --log-level debug
 ```
