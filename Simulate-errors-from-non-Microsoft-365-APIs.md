@@ -1,4 +1,4 @@
-By default, the proxy simulates error responses based on Microsoft Graph. 
+By default, the proxy simulates error responses based on Microsoft Graph presets.
 
 Whilst you can use the built in chaos handler with any API, the responses will be from Microsoft Graph.
 
@@ -85,4 +85,18 @@ Create the `errors-openai.json` file in the install folder. This file contains t
 
 If your API URL has been added to the global `urlsToWatch` array, you should remove it to avoid plugin conflicts.
 
-Restart the proxy for the changes to take effect.
+You can also return binary data in your error response. In the example below, the proxy will return an image in the body of the error.
+
+```json
+{
+  "statusCode": 429,
+  "headers": {
+    "content-type": "image/jpeg",
+    "Access-Control-Allow-Origin": "*"
+  },
+  "body": "@/path/to/http-cats/429.jpeg"
+},
+```
+
+After making the changes to the `appsettings.json` file, you will need to restart the proxy for the changes to take effect.
+
