@@ -1,6 +1,9 @@
-* [App settings](./App-settings)
-* [Proxy settings](./Proxy-settings)
-* [Response object](./Response-object)
-* [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
-
-
+- [App settings](./App-settings)
+- [Proxy settings](./Proxy-settings)
+- [Console output text labels](./Console-output-text-labels)
+- [Console output ASCII icons](./Console-output-ASCII-icons)
+- [Response object](./Response-object)
+- [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
+- [RateLimitingPlugin](./RateLimitingPlugin)
+- [ODataPagingGuidancePlugin](./ODataPagingGuidancePlugin)
+- [GraphClientRequestIdGuidancePlugin](./GraphClientRequestIdGuidancePlugin)

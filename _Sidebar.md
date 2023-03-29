@@ -9,6 +9,7 @@
 [How-to guides](./How-to-guides)
 
 - [Get help and support](./Get-help-and-support)
+- [Monitor requests from specific processes](./Monitor-requests-from-specific-processes)
 - [Mock responses](./Mock-responses)
 - [Mock responses that return binary data](./Mock-responses-that-return-binary-data)
 - [Mock multiple responses to the same endpoint](./Mock-multiple-responses-to-the-same-endpoint)
@@ -31,8 +32,13 @@
 
 - [App settings](./App-settings)
 - [Proxy settings](./Proxy-settings)
+- [Console output text labels](./Console-output-text-labels)
+- [Console output ASCII icons](./Console-output-ASCII-icons)
 - [Response object](./Response-object)
 - [Supported HTTP error status codes](./Supported-HTTP-error-status-codes)
+- [RateLimitingPlugin](./RateLimitingPlugin)
+- [ODataPagingGuidancePlugin](./ODataPagingGuidancePlugin)
+- [GraphClientRequestIdGuidancePlugin](./GraphClientRequestIdGuidancePlugin)
 
 [Background information](./Background-information)
 
