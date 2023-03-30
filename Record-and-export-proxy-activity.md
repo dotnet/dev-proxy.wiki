@@ -9,7 +9,7 @@ When recording is enabled, `? Recording...` is show in the proxy output.
 
 There are two ways to stop recording:
 
-1. **Stop proxy**. Press <kbd>Ctrl</kdb> + <kbd>C</kbd>.
+1. **Stop proxy**. Press <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 1. **Stop adhoc**. Press <kbd>S</kbd>.
 
 A summary report is generated in markdown when the recording is stopped. By default this is returned to the terminal.
