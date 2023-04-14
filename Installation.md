@@ -7,7 +7,7 @@ If you do run into any difficulties, please don’t hesitate to contact us by ra
 1. [Download](https://github.com/microsoftgraph/msgraph-developer-proxy/releases/latest) the ZIP file for your operating system.
 2. Extract the contents of the ZIP into a folder.
 
-> ℹ️ We recommend extracting the files to a folder called `mgdp` in your `home` directory. The tutorial steps assume that you have saved the files to this location, but you can store them anywhere.
+> ℹ️ We recommend extracting the files to a folder called `msgraph-developer-proxy` in your `home` directory. The tutorial steps assume that you have saved the files to this location, but you can store them anywhere.
 
 ## Make the proxy globally available
 
