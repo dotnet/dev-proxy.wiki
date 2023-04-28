@@ -79,6 +79,7 @@ Identify and fix issues in your code early, before they reach production.
   - [RateLimitingPlugin](./RateLimitingPlugin)
   - [ODataPagingGuidancePlugin](./ODataPagingGuidancePlugin)
   - [GraphClientRequestIdGuidancePlugin](./GraphClientRequestIdGuidancePlugin)
+  - [Keyboard shortcuts](./Keyboard-shortcuts)
 - [Background information](./Background-information)
   - [What is throttling](./What-is-throttling%3F)
   - [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)

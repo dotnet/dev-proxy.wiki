@@ -40,6 +40,7 @@
 - [RateLimitingPlugin](./RateLimitingPlugin)
 - [ODataPagingGuidancePlugin](./ODataPagingGuidancePlugin)
 - [GraphClientRequestIdGuidancePlugin](./GraphClientRequestIdGuidancePlugin)
+- [Keyboard shortcuts](./Keyboard-shortcuts)
 
 [Background information](./Background-information)
 
