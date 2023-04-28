@@ -125,13 +125,13 @@ The proxy has:
 
 ## 4. Intercept requests to any API
 
-The proxy can issue error responses for any API. To add your own API, change the contents of the `appsettings.json` file. 
+The proxy can issue error responses for any API. To add your own API, change the contents of the `mgdprc.json` file. 
 
-1. Open the `mgdp` folder to find the `appsettings.json` file. 
-1. Open the `appsettings.json` in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array).
+1. Open the `mgdp` folder to find the `mgdprc.json` file. 
+1. Open the `mgdprc.json` in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array).
 1. Add a new entry containing the URL of the API you want to use the proxy with.
 
-For example, if your API has the URL, `https://myapp/api`, your `appsettings.json` file will look something like:
+For example, if your API has the URL, `https://myapp/api`, your `mgdprc.json` file will look something like:
 
 ```json
 {

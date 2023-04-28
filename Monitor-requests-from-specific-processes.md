@@ -1,4 +1,4 @@
-By default, all requests that are made from your machine to the URLs  configured in [appsettings.json](./App-settings) file are monitored.
+By default, all requests that are made from your machine to the URLs  configured in [mgdprc.json](./mgdprc) file are monitored.
 
 However, you might also want to isolate and only monitor requests being made from specific processes such as a terminal window or web browser.
 

@@ -1,6 +1,6 @@
 By default, the proxy is set to log information level events. These events are non-request related messages, only the events related to the working of the Developer Proxy.
 
-To change the default logging level, update the `logLevel` setting in [appsettings.json](./App-settings).
+To change the default logging level, update the `logLevel` setting in [mgdprc.json](./mgdprc).
 
 ```json
 "logLevel": "debug",

@@ -70,7 +70,7 @@ Identify and fix issues in your code early, before they reach production.
     - [Why is proxy not mocking my binary response](./Why-is-proxy-not-mocking-my-binary-response)
     - [Uninstall](./Uninstall)
 - [Technical reference](./Technical-reference)
-  - [App settings](./App-settings)
+  - [mgdprc](./mgdprc)
   - [Proxy settings](./Proxy-settings)
   - [Console output text labels](./Console-output-text-labels)
   - [Console output ASCII icons](./Console-output-ASCII-icons)

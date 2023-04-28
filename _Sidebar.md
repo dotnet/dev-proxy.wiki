@@ -31,7 +31,7 @@
 
 [Technical reference](./Technical-reference)
 
-- [App settings](./App-settings)
+- [mgdprc](./mgdprc)
 - [Proxy settings](./Proxy-settings)
 - [Console output text labels](./Console-output-text-labels)
 - [Console output ASCII icons](./Console-output-ASCII-icons)
