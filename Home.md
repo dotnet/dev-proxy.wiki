@@ -62,6 +62,7 @@ Identify and fix issues in your code early, before they reach production.
       - [ASCII icons](./Change-console-output-to-use-icons#ascii-icons)
       - [NerdFont icons](./Change-console-output-to-use-icons#nerdfont-icons-icons)
     - [Change logging level](./Change-logging-level)
+    - [Clear the output](./Clear-the-output)
   - [Common problems](./How-to-guides#common-problems)
     - [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
     - [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses%3F)

@@ -35,6 +35,7 @@
 
 - [Change console output to use icons](./Change-console-output-to-use-icons)
 - [Change logging level](./Change-logging-level)
+- [Clear the output](./Clear-the-output)
 
 ### Common problems
 
