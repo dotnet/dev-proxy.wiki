@@ -51,6 +51,8 @@ Identify and fix issues in your code early, before they reach production.
     - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
   - [Simulate behaviours](./How-to-guides#simulate-behaviors)
     - [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
+  - [Presets](./How-to-guides#presets)
+    - [Use preset configurations](./Use-preset-configurations)
   - [Record]
     - [Record and export proxy activity](./Record-and-export-proxy-activity)
   - [Improve my app](./How-to-guides#improve-my-app)
