@@ -4,8 +4,8 @@ This make it easier to load a known configuration without having to configure a 
 
 The configurations are stored in the presets folder in the proxy installation directory.
 
-To use a preset, use the `--config` option and pass the path to the configuration file:
+To use a preset, use the `--config-file` option and pass the path to the configuration file:
 
 ```sh
-mgdp --config presets/microsoft-graph-rate-limiting.json
+mgdp --config-file presets/microsoft-graph-rate-limiting.json
 ```
