@@ -40,6 +40,7 @@ Identify and fix issues in your code early, before they reach production.
   - [Get help and support](./Get-help-and-support)
   - [Monitor requests](./How-to-guides#monitor-requests)
     - [Monitor requests from specific processes](./Monitor-requests-from-specific-processes)
+    - [Exclude a URL](./Exclude-a-URL)
   - [Mock responses](./How-to-guides#mock-responses)
     - [Mock responses](./Mock-responses)
     - [Mock responses that return binary data](./Mock-responses-that-return-binary-data)
