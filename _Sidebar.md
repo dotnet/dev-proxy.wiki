@@ -25,9 +25,9 @@
 - [Change console output to use icons](./Change-console-output-to-use-icons)
 - [Change logging level](./Change-logging-level)
 - [Clear the output](./Clear-the-output)
-- [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy%3F)
-- [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses%3F)
-- [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout%3F)
+- [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy)
+- [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses)
+- [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout)
 - [Why is proxy not mocking my binary response](./Why-is-proxy-not-mocking-my-binary-response)
 - [Uninstall](./Uninstall)
 
@@ -46,7 +46,7 @@
 
 [Background information](./Background-information)
 
-- [What is throttling](./What-is-throttling%3F)
-- [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft%3F)
+- [What is throttling](./What-is-throttling)
+- [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft)
 - [Plugin architecture](./Plugin-architecture)
 - [How does proxy resolve relative paths?](./Resolve-relative-paths)
