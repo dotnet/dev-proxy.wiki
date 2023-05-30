@@ -30,7 +30,7 @@
 ### Record
 
 - [Record and export proxy activity](./Record-and-export-proxy-activity)
-- [Detect minimal permissions required for my app](./Detect minimal permissions required for my app)
+- [Detect minimal Microsoft Graph API permissions](./Detect-minimal-Microsoft-Graph-API-permissions)
 
 ### Improve my app
 
