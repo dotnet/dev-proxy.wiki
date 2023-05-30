@@ -30,6 +30,7 @@
 ### Record
 
 - [Record and export proxy activity](./Record-and-export-proxy-activity)
+- [Detect minimal permissions required for my app](./Detect minimal permissions required for my app)
 
 ### Improve my app
 
