@@ -22,6 +22,7 @@
 - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
 - [Use preset configurations](./Use-preset-configurations)
 - [Record and export proxy activity](./Record-and-export-proxy-activity)
+- [Detect minimal Microsoft Graph API permissions](./Detect-minimal-Microsoft-Graph-API-permissions)
 - [Change console output to use icons](./Change-console-output-to-use-icons)
 - [Change logging level](./Change-logging-level)
 - [Clear the output](./Clear-the-output)
