@@ -54,7 +54,7 @@ Identify and fix issues in your code early, before they reach production.
     - [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
   - [Presets](./How-to-guides#presets)
     - [Use preset configurations](./Use-preset-configurations)
-  - [Record]
+  - [Record](./How-to-guides#record)
     - [Record and export proxy activity](./Record-and-export-proxy-activity)
     - [Detect minimal Microsoft Graph API permissions](./Detect-minimal-Microsoft-Graph-API-permissions)
   - [Improve my app](./How-to-guides#improve-my-app)
