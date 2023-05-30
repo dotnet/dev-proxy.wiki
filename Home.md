@@ -56,6 +56,7 @@ Identify and fix issues in your code early, before they reach production.
     - [Use preset configurations](./Use-preset-configurations)
   - [Record]
     - [Record and export proxy activity](./Record-and-export-proxy-activity)
+    - [Detect minimal Microsoft Graph API permissions](./Detect-minimal-Microsoft-Graph-API-permissions)
   - [Improve my app](./How-to-guides#improve-my-app)
     - [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
       - [Migrate from fetch to the Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK#migrate-from-fetch-to-the-graph-javascript-sdk)
