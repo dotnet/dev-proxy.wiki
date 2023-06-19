@@ -39,7 +39,7 @@ Following is a sample `responses.json` file:
 }
 ```
 
-The file defines an `responses` property with an array of [responses](https://github.com/microsoftgraph/msgraph-developer-proxy/wiki/Responses-object).
+The file defines an `responses` property with an array of [responses](https://github.com/microsoft/m365-developer-proxy/wiki/Responses-object).
 
 Mocks are matched in the order in which they are defined in the `responses.json` file, first matching response taking precedence over others. If you'd define multiple responses with the same URL and method, the first matching response would be used.
 
@@ -64,4 +64,4 @@ For a configuration file like:
 
 All `GET` requests to `https://graph.microsoft.com/v1.0/me/photo` would respond with `500 Internal Server Error`.
 
-A sample file, [responses.sample.json](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/msgraph-developer-proxy/responses.sample.json) is provided in the download ZIP.
+A sample file, [responses.sample.json](https://github.com/microsoft/m365-developer-proxy/blob/main/msgraph-developer-proxy/responses.sample.json) is provided in the download ZIP.

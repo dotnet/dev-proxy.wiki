@@ -25,10 +25,10 @@ You will also need to have the following installed and configured on your machin
 Clone the repository.
 
 ```sh
-git clone https://github.com/microsoftgraph/msgraph-developer-proxy.git
+git clone https://github.com/microsoft/m365-developer-proxy.git
 ```
 
-Follow the instructions in [samples/readme.md](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/samples/readme.md) to configure the app.
+Follow the instructions in [samples/readme.md](https://github.com/microsoft/m365-developer-proxy/blob/main/samples/readme.md) to configure the app.
 
 ## 2. Start the proxy
 
@@ -48,7 +48,7 @@ Enter `npx lite-server` and press <kbd>Enter</kbd> to start the sample app web s
 
 In the running app, select the `Without SDK` button.
 
-> ⚠️ If you get an empty page after clicking the `Without SDK` button, check that you have [configured the Azure AD App Registration](https://github.com/microsoftgraph/msgraph-developer-proxy/tree/main/samples#configure-azure-ad-app-registration). The issue occurs when the `.env` file containing the `Client ID` of your app registration is missing.
+> ⚠️ If you get an empty page after clicking the `Without SDK` button, check that you have [configured the Azure AD App Registration](https://github.com/microsoft/m365-developer-proxy/tree/main/samples#configure-azure-ad-app-registration). The issue occurs when the `.env` file containing the `Client ID` of your app registration is missing.
 
 Select the `Login` button and complete the login flow.
 

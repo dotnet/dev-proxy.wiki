@@ -1,10 +1,10 @@
 This is the part of the tutorial with the greatest potential for stumbling-blocks, because it involves the installation of software. However the components are very reliable and the vast majority of users encounter no problems at all.
 
-If you do run into any difficulties, please don’t hesitate to contact us by raising a [new issue](https://github.com/microsoftgraph/msgraph-developer-proxy/issues/new) and we will be glad to help you out.
+If you do run into any difficulties, please don’t hesitate to contact us by raising a [new issue](https://github.com/microsoft/m365-developer-proxy/issues/new) and we will be glad to help you out.
 
 ## Download latest release
 
-1. [Download](https://github.com/microsoftgraph/msgraph-developer-proxy/releases/latest) the ZIP file for your operating system.
+1. [Download](https://github.com/microsoft/m365-developer-proxy/releases/latest) the ZIP file for your operating system.
 2. Extract the contents of the ZIP into a folder.
 
 > ℹ️ We recommend extracting the files to a folder called `msgraph-developer-proxy` in your `home` directory. The tutorial steps assume that you have saved the files to this location, but you can store them anywhere.

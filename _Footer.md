@@ -1,1 +1,1 @@
-👉 [Get started](https://github.com/microsoftgraph/msgraph-developer-proxy/wiki/Get-started) with Microsoft 365 Developer Proxy
+👉 [Get started](https://github.com/microsoft/m365-developer-proxy/wiki/Get-started) with Microsoft 365 Developer Proxy

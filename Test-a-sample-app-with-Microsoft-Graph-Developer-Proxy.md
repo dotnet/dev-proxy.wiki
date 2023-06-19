@@ -19,10 +19,10 @@ You will need to have the following installed or configured to run the sample ap
 
 ## 1. Clone the sample app
 
-Clone this repository to your local machine and follow the instructions in [samples/readme.md](https://github.com/microsoftgraph/msgraph-developer-proxy/blob/main/samples/readme.md) to configure the sample app.
+Clone this repository to your local machine and follow the instructions in [samples/readme.md](https://github.com/microsoft/m365-developer-proxy/blob/main/samples/readme.md) to configure the sample app.
 
 ```sh
-git clone https://github.com/microsoftgraph/msgraph-developer-proxy.git
+git clone https://github.com/microsoft/m365-developer-proxy.git
 ```
 
 ## 2. Start the proxy for the first time
@@ -65,7 +65,7 @@ A web browser will be automatically launched and the sample app will be displaye
 
 In the running sample app, select the `Without SDK` button.
 
-> ℹ️ If you get an empty page after clicking the `Without SDK` button, check that you have [configured the Azure AD App Registration](https://github.com/microsoftgraph/msgraph-developer-proxy/tree/main/samples#configure-azure-ad-app-registration) and created the `.env` file containing the `Client ID` of your App Registration.
+> ℹ️ If you get an empty page after clicking the `Without SDK` button, check that you have [configured the Azure AD App Registration](https://github.com/microsoft/m365-developer-proxy/tree/main/samples#configure-azure-ad-app-registration) and created the `.env` file containing the `Client ID` of your App Registration.
 
 Next, select the `Login` button and complete the authentication flow.
 
