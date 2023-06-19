@@ -1,4 +1,4 @@
-Graph Developer Proxy comes with several settings that you can use to control how the proxy should run.
+Microsoft 365 Developer Proxy comes with several settings that you can use to control how the proxy should run.
 
 You can configure these settings by setting them in the [mgdprc.json](./mgdprc) file, located in the proxy installation folder, or by setting them at run time.
 
