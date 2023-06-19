@@ -1,6 +1,6 @@
 Simulate real world behaviours of Microsoft Graph and other APIs.
 
-Microsoft Graph Developer Proxy is a command line tool that aims to provide a better way to test applications.
+Microsoft 365 Developer Proxy is a command line tool that aims to provide a better way to test applications.
 
 Use the proxy to:
 
@@ -10,7 +10,7 @@ Use the proxy to:
 
 Identify and fix issues in your code early, before they reach production.
 
-[Get started](./Get-started). **Tutorials**. A hands-on introduction to Microsoft Graph Developer Proxy.
+[Get started](./Get-started). **Tutorials**. A hands-on introduction to Microsoft 365 Developer Proxy.
 
 [How-to](./How-to-guides). **Step-by-step guides**. Covers key tasks and operations, and solutions to common problems.
 
@@ -30,7 +30,7 @@ Identify and fix issues in your code early, before they reach production.
     - [Test from command line](./Using-the-proxy-for-the-first-time#3-test-from-command-line)
     - [Intercept requests from any API](./Using-the-proxy-for-the-first-time#4-intercept-requests-from-any-api)
     - [Show help and usage information](./Using-the-proxy-for-the-first-time#5-show-help-and-usage-information)
-  - [Test a sample app with Microsoft Graph Developer Proxy](./Test-a-JavaScript-client-side-web-application)
+  - [Test a sample app with Microsoft 365 Developer Proxy](./Test-a-JavaScript-client-side-web-application)
     - [Before you begin](./Test-a-JavaScript-client-side-web-application#before-you-begin)
     - [Clone and configure the sample app](./Test-a-JavaScript-client-side-web-application#1-clone-and-configure-the-sample-app)
     - [Launch the sample app](./Test-a-JavaScript-client-side-web-application#3-launch-the-sample-app)
@@ -86,6 +86,6 @@ Identify and fix issues in your code early, before they reach production.
   - [Keyboard shortcuts](./Keyboard-shortcuts)
 - [Background information](./Background-information)
   - [What is throttling](./What-is-throttling)
-  - [Does Microsoft Graph Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft)
+  - [Does Microsoft 365 Developer Proxy upload any data to Microsoft](./Does-Microsoft-Graph-Developer-Proxy-upload-any-data-to-Microsoft)
   - [Plugin architecture](./Plugin-architecture)
   - [How does proxy resolve relative paths?](./Resolve-relative-paths)

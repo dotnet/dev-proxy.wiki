@@ -1,4 +1,4 @@
-The tutorial will introduce you to the Microsoft Graph Developer Proxy and show you how to use its features.
+The tutorial will introduce you to the Microsoft 365 Developer Proxy and show you how to use its features.
 
 It assumes you are comfortable with the command line and understand the basics of HTTP.
 

@@ -1,4 +1,4 @@
-In v0.4, we refactored the Microsoft Graph Developer Proxy to use a Plugin based architecture.
+In v0.4, we refactored the Microsoft 365 Developer Proxy to use a Plugin based architecture.
 
 A plugin is a piece of code (DLL) that determines proxy behaviour. The proxy executes the plugin code at runtime. Developers can write custom plugins to provide behaviours of their own custom APIs.
 

@@ -2,7 +2,7 @@ This is a step-by-step tutorial intended for beginners.
 
 > ⚠️ It assumes that you completed the installation steps. If not, do that [now](./Installation).
 
-You will learn how to use the Microsoft Graph Developer Proxy for the first time.
+You will learn how to use the Microsoft 365 Developer Proxy for the first time.
 
 ## 1. Start the proxy
 
@@ -24,7 +24,7 @@ The terminal will display the following output:
 Listening on 0.0.0.0: 8000
 Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTP Proxy
 Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTPS Proxy
-Press Ctrl + C to stop the Microsoft Graph Developer Proxy
+Press Ctrl + C to stop the Microsoft 365 Developer Proxy
 ```
 
 > ℹ️ Steps 2 & 3 will not need to be repeated after the first run.
@@ -45,7 +45,7 @@ The terminal will display the following output:
   WARNING: File responses.json not found in the current directory. No mocks will be provided
 Listening on 0.0.0.0:8000...
   WARNING: Configure your operating system to use this proxy's port and address
-Press CTRL+C to stop the Microsoft Graph Developer Proxy
+Press CTRL+C to stop the Microsoft 365 Developer Proxy
 ```
 
 > ℹ️ Steps 1-3 will not need to be repeated after the first run.

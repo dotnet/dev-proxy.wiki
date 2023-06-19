@@ -1,6 +1,6 @@
 This is a step-by-step introduction intended for beginners.
 
-In this tutorial you will learn how to use the Microsoft Graph Developer Proxy for the first time against a sample application.
+In this tutorial you will learn how to use the Microsoft 365 Developer Proxy for the first time against a sample application.
 
 > ❓ Have you installed and configured the proxy on your local machine? If not, [do that now](./Installation).
 
@@ -46,7 +46,7 @@ Configuring proxy for cloud global - graph.microsoft.com
 Listening on 'ExplicitProxyEndPoint' endpoint at Ip 0.0.0.0 and port: 8000
 Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTP Proxy
 Set endpoint at Ip 0.0.0.0 and port: 8000 as System HTTPS Proxy
-Press Ctrl + C to stop the Microsoft Graph Developer Proxy
+Press Ctrl + C to stop the Microsoft 365 Developer Proxy
 ```
 
 ## 3. Launch the sample app
@@ -59,7 +59,7 @@ Enter `npx lite-server` and press <kbd>Enter</kbd> to start the sample app web s
 
 A web browser will be automatically launched and the sample app will be displayed.
 
-<img width="1920" alt="Screenshot of Microsoft Graph Developer Proxy sample app running in Microsoft Edge browser on Windows 11. The app displays a large Microsoft Graph globe icon with two buttons below it, a primary button with the text 'With SDK' on it and a secondary button with the text 'Without SDK' on it" src="https://user-images.githubusercontent.com/11563347/204579849-6659d1a3-c2d9-45b2-8f64-530634ddeff5.png">
+<img width="1920" alt="Screenshot of Microsoft 365 Developer Proxy sample app running in Microsoft Edge browser on Windows 11. The app displays a large Microsoft Graph globe icon with two buttons below it, a primary button with the text 'With SDK' on it and a secondary button with the text 'Without SDK' on it" src="https://user-images.githubusercontent.com/11563347/204579849-6659d1a3-c2d9-45b2-8f64-530634ddeff5.png">
 
 ## 4. Test the sample app
 
@@ -71,7 +71,7 @@ Next, select the `Login` button and complete the authentication flow.
 
 <img width="1925" alt="image" src="https://user-images.githubusercontent.com/11563347/204581193-65c2aa39-fec7-4d2a-b642-d7350b881904.png">
 
-At this point, the Microsoft Graph Developer Proxy will start to introduce faults into your application by intercepting requests made to Microsoft Graph and failing 50% of those requests selecting randomly from the list of [supported HTTP error status codes](./Supported-HTTP-error-status-codes).
+At this point, the Microsoft 365 Developer Proxy will start to introduce faults into your application by intercepting requests made to Microsoft Graph and failing 50% of those requests selecting randomly from the list of [supported HTTP error status codes](./Supported-HTTP-error-status-codes).
 
 If you take a look at the terminal session where the proxy is running, you will see messages telling you which requests have been detected, and whether they have been passed through the proxy (successful), or responded to with an error code (failed).
 
@@ -100,11 +100,11 @@ saw a graph request: GET /v1.0/users/53f56359-28d7-401a-bc1d-f93c23d7e6f1/presen
 
 Take a moment to refresh the sample app and view the different errors that are generated, as well as how the sample app handles (or not, in this case) the failures introduced by the proxy.
 
-<img width="1920" alt="Screenshot of the Microsoft Graph Developer Proxy sample app in Microsoft Edge in side by side view with Edge Developer Tools. On the left the application displays the user avatars and on the right the the Console tab in the Developer Tools displaying errors in the log" src="https://user-images.githubusercontent.com/11563347/204582466-b7fac795-63cb-4758-bb26-80b2f94f4d28.png">
+<img width="1920" alt="Screenshot of the Microsoft 365 Developer Proxy sample app in Microsoft Edge in side by side view with Edge Developer Tools. On the left the application displays the user avatars and on the right the the Console tab in the Developer Tools displaying errors in the log" src="https://user-images.githubusercontent.com/11563347/204582466-b7fac795-63cb-4758-bb26-80b2f94f4d28.png">
 
 ## 5. Show help and usage information
 
-You can change the behaviour of the Microsoft Graph Developer Proxy using several settings that can be provided when starting the proxy process.
+You can change the behaviour of the Microsoft 365 Developer Proxy using several settings that can be provided when starting the proxy process.
 
 To view the available [proxy settings](./Proxy-settings) on the command line:
 

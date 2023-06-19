@@ -1,4 +1,4 @@
-If you want to remove Microsoft Graph Developer Proxy from your machine, follow the following steps. 
+If you want to remove Microsoft 365 Developer Proxy from your machine, follow the following steps. 
 
 1. Remove the folder where you extracted the files from the ZIP on your disk.
 2. Remove the certificate, following the steps relevant to the OS you use below.
@@ -19,4 +19,4 @@ If you want to remove Microsoft Graph Developer Proxy from your machine, follow 
 1.  Remove `~/.config/msgraph-developer-proxy/rootCert.pfx` file.
 </details>
 
-Microsoft Graph Developer Proxy doesn't create any additional files or registry entries on your machine.
+Microsoft 365 Developer Proxy doesn't create any additional files or registry entries on your machine.
