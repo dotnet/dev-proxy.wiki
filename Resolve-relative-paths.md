@@ -1,6 +1,6 @@
-All file paths used in configuration files (`mgdprc.json`) are relative to the location of the configuration file.
+All file paths used in configuration files (`m365proxyrc.json`) are relative to the location of the configuration file.
 
-In the below example, the `pluginPath` is relative to the configuration file. The default `mgdprc.json` configuration file is located in the same location where the `GraphPlugins` folder exists.
+In the below example, the `pluginPath` is relative to the configuration file. The default `m365proxyrc.json` configuration file is located in the same location where the `GraphPlugins` folder exists.
 
 ```json
 {
@@ -16,7 +16,7 @@ In the below example, the `pluginPath` is relative to the configuration file. Th
 
 Let's say you start the proxy from a different directory, such as from the location of a project you are working in. 
 
-If an `mgdprc.json` configuration file exists in the current directory, then the file path resolution will be relative to this file. If not, the proxy will fall back to the default `mgdprc.json` file.
+If an `m365proxyrc.json` configuration file exists in the current directory, then the file path resolution will be relative to this file. If not, the proxy will fall back to the default `m365proxyrc.json` file.
 
 Using a configuration file that is not located in the proxy installation directory requires you to ensure that plugin paths are resolved correctly. 
 

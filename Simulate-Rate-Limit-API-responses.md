@@ -6,7 +6,7 @@ The `RateLimit-Limit` response header field indicates the request-quota associat
 
 If the client exceeds that limit, it may not be served.
 
-You can simulate this behaviour by enabling the `RateLimititPlugin` in the [mgdprc.json](./mgdprc) file.
+You can simulate this behaviour by enabling the `RateLimititPlugin` in the [m365proxyrc.json](./m365proxyrc) file.
 
 ```json
 {

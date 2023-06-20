@@ -2,7 +2,7 @@ In v0.4, we refactored the Microsoft 365 Developer Proxy to use a Plugin based a
 
 A plugin is a piece of code (DLL) that determines proxy behaviour. The proxy executes the plugin code at runtime. Developers can write custom plugins to provide behaviours of their own custom APIs.
 
-The [mgdprc.json](./mgdprc) file contains the plugin configuration.
+The [m365proxyrc.json](./m365proxyrc) file contains the plugin configuration.
 
 The proxy has standard plugins that can be used with any API, as well as plugins specifically for use with the Microsoft Graph API.
 

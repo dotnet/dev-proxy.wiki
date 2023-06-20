@@ -1,6 +1,6 @@
 When you start the developer proxy, it is registered as a system wide proxy and all requests made by your machine are passed through the proxy. 
 
-By default, the proxy will monitor the requests that are made from your machine to the URLs configured in [mgdprc.json](./mgdprc) file.
+By default, the proxy will monitor the requests that are made from your machine to the URLs configured in [m365proxyrc.json](./m365proxyrc) file.
 
 However, you might also want to only monitor requests being made from specific processes such as a terminal window or web browser.
 

@@ -6,7 +6,7 @@ When using the proxy to test non Microsoft 365 APIs, you should provide your own
 
 The below steps show how to configure error responses for the Open AI API as an example.
 
-Open `mgdprc.json` in the install folder.
+Open `m365proxyrc.json` in the install folder.
 
 Create a new object in the `plugins` array. This creates a new instance of the `GenericRandomErrorPlugin`, defines the specific URLs for the plugin to watch for and a reference to the plugin configuration.
 
@@ -98,5 +98,5 @@ You can also return binary data in your error response. In the example below, th
 },
 ```
 
-After making the changes to the `mgdprc.json` file, you will need to restart the proxy for the changes to take effect.
+After making the changes to the `m365proxyrc.json` file, you will need to restart the proxy for the changes to take effect.
 

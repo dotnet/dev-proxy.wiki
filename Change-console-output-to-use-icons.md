@@ -1,6 +1,6 @@
 By default, the proxy console output uses [text labels](./Console-output-text-labels).
 
-To change the label style, update the `labelMode` property value in the [mgdprc.json](./mgdprc) file stored in your installation directory.
+To change the label style, update the `labelMode` property value in the [m365proxyrc.json](./m365proxyrc) file stored in your installation directory.
 
 ## ASCII icons
 

@@ -23,7 +23,7 @@ User.Read, Calendars.Read
 
 By default, only `Delegated` permissions are returned in the summary.
 
-To return `Application` permissions, update the `minimalPermissionsPlugin` configuration block in the [mgdprc](./mgdprc) file to:
+To return `Application` permissions, update the `minimalPermissionsPlugin` configuration block in the [m365proxyrc](./m365proxyrc) file to:
 
 ```json
 "minimalPermissionsPlugin": {
