@@ -42,7 +42,7 @@ Open a new terminal prompt and change to the `samples` directory.
 
 Enter `npx lite-server` and press <kbd>Enter</kbd> to start the sample app web server.
 
-<img width="1920" alt="Screenshot of the sample app running in Microsoft Edge browser on Windows 11. The app shows a large Microsoft Graph globe icon with two buttons below it. A primary button with the text 'With SDK' on it and a secondary button with the text 'Without SDK'." src="https://user-images.githubusercontent.com/11563347/204579849-6659d1a3-c2d9-45b2-8f64-530634ddeff5.png">
+![Screenshot of the sample app running in Microsoft Edge browser on Windows 11. The app shows a large Microsoft logo with two buttons below it. A primary button with the text 'With SDK' and a secondary button with the text 'Without SDK'.](https://github.com/microsoft/m365-developer-proxy/assets/11563347/b8652ac9-e685-4b2b-b7bf-16898a06f57b)
 
 ## 4. Test the sample app
 
@@ -52,13 +52,13 @@ In the running app, select the `Without SDK` button.
 
 Select the `Login` button and complete the login flow.
 
-<img width="1925" alt="image" src="https://user-images.githubusercontent.com/11563347/204581193-65c2aa39-fec7-4d2a-b642-d7350b881904.png">
+![Screenshot of the sample app running in Microsoft Edge browser on Windows 11. The app shows a large Microsoft logo with two buttons below it. A primary button with the text 'Login' and a secondary button with the text 'Back'.](https://github.com/microsoft/m365-developer-proxy/assets/11563347/216ffb03-c316-4ed7-9a63-760063853715)
 
 The proxy introduces faults into your application by intercepting requests to Microsoft Graph. It fails 50% of the requests with a random [supported HTTP error status code](./Supported-HTTP-error-status-codes).
 
 View the proxy output and take a moment to refresh the sample app. See how the sample app handles (or not, in this case) the failures introduced by the proxy.
 
-<img width="1920" alt="Screenshot of the sample app running in Microsoft Edge. User avatars show in the app. The Edge Developer Tools are open to the side with errors shown in the console log." src="https://user-images.githubusercontent.com/11563347/204582466-b7fac795-63cb-4758-bb26-80b2f94f4d28.png">
+![Screenshot of the sample app running in Microsoft Edge. User avatars are not shown in the app. The Edge Developer Tools are open to the side with errors shown in the console log.](https://github.com/microsoft/m365-developer-proxy/assets/11563347/7be45319-be7f-4244-8443-1eb0c28fd529)
 
 ## 5. Stop the proxy
 
