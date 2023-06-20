@@ -2,7 +2,7 @@ Use record mode to record proxy activity when testing your app.
 
 There are two ways to start recording:
 
-1. **Record immediately**. Start proxy with `--record` option, e.g. `mgdp --record`.
+1. **Record immediately**. Start proxy with `--record` option, e.g. `m365proxy --record`.
 1. **Record adhoc**. Press <kbd>R</kbd> whilst the proxy is running.
 
 When recording is enabled, `? Recording...` is show in the proxy output.
@@ -17,19 +17,19 @@ A summary report is generated in markdown when the recording is stopped. By defa
 To save the summary report to a file, start the proxy with the `--summary-file-path` option. The value can be a relative or absolute path.
 
 ```
-mgdp --summary-file-path report.md
+m365proxy --summary-file-path report.md
 ```
 
 By default, activity is grouped by URL. To group activity by message type, use the `--summary-group-by` option.
 
 ```
-mgdp --summary-group-by messageType
+m365proxy --summary-group-by messageType
 ```
 
 To record all activity immediately, save the report to a file and group by message type, use:
 
 ```
-mgdp --record --summary-file-path report.md --summary-group-by messageType
+m365proxy --record --summary-file-path report.md --summary-group-by messageType
 ```
 
 > Note: All recording is local, no data is sent to Microsoft.

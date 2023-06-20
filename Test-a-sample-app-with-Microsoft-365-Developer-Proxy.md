@@ -31,7 +31,7 @@ Open up a terminal session and change to the `samples` directory.
 
 > ❓ If you are using macOS, have you completed the additional configuration steps for macOS? If not, [do that now](./Installation#-additional-configuration-for-macos) and ensure that you have enabled the `Secure Web Proxy (HTTPS)` protocol on your network adaptor.
 
-To start the proxy, enter `mgdp` and press <kbd>Enter</kbd>.
+To start the proxy, enter `m365proxy` and press <kbd>Enter</kbd>.
 
 > ℹ️ If you are using Windows, you will be prompted twice the first time you run the proxy.
 >
@@ -109,7 +109,7 @@ You can change the behaviour of the Microsoft 365 Developer Proxy using several 
 To view the available [proxy settings](./Proxy-settings) on the command line:
 
 ```
-mgdp --help
+m365proxy --help
 ```
 
 ## 6. Stop the proxy process safely

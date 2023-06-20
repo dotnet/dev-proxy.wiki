@@ -9,5 +9,5 @@ To change the default logging level, update the `logLevel` setting in [m365proxy
 To change the logging level at run time, use the `--log-level` command line option.
 
 ```json
-mgdp --log-level debug
+m365proxy --log-level debug
 ```

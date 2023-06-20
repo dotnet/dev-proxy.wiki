@@ -13,7 +13,7 @@ Expand the relevant section below and follow the steps.
 <details>
   <summary>Windows 11</summary>
 
-1. **Start the proxy**. Open a terminal prompt, either `cmd` or `pwsh`. Enter `mgdp` and press <kbd>Enter</kbd>.
+1. **Start the proxy**. Open a terminal prompt, either `cmd` or `pwsh`. Enter `m365proxy` and press <kbd>Enter</kbd>.
 2. **Trust cerfificate**. The proxy will install a certificate called `Titanium Root Certificate Authority`. A warning will show. Select `Yes` to confirm that you want to install the certificate. The proxy uses this certificate to decrypt HTTPS traffic sent from your machine.
 3. **Allow firewall access**. Windows Defender Firewall will block the proxy. A warning will show. Select `Allow access` button to allow traffic through the firewall.
 
@@ -34,7 +34,7 @@ Press Ctrl + C to stop the Microsoft 365 Developer Proxy
 <details>
   <summary>macOS</summary>
 
-1. **Trust the application**. macOS includes a security technology called [Gatekeeper](https://support.apple.com/en-gb/guide/security/sec5599b66df/web), which is designed to help ensure that only trusted software runs on a user’s Mac. As the current release is not signed by a verified developer you need to trust it. Open the `msgraph-developer-proxy` installation folder in Finder. Press <kbd>Ctrl</kbd> and click the `mgdp` executable. Choose `Open` from the menu, and then click `Open` in the dialog that appears. Enter your admin name and password to open the app. The proxy will start in a terminal window, keep this open.
+1. **Trust the application**. macOS includes a security technology called [Gatekeeper](https://support.apple.com/en-gb/guide/security/sec5599b66df/web), which is designed to help ensure that only trusted software runs on a user’s Mac. As the current release is not signed by a verified developer you need to trust it. Open the `msgraph-developer-proxy` installation folder in Finder. Press <kbd>Ctrl</kbd> and click the `m365proxy` executable. Choose `Open` from the menu, and then click `Open` in the dialog that appears. Enter your admin name and password to open the app. The proxy will start in a terminal window, keep this open.
 2. **Accept incoming connections**. A warning will show. Select `Allow` to confirm.
 3. **Trust the certificate**. The proxy will install a certificate called `Titanium Root Certificate Authority`. Open `Keychain Access`. Enter `Titanium Root Certificate Authority` in the search box. Open the certificate shown by double clicking it. Expand the `Trust` section. Change the `When using this certificate:` dropdown to `Always Trust`. Close the certificate window and confirm changes. Enter your admin name and password to confirm your settings.
 4. **Configure your network device**. Open `Network` settings. Select the device to configure and select the `Advanced...` button. Go to the `Proxies` tab. Check `Secure Web Proxy (HTTPS)` in the list of configurable proxies. Enter `0.0.0.0`:`8000` in the `Secure Web Proxy Server` field. Select `OK` and then `Apply` to confirm the changes.
@@ -75,7 +75,7 @@ To test that the proxy is setup correctly, stop the proxy if it is still running
 Start the proxy with the following options:
 
 ```sh
-mgdp --no-mocks --allowed-errors 429 --failure-rate 100
+m365proxy --no-mocks --allowed-errors 429 --failure-rate 100
 ```
 
 The proxy will now fail all requests with a 429 error response and disable mocks.
@@ -127,7 +127,7 @@ The proxy has:
 
 The proxy can issue error responses for any API. To add your own API, change the contents of the `m365proxyrc.json` file. 
 
-1. Open the `mgdp` folder to find the `m365proxyrc.json` file. 
+1. Open the `m365proxy` folder to find the `m365proxyrc.json` file. 
 1. Open the `m365proxyrc.json` in a text editor and locate the `urlsToWatch` array in the root object (not in the plugins array).
 1. Add a new entry containing the URL of the API you want to use the proxy with.
 
@@ -167,7 +167,7 @@ Stop and start the proxy for the change to take effect. Issue a network request 
 Display help to change [proxy settings](./Proxy-settings) using:
 
 ```
-mgdp --help
+m365proxy --help
 ```
 
 ## On to the next step

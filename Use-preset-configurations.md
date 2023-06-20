@@ -7,5 +7,5 @@ The configurations are stored in the presets folder in the proxy installation di
 To use a preset, use the `--config-file` option and pass the path to the configuration file:
 
 ```sh
-mgdp --config-file presets/microsoft-graph-rate-limiting.json
+m365proxy --config-file presets/microsoft-graph-rate-limiting.json
 ```

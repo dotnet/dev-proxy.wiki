@@ -7,11 +7,11 @@ However, you might also want to only monitor requests being made from specific p
 To monitor processes by their given process ids, use the `--watch-pids` option:
 
 ```cmd
-mgdp –watch-pids 870,135100
+m365proxy –watch-pids 870,135100
 ```
 
 To monitor processes by their given process names, use the `--watch-process-names` option:
 
 ```cmd
-mgdp –watch-process-names msedge,pwsh
+m365proxy –watch-process-names msedge,pwsh
 ```

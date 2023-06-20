@@ -3,7 +3,7 @@ Typically, testing throttling is hard because it occurs rarely, when Microsoft 3
 To test your application, start the Microsoft 365 Developer Proxy, configuring it to respond specifically with throttling responses, intercepting a high percentage of requests:
 
 ```cmd
-mgdp --allowed-errors 429 --failure-rate 90 --no-mocks
+m365proxy --allowed-errors 429 --failure-rate 90 --no-mocks
 ```
 
 Next, run your application, and verify that it doesn't break when it gets 429 responses but waits for the amount of time specified on the response.
