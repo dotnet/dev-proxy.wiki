@@ -7,7 +7,7 @@ If you do run into any difficulties, please don’t hesitate to contact us by ra
 1. [Download](https://github.com/microsoft/m365-developer-proxy/releases/latest) the ZIP file for your operating system.
 2. Extract the contents of the ZIP into a folder.
 
-> ℹ️ We recommend extracting the files to a folder called `msgraph-developer-proxy` in your `home` directory. The tutorial steps assume that you have saved the files to this location, but you can store them anywhere.
+> ℹ️ We recommend extracting the files to a folder called `m365-developer-proxy` in your `home` directory. The tutorial steps assume that you have saved the files to this location, but you can store them anywhere.
 
 ## Make the proxy globally available
 
@@ -22,17 +22,17 @@ Updating the path differs across operating systems. Follow the steps below that 
   1. Enter `Edit environment variables for your account` into the search box, select the result in the list to open the `Environment Variables` dialog box.
   1. In the `User variables for <username>` section, select the row with the variable name of `Path` and select the `Edit...` button.
   1. In the `Edit environment variable` dialog box, select the `New` button.
-  1. Enter `%USERPROFILE%\msgraph-developer-proxy` into the new row and select `OK`.
+  1. Enter `%USERPROFILE%\m365-developer-proxy` into the new row and select `OK`.
   1. Select `OK` to confirm changes.
 </details>
 
 <details>
-  <summary>macOS Monterey</summary>
+  <summary>macOS</summary>
 
 The below steps show how to add the proxy to PATH when using [zsh](https://www.zsh.org/) shell. Depending on the shell you use, your profile file may differ.
 
   1. Open your shell profile in a text editor > `~/.zshrc`.
-  1. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/msgraph-developer-proxy"`.
+  1. Update `PATH` environment variable with location of the proxy > `export PATH=".:$PATH:$HOME/m365-developer-proxy"`.
   1. Reload your profile > `source ~/.zshrc`.
 </details>
 
