@@ -31,6 +31,7 @@
 
 - [Record and export proxy activity](./Record-and-export-proxy-activity)
 - [Detect minimal Microsoft Graph API permissions](./Detect-minimal-Microsoft-Graph-API-permissions)
+- [Check if you are using excessive Microsoft Graph permissions](./Check-if-you-are-using-excessive-Microsoft-Graph-permissions)
 
 ### Improve my app
 

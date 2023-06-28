@@ -23,6 +23,7 @@
 - [Use preset configurations](./Use-preset-configurations)
 - [Record and export proxy activity](./Record-and-export-proxy-activity)
 - [Detect minimal Microsoft Graph API permissions](./Detect-minimal-Microsoft-Graph-API-permissions)
+- [Check if you are using excessive Microsoft Graph permissions](./Check-if-you-are-using-excessive-Microsoft-Graph-permissions)
 - [Change console output to use icons](./Change-console-output-to-use-icons)
 - [Change logging level](./Change-logging-level)
 - [Clear the output](./Clear-the-output)
