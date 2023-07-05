@@ -1,7 +1,5 @@
 Use record mode to record proxy activity when testing your app.
 
-> ℹ️ By default the `ExecutionSummaryPlugin` is disabled. To enable the plugin, open the [m365proxyrc](https://github.com/microsoft/m365-developer-proxy/wiki/m365proxyrc) file, search for the plugin object and change the `enabled` property to `true`. The plugin will be enabled the next time you start proxy.
-
 There are two ways to start recording:
 
 1. **Record immediately**. Start proxy with `--record` option, e.g. `m365proxy --record`.
@@ -14,7 +12,11 @@ There are two ways to stop recording:
 1. **Stop proxy**. Press <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 1. **Stop adhoc**. Press <kbd>S</kbd>.
 
-A summary report is generated in markdown when the recording is stopped. By default this is returned to the terminal.
+A summary report can be also generated when the recording is stopped.
+
+> ℹ️ By default the `ExecutionSummaryPlugin` is disabled. To enable the plugin, open the [m365proxyrc](https://github.com/microsoft/m365-developer-proxy/wiki/m365proxyrc) file, search for the plugin object and change the `enabled` property to `true`. The plugin will be enabled the next time you start proxy.
+
+By default, the summary report is returned to the terminal output.
 
 To save the summary report to a file, start the proxy with the `--summary-file-path` option. The value can be a relative or absolute path.
 
