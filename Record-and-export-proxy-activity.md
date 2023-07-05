@@ -1,6 +1,6 @@
 Use record mode to record proxy activity when testing your app.
 
-ℹ️ By default the `ExecutionSummaryPlugin` is disabled. To enable the plugin, open the [m365proxyrc](https://github.com/microsoft/m365-developer-proxy/wiki/m365proxyrc) file, search for the plugin object and change the `enabled` property to `tru`e. The plugin will be enabled the next time you start proxy.
+> ℹ️ By default the `ExecutionSummaryPlugin` is disabled. To enable the plugin, open the [m365proxyrc](https://github.com/microsoft/m365-developer-proxy/wiki/m365proxyrc) file, search for the plugin object and change the `enabled` property to `tru`e. The plugin will be enabled the next time you start proxy.
 
 There are two ways to start recording:
 
