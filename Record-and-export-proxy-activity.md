@@ -12,7 +12,7 @@ There are two ways to stop recording:
 1. **Stop proxy**. Press <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 1. **Stop adhoc**. Press <kbd>S</kbd>.
 
-A summary report can be also generated when the recording is stopped.
+An execution summary report can be also generated when the recording is stopped.
 
 > ℹ️ By default the `ExecutionSummaryPlugin` is disabled. To enable the plugin, open the [m365proxyrc](https://github.com/microsoft/m365-developer-proxy/wiki/m365proxyrc) file, search for the plugin object and change the `enabled` property to `true`. The plugin will be enabled the next time you start proxy.
 
