@@ -1,4 +1,4 @@
-Provides guidance to help developers correctly handle retrieving multiple pages of data.
+Provides guidance to help developers correctly handle retrieving multiple pages of data from Microsoft Graph.
 
 ## Plugin instance definition
 
