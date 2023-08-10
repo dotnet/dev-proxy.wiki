@@ -6,7 +6,7 @@ Provides guidance that recommends not using beta APIs in production when a reque
 {
   "name": "GraphBetaSupportGuidancePlugin",
   "enabled": true,
-  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
+  "pluginPath": "GraphProxyPlugins\\m365-developer-proxy-plugins.dll",
   "urlsToWatch": [
     "https://graph.microsoft.com/beta/*",
     "https://graph.microsoft.us/beta/*",
