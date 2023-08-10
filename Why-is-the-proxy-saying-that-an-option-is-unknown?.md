@@ -1,0 +1,1 @@
+Add example for showing how to enable a plugin, use summary plugin.
