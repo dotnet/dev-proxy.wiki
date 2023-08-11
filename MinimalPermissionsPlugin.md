@@ -29,3 +29,6 @@ Provides the ability to return a list of the minimal permission scopes required 
 |----------|-------------|:-------:|
 | Type | Determines which type of permission scopes to return. Can be `Delegated` or `Application` | `Delegated` | 
 
+## Command line options
+
+None

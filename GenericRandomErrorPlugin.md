@@ -32,3 +32,6 @@ Provides the ability to fail requests with a random selected error from file con
 | Rate | Determines the percentage chance that a request will be failed with an error. | No default |
 | ErrorsFile | Path to the file that contains error responses. | No default | 
 
+## Command line options
+
+None

@@ -36,3 +36,7 @@ Provides the ability to simulate behaviours of APIs that return `Rate-Limit` hea
 | WarningThresholdPercent | The percentage of use that's when exceed will start returning rate limiting response headers | 80 |
 | RateLimit | Number of resources for a time window | 120 |
 | RetryAfterSeconds | Number of seconds to wait before retrying the request when throttled | 5 |
+
+## Command line options
+
+None

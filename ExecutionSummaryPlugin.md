@@ -25,6 +25,12 @@ Provides the ability to record activity of requests that pass through proxy and 
 
 | Property | Description | Default |
 |----------|-------------|:-------:|
-| FilePath | Path to the file which the summary report will be created | No default | 
-| GroupBy | Determines whether the activity in the summary report is grouped by `url` or `messageType` | `url` |
+| FilePath | Path to the file where the summary should be saved. If not specified, the summary will be printed to the console. Path can be absolute or relative to the current working directory. | No default | 
+| GroupBy | Specifies how the information should be grouped in the summary. Available options: `url`, `messageType` | `url` |
 
+## Command line options
+
+| Name | Description | Default |
+|----------|-------------|:-------:|
+| `--summary-file-path` | Path to the file where the summary should be saved. If not specified, the summary will be printed to the console. Path can be absolute or relative to the current working directory. | No default |
+| `--summary-group-by` | Specifies how the information should be grouped in the summary. Available options: `url` (default), `messageType`. | `url` |

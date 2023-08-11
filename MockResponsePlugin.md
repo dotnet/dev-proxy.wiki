@@ -26,3 +26,10 @@ Provides the ability to simulate behaviours of APIs that return `Rate-Limit` hea
 | Property | Description | Default |
 |----------|-------------|:-------:|
 | MocksFile| Path to the file containing mock responses | responses.json |
+
+## Command line options
+
+| Name | Description | Default |
+|----------|-------------|:-------:|
+| `--no-mocks` | Disable loading mock requests |  |
+| `--mocks-file` | Path to the file containing mock responses | `url` |

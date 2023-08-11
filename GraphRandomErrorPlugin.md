@@ -1,4 +1,4 @@
-Provides the ability to fail requests to Microsoft Graph with random errors.
+Provides the ability to fail requests made to Microsoft Graph with random errors.
 
 ## Plugin instance definition
 
@@ -25,4 +25,10 @@ Provides the ability to fail requests to Microsoft Graph with random errors.
 
 | Property | Description | Default |
 |----------|-------------|:-------:|
-| AllowedErrors | Array of [supported HTTP status codes](./Supported-HTTP-error-status-codes) that can be used to fail requests to Microsoft Graph. | `[ ]` |
+| AllowedErrors | List of [supported HTTP status codes](./Supported-HTTP-error-status-codes) that developer proxy may produce. |  |
+
+## Command line options
+
+| Name | Description | Default |
+|----------|-------------|:-------:|
+| `--allowed-errors` | List of [supported HTTP status codes](./Supported-HTTP-error-status-codes) that developer proxy may produce. |  |
