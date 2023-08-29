@@ -31,6 +31,7 @@
 - [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses)
 - [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout)
 - [Why is proxy not mocking my binary response](./Why-is-proxy-not-mocking-my-binary-response)
+- [Why is the proxy saying that an option is unknown](./Why-is-the-proxy-saying-that-an-option-is-unknown)
 - [Uninstall](./Uninstall)
 
 [Technical reference](./Technical-reference)

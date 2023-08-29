@@ -12,7 +12,7 @@ To enable a plugin and make its options available for use, open the [m365proxyrc
 {
   "name": "ExecutionSummaryPlugin",
   "enabled": true,
-  "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
   "configSection": "executionSummaryPlugin"
 }
 ```

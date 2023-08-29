@@ -48,4 +48,5 @@
 - [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy)
 - [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses)
 - [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout)
+- [Why is the proxy saying that an option is unknown](./Why-is-the-proxy-saying-that-an-option-is-unknown)
 - [Uninstall](./Uninstall)
