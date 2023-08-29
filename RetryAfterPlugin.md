@@ -6,7 +6,7 @@ Provides the ability to simulate the `Retry-After` header sent by an API after t
 {
   "name": "RetryAfterPlugin",
   "enabled": true,
-  "pluginPath": "GraphProxyPlugins\\m365-developer-proxy-plugins.dll"
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll"
 }
 ```
 

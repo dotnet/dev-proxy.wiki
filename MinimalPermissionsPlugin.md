@@ -8,7 +8,7 @@ Provides the ability to return a list of the minimal permission scopes required 
 {
   "name": "MinimalPermissionsPlugin",
   "enabled": false,
-  "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
   "configSection": "minimalPermissionsPlugin"
 }
 ```

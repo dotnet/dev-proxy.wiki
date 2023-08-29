@@ -6,7 +6,7 @@ Provides guidance to help developers correctly handle retrieving multiple pages 
 {
       "name": "ODataPagingGuidancePlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll"
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll"
 }
 ```
 

@@ -6,7 +6,7 @@ Provides guidance that recommends using Microsoft Graph SDKs to send requests to
 {
   "name": "GraphSdkGuidancePlugin",
   "enabled": true,
-  "pluginPath": "GraphProxyPlugins\\m365-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
   "urlsToWatch": [
     "https://graph.microsoft.com/v1.0/*",
     "https://graph.microsoft.com/beta/*",

@@ -1,12 +1,12 @@
 All file paths used in configuration files (`m365proxyrc.json`) are relative to the location of the configuration file.
 
-In the below example, the `pluginPath` is relative to the configuration file. The default `m365proxyrc.json` configuration file is located in the same location where the `GraphPlugins` folder exists.
+In the below example, the `pluginPath` is relative to the configuration file. The default `m365proxyrc.json` configuration file is located in the same location where the `plugins` folder exists.
 
 ```json
 {
     "name": "GraphSelectGuidancePlugin",
     "enabled": true,
-    "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+    "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
     "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         ...
@@ -26,7 +26,7 @@ Use the `~appFolder` token in the file paths to ensure that the path is prepende
 {
     "name": "GraphSelectGuidancePlugin",
     "enabled": true,
-    "pluginPath": "~appFolder\\GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+    "pluginPath": "~appFolder\\plugins\\msgraph-developer-proxy-plugins.dll",
     "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         ...

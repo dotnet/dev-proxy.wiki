@@ -8,7 +8,7 @@ Provides guidance which compares the permission scopes used in the JWT token sen
 {
   "name": "MinimalPermissionsGuidancePlugin",
   "enabled": false,
-  "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll"
+  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll"
 }
 ```
 

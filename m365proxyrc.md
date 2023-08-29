@@ -6,7 +6,7 @@ Default configuration.
     {
       "name": "GraphSelectGuidancePlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         "https://graph.microsoft.com/beta/*",
@@ -21,7 +21,7 @@ Default configuration.
     {
       "name": "GraphBetaSupportGuidancePlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/beta/*",
         "https://graph.microsoft.us/beta/*",
@@ -32,7 +32,7 @@ Default configuration.
     {
       "name": "GraphSdkGuidancePlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         "https://graph.microsoft.com/beta/*",
@@ -47,12 +47,12 @@ Default configuration.
     {
       "name": "ODataPagingGuidancePlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll"
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll"
     },
     {
       "name": "GraphClientRequestIdGuidancePlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         "https://graph.microsoft.com/beta/*",
@@ -67,25 +67,25 @@ Default configuration.
     {
       "name": "RateLimitingPlugin",
       "enabled": false,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "configSection": "rateLimiting"
     },
     {
       "name": "MockResponsePlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "configSection": "mocksPlugin"
     },
     {
       "name": "GraphRandomErrorPlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "configSection": "graphRandomErrorsPlugin"
     },
     {
       "name": "ExecutionSummaryPlugin",
       "enabled": true,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
       "configSection": "executionSummaryPlugin"
     }
   ],

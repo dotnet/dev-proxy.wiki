@@ -6,7 +6,7 @@ Provides caching guidance when the same API calls are made repeatedly within a g
 {
   "name": "CachingGuidancePlugin",
   "enabled": true,
-  "pluginPath": "GraphProxyPlugins\\m365-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
   "configSection": "cachingGuidance"
 }
 ```

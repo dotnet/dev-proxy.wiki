@@ -6,7 +6,7 @@ Provides the ability to simulate behaviours of APIs that return `Rate-Limit` hea
 {
   "name": "RateLimitingPlugin",
   "enabled": false,
-  "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
   "configSection": "rateLimiting"
 }
 ```

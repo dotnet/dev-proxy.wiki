@@ -12,7 +12,7 @@ You can simulate this behaviour by enabling the `RateLimititPlugin` in the [m365
 {
       "name": "RateLimitingPlugin",
       "enabled": false,
-      "pluginPath": "GraphProxyPlugins\\msgraph-developer-proxy-plugins.dll"
+      "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll"
 },
 ```
 
