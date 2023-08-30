@@ -68,6 +68,7 @@ Identify and fix issues in your code early, before they reach production.
       - [NerdFont icons](./Change-console-output-to-use-icons#nerdfont-icons-icons)
     - [Change logging level](./Change-logging-level)
     - [Clear the output](./Clear-the-output)
+    - [Refresh local Microsoft Graph database](./Refresh-local-Microsoft-Graph-database)
   - [Common problems](./How-to-guides#common-problems)
     - [Why is my internet connection not working after using the proxy](./Why-is-my-internet-connection-not-working-after-using-the-proxy)
     - [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses)

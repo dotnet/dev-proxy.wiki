@@ -42,6 +42,7 @@
 - [Change console output to use icons](./Change-console-output-to-use-icons)
 - [Change logging level](./Change-logging-level)
 - [Clear the output](./Clear-the-output)
+- [Refresh local Microsoft Graph database](./Refresh-local-Microsoft-Graph-database)
 
 ### Common problems
 
