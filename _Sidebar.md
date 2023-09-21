@@ -16,7 +16,9 @@
 - [Mock responses that return binary data](./Mock-responses-that-return-binary-data)
 - [Mock multiple responses to the same endpoint](./Mock-multiple-responses-to-the-same-endpoint)
 - [Change mocks file](./Change-mocks-file)
-- [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
+- [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-throttling-properly)
+- [Simulate Rate-Limit API responses](./Simulate-Rate-Limit-API-errors)
+- [Simulate slow API responses](./Simulate-slow-API-responses)
 - [Change request failure rate](./Change-request-failure-rate)
 - [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
 - [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
@@ -60,6 +62,7 @@
 - [ODataPagingGuidancePlugin](./ODataPagingGuidancePlugin)
 - [RateLimitingPlugin](./RateLimitingPlugin)
 - [RetryAfterPlugin](./RetryAfterPlugin)
+- [LatencyPlugin](./LatencyPlugin)
 
 [Background information](./Background-information)
 

@@ -23,6 +23,7 @@
 
 - [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-throttling-properly)
 - [Simulate Rate-Limit API responses](./Simulate-Rate-Limit-API-errors)
+- [Simulate slow API responses](./Simulate-slow-API-responses)
 
 ### Presets
 

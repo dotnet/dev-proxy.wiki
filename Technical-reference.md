@@ -19,3 +19,4 @@
 - [ODataPagingGuidancePlugin](./ODataPagingGuidancePlugin)
 - [RateLimitingPlugin](./RateLimitingPlugin)
 - [RetryAfterPlugin](./RetryAfterPlugin)
+- [LatencyPlugin](./LatencyPlugin)
