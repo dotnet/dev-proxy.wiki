@@ -12,6 +12,7 @@
 - [Monitor requests from specific processes](./Monitor-requests-from-specific-processes)
 - [Exclude a URL](/Exclude-a-URL)
 - [Mock responses](./Mock-responses)
+- [Mock n-th request](./Mock-nth-request)
 - [Mock responses that return binary data](./Mock-responses-that-return-binary-data)
 - [Mock multiple responses to the same endpoint](./Mock-multiple-responses-to-the-same-endpoint)
 - [Change mocks file](./Change-mocks-file)
