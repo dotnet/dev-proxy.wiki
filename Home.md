@@ -102,6 +102,8 @@ Identify and fix issues in your code early, before they reach production.
   - [ODataPagingGuidancePlugin](./ODataPagingGuidancePlugin)
   - [RateLimitingPlugin](./RateLimitingPlugin)
   - [RetryAfterPlugin](./RetryAfterPlugin)
+  - [LatencyPlugin](./LatencyPlugin)
+  - [GraphMockResponsePlugin](./GraphMockResponsePlugin)
 - [Background information](./Background-information)
   - [What is throttling](./What-is-throttling)
   - [Does Microsoft 365 Developer Proxy upload any data to Microsoft](./Does-Microsoft-365-Developer-Proxy-upload-any-data-to-Microsoft)

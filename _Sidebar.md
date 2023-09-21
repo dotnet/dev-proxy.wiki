@@ -63,6 +63,7 @@
 - [RateLimitingPlugin](./RateLimitingPlugin)
 - [RetryAfterPlugin](./RetryAfterPlugin)
 - [LatencyPlugin](./LatencyPlugin)
+- [GraphMockResponsePlugin](./GraphMockResponsePlugin)
 
 [Background information](./Background-information)
 
