@@ -24,7 +24,7 @@ Provides caching guidance when the same API calls are made repeatedly within a g
 ## Configuration properties
 
 | Property | Description | Default |
-|-----|:-----:|
+|----------|-------------|:-------:|
 | CacheThresholdSeconds | Determines the number of seconds between the same request that triggers the guidance warning. | 5 |
 
 ## Command line options
