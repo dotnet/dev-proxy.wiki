@@ -6,7 +6,7 @@ Provides the ability to fail requests with a random selected error from file con
 {
   "name": "GenericRandomErrorPlugin",
   "enabled": true,
-  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
   "configSection": "genericRandomErrorPlugin",
   "urlsToWatch": [
     "https://api.openai.com/*"

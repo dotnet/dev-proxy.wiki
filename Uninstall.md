@@ -16,7 +16,7 @@ If you want to remove Microsoft 365 Developer Proxy from your machine, follow th
 <details>
    <summary>macOS Monterey</summary>
 
-1.  Remove `~/.config/msgraph-developer-proxy/rootCert.pfx` file.
+1.  Remove `~/.config/m365-developer-proxy/rootCert.pfx` file.
 </details>
 
 Microsoft 365 Developer Proxy doesn't create any additional files or registry entries on your machine.

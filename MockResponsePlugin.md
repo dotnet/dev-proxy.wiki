@@ -6,7 +6,7 @@ Provides the ability to simulate behaviours of APIs that return `Rate-Limit` hea
 {
   "name": "MockResponsePlugin",
   "enabled": true,
-  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
   "configSection": "mocksPlugin"
 }
 ```

@@ -20,7 +20,7 @@ Example configuration of the `MockResponsePlugin`:
 {
     "name": "MockResponsePlugin",
     "enabled": true,
-    "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+    "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
     "configSection": "mocksPlugin"
 }
 ```
@@ -47,7 +47,7 @@ Example configuration of the `GraphSelectGuidancePlugin`:
 {
     "name": "GraphBetaSupportGuidancePlugin",
     "enabled": true,
-    "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+    "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
     "urlsToWatch": [
         "https://graph.microsoft.com/beta/*",
         "https://graph.microsoft.us/beta/*",

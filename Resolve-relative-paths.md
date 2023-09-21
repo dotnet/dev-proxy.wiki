@@ -6,7 +6,7 @@ In the below example, the `pluginPath` is relative to the configuration file. Th
 {
     "name": "GraphSelectGuidancePlugin",
     "enabled": true,
-    "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+    "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
     "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         ...
@@ -26,7 +26,7 @@ Use the `~appFolder` token in the file paths to ensure that the path is prepende
 {
     "name": "GraphSelectGuidancePlugin",
     "enabled": true,
-    "pluginPath": "~appFolder\\plugins\\msgraph-developer-proxy-plugins.dll",
+    "pluginPath": "~appFolder\\plugins\\m365-developer-proxy-plugins.dll",
     "urlsToWatch": [
         "https://graph.microsoft.com/v1.0/*",
         ...

@@ -6,7 +6,7 @@ Provides the ability to fail requests made to Microsoft Graph with random errors
 {
   "name": "GraphRandomErrorPlugin",
   "enabled": false,
-  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
   "configSection": "graphRandomErrorsPlugin"
 }
 ```

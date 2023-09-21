@@ -6,7 +6,7 @@ Provides the ability to record activity of requests that pass through proxy and 
 {
   "name": "ExecutionSummaryPlugin",
   "enabled": false,
-  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
   "configSection": "executionSummaryPlugin"
 }
 ```

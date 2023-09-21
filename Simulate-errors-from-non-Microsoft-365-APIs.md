@@ -14,7 +14,7 @@ Create a new object in the `plugins` array. This creates a new instance of the `
 {
     "name": "GenericRandomErrorPlugin",
     "enabled": true,
-    "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+    "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
     "configSection": "openAIAPI",
     "urlsToWatch": [
         "https://api.openai.com/*"

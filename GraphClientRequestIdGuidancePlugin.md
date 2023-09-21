@@ -6,7 +6,7 @@ Provides guidance when the `client-request-id` request header is not used in req
 {
   "name": "GraphClientRequestIdGuidancePlugin",
   "enabled": true,
-  "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
+  "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
   "urlsToWatch": [
     "https://graph.microsoft.com/v1.0/*",
     "https://graph.microsoft.com/beta/*",
