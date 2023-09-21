@@ -17,6 +17,8 @@ Expand the relevant section below and follow the steps.
 2. **Trust cerfificate**. The proxy will install a certificate called `Titanium Root Certificate Authority`. A warning will show. Select `Yes` to confirm that you want to install the certificate. The proxy uses this certificate to decrypt HTTPS traffic sent from your machine.
 3. **Allow firewall access**. Windows Defender Firewall will block the proxy. A warning will show. Select `Allow access` button to allow traffic through the firewall.
 
+> ⚠️ If you are using the proxy with a .NET 4.8 app, you will also need to [configure the proxy](./Why-is-proxy-not-intercepting-requests-from-my-.net-4.8-app) using `netsh`.
+
 The terminal will display the following output:
 
 ```text

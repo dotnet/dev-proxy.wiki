@@ -32,6 +32,7 @@
 - [Why do I keep getting 429 responses](./Why-do-I-keep-getting-429-responses)
 - [Why do all requests fail with gateway timeout](./Why-do-all-requests-fail-with-gateway-timeout)
 - [Why is proxy not mocking my binary response](./Why-is-proxy-not-mocking-my-binary-response)
+- [Why is proxy not intercepting requests from my .NET 4.8 app](./Why-is-proxy-not-intercepting-requests-from-my-.net-4.8-app)
 - [Why is the proxy saying that an option is unknown](./Why-is-the-proxy-saying-that-an-option-is-unknown)
 - [Uninstall](./Uninstall)
 
