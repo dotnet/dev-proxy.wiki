@@ -1,4 +1,4 @@
-Provides the ability to simulate behaviours of APIs that return `Rate-Limit` headers in responses.
+Provides the ability to ...
 
 ## Plugin instance definition
 
@@ -18,6 +18,12 @@ Provides the ability to simulate behaviours of APIs that return `Rate-Limit` hea
 
 ## Configuration properties
 
-| Property | Default |
-|-----|:-----:|
-| Property | Value |
+| Property | Description | Default |
+|----------|-------------|:-------:|
+| Property | Description | Value |
+
+## Command line options
+
+| Name | Description | Default |
+|----------|-------------|:-------:|
+| `--option` | Description | Value  |
