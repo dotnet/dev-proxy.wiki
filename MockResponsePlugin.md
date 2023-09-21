@@ -5,7 +5,7 @@ Provides the ability to simulate behaviours of APIs that return `Rate-Limit` hea
 ```json
 {
   "name": "MockResponsePlugin",
-  "enabled": false,
+  "enabled": true,
   "pluginPath": "plugins\\msgraph-developer-proxy-plugins.dll",
   "configSection": "mocksPlugin"
 }
@@ -23,13 +23,14 @@ Provides the ability to simulate behaviours of APIs that return `Rate-Limit` hea
 
 ## Configuration properties
 
-| Property | Description | Default |
-|----------|-------------|:-------:|
-| MocksFile| Path to the file containing mock responses | responses.json |
+| Property              | Description                                                        |     Default      |
+| --------------------- | ------------------------------------------------------------------ | :--------------: |
+| MocksFile             | Path to the file containing mock responses                         | `responses.json` |
+| BlockUnmockedRequests | Return `502 Bad Gateway` response for requests that are not mocked |     `false`      |
 
 ## Command line options
 
-| Name | Description | Default |
-|----------|-------------|:-------:|
-| `--no-mocks` | Disable loading mock requests |  |
-| `--mocks-file` | Path to the file containing mock responses | `url` |
+| Name             | Description                                | Default |
+| ---------------- | ------------------------------------------ | :-----: |
+| `-n, --no-mocks` | Disable loading mock requests              |    -    |
+| `--mocks-file`   | Path to the file containing mock responses |    -    |

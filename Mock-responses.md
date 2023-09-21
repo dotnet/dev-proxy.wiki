@@ -77,9 +77,7 @@ Using the following configuration, all requests to get any users profile details
   "url": "https://graph.microsoft.com/v1.0/users/*",
   "responseBody": {
     "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
-    "businessPhones": [
-      "+1 425 555 0109"
-    ],
+    "businessPhones": ["+1 425 555 0109"],
     "displayName": "Adele Vance",
     "givenName": "Adele",
     "jobTitle": "Product Marketing Manager",
@@ -172,3 +170,19 @@ In v0.12, we introduced support for mocking responses that are sent in batch req
 
 There are no special requirements for including responses to batch requests in your mock files, however if a request is not matched  with a mocked response, a `502 Bad Gateway` response is returned.
 
+## Unmocked request support
+
+In v0.12, we introduced support for throwing an error when an unmocked request is intercepted by the proxy, this is useful for identifying requests that you may have missed in your mocks file.
+
+To enable this feature, add and enable the `blockUnmockedRequests` setting to [MockResponsePlugin](./MockResponsePlugin) config section in the [m365proxyrc](./m365proxyrc) file.
+
+```json
+{
+  "mocksPlugin": {
+    "mocksFile": "responses.json",
+    "blockUnmockedRequests": true
+  }
+}
+```
+
+When an unmocked request is intercepted, a `502 Bad Gateway` response is returned.
