@@ -4,6 +4,17 @@ Default configuration.
 {
   "plugins": [
     {
+      "name": "LatencyPlugin",
+      "enabled": false,
+      "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
+      "configSection": "latencyPlugin"
+    },
+    {
+      "name": "RetryAfterPlugin",
+      "enabled": true,
+      "pluginPath": "plugins\\m365-developer-proxy-plugins.dll"
+    },
+    {
       "name": "GraphSelectGuidancePlugin",
       "enabled": true,
       "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
@@ -65,6 +76,12 @@ Default configuration.
       ]
     },
     {
+      "name": "CachingGuidancePlugin",
+      "enabled": true,
+      "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
+      "configSection": "cachingGuidance"
+    },
+    {
       "name": "RateLimitingPlugin",
       "enabled": false,
       "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
@@ -72,6 +89,12 @@ Default configuration.
     },
     {
       "name": "MockResponsePlugin",
+      "enabled": false,
+      "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
+      "configSection": "mocksPlugin"
+    },
+    {
+      "name": "GraphMockResponsePlugin",
       "enabled": true,
       "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
       "configSection": "mocksPlugin"
@@ -84,9 +107,20 @@ Default configuration.
     },
     {
       "name": "ExecutionSummaryPlugin",
-      "enabled": true,
+      "enabled": false,
       "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
       "configSection": "executionSummaryPlugin"
+    },
+    {
+      "name": "MinimalPermissionsPlugin",
+      "enabled": true,
+      "pluginPath": "plugins\\m365-developer-proxy-plugins.dll",
+      "configSection": "minimalPermissionsPlugin"
+    },
+    {
+      "name": "MinimalPermissionsGuidancePlugin",
+      "enabled": false,
+      "pluginPath": "plugins\\m365-developer-proxy-plugins.dll"
     }
   ],
   "urlsToWatch": [
@@ -111,6 +145,21 @@ Default configuration.
   },
   "executionSummaryPlugin": {
     "groupBy": "url"
+  },
+  "minimalPermissionsPlugin": {
+    "type": "delegated"
+  },
+  "cachingGuidance": {
+    "cacheThresholdSeconds": 5
+  },
+  "latencyPlugin": {
+    "minMs": 200,
+    "maxMs": 10000
+  },
+  "rateLimiting": {
+    "costPerRequest": 2,
+    "rateLimit": 120,
+    "retryAfterSeconds": 5
   },
   "rate": 50,
   "labelMode": "text",
