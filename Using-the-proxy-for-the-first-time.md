@@ -36,7 +36,7 @@ Press Ctrl + C to stop the Microsoft 365 Developer Proxy
 <details>
   <summary>macOS</summary>
 
-1. **Make file an executable**. Open the `m365-developer-proxy` installation folder in a terminal. Execute `chmod -x m365proxy`.
+1. **Make files executables**. Open the `m365-developer-proxy` installation folder in a terminal. Execute `chmod -x m365proxy` and then `chmod -x libe_sqlite3.dylib`
 1. **Trust the application**. macOS includes a security technology called [Gatekeeper](https://support.apple.com/en-gb/guide/security/sec5599b66df/web), which is designed to help ensure that only trusted software runs on a user’s Mac. As the current release is not signed by a verified developer you need to trust it. Open the `m365-developer-proxy` installation folder in Finder. Press <kbd>Ctrl</kbd> and click the `m365proxy` executable. Choose `Open` from the menu, and then click `Open` in the dialog that appears. Enter your admin name and password to open the app. The proxy will start in a terminal window, keep this open.
 1. **Accept incoming connections**. A warning will show. Select `Allow` to confirm.
 1. **Trust the certificate**. The proxy will install a certificate called `Titanium Root Certificate Authority`. Open `Keychain Access`. Enter `Titanium Root Certificate Authority` in the search box. Open the certificate shown by double clicking it. Expand the `Trust` section. Change the `When using this certificate:` dropdown to `Always Trust`. Close the certificate window and confirm changes. Enter your admin name and password to confirm your settings.
