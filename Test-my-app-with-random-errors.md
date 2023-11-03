@@ -2,6 +2,8 @@ When applications use Microsoft Graph and other cloud services, it can happen, t
 
 Testing exceptions in APIs you don't manage is hard, because it's hard to make the API return a specific response. Using Microsoft 365 Developer Proxy, you can mimic erroneous responses from Microsoft Graph and test your application to see that it handles these errors properly.
 
+> ℹ️ The [GraphRandomErrorPlugin](./GraphRandomErrorPlugin) controls the behaviour of returning random errors, in older releases of the proxy you may find that the `GraphRandomErrorPlugin` may not be in your [m365proxyrc](https://github.com/microsoft/m365-developer-proxy/wiki/m365proxyrc) file. Add the [plugin and configuration objects](./GraphRandomErrorPlugin.md) to your `m365proxyrc` file. The plugin will be enabled the next time you start proxy.
+
 To test your application, start the Microsoft 365 Developer Proxy:
 
 ```sh
@@ -15,3 +17,9 @@ m365proxy --no-mocks --failure-rate 80
 ```
 
 After starting the proxy, run your application and see how it responds to the different errors.
+
+## Microsoft Graph Batch Support
+
+In v0.12, we introduced support for failing requests sent in batch requests to Microsoft Graph with a random error.
+
+There are no special requirements for failing requests sent in a batch, a `424 Failed Dependency` response is returned.
