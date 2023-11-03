@@ -39,6 +39,7 @@
 - [Why is proxy not intercepting requests from my .NET 4.8 app](./Why-is-proxy-not-intercepting-requests-from-my-.net-4.8-app)
 - [Why is the proxy saying that an option is unknown](./Why-is-the-proxy-saying-that-an-option-is-unknown)
 - [The type initializer for 'Microsoft.Data.Sqlite.SqliteConnection' threw an exception](./The-type-initializer-for-'Microsoft.Data.Sqlite.SqliteConnection'-threw-an-exception)
+- [Why are random errors not thrown when using mocks](./Why-are-random-errors-not-thrown-when-using-mocks)
 - [Uninstall](./Uninstall)
 
 [Technical reference](./Technical-reference)
