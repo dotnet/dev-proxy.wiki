@@ -20,6 +20,7 @@
 - [Simulate Rate-Limit API responses](./Simulate-Rate-Limit-API-errors)
 - [Simulate slow API responses](./Simulate-slow-API-responses)
 - [Change request failure rate](./Change-request-failure-rate)
+- [Test my app with random errors](./Test-my-app-with-random-errors)
 - [Test that my application handles throttling properly](./Test-that-my-application-handles-throttling-properly)
 - [Update my application code to use Microsoft Graph JavaScript SDK](./Update-my-application-code-to-use-Microsoft-Graph-JavaScript-SDK)
 - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
