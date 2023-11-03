@@ -168,7 +168,7 @@ Using the following mock file as an example, we can see that it contains two res
 
 In v0.12, we introduced support for mocking responses that are sent in batch requests to Microsoft Graph.
 
-There are no special requirements for including responses to batch requests in your mock files, however if a request is not matched  with a mocked response, a `502 Bad Gateway` response is returned.
+There are no special requirements for including responses to batch requests in your mock files, however if a request is not matched with a mocked response, a `502 Bad Gateway` response is returned.
 
 ## Unmocked request support
 
