@@ -13,12 +13,12 @@ Provides the ability to mock responses sent in batch requests to Microsoft Graph
 
 ## Configuration example
 
-See [MockResponsePlugin](./MockResponsePlugin.md)
+See [MockResponsePlugin](./MockResponsePlugin)
 
 ## Configuration properties
 
-See [MockResponsePlugin](./MockResponsePlugin.md)
+See [MockResponsePlugin](./MockResponsePlugin)
 
 ## Command line options
 
-See [MockResponsePlugin](./MockResponsePlugin.md)
+See [MockResponsePlugin](./MockResponsePlugin)
