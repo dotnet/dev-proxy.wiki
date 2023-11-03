@@ -48,6 +48,7 @@ Identify and fix issues in your code early, before they reach production.
     - [Mock multiple responses to the same endpoint](./Mock-multiple-responses-to-the-same-endpoint)
     - [Change mocks file](./Change-mocks-file)
   - [Simulate errors](./How-to-guides#simulate-errors)
+    - [Test my app with random errors](./Test-my-app-with-random-errors)
     - [Test that my application handles HTTP errors properly](./Test-that-my-application-handles-HTTP-errors-properly)
     - [Change request failure rate](./Change-request-failure-rate)
     - [Simulate errors from non Microsoft 365 APIs](./Simulate-errors-from-non-Microsoft-365-APIs)
